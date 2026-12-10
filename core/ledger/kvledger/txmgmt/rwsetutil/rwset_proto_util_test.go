@@ -21,9 +21,9 @@ import (
 
 	"github.com/davecgh/go-spew/spew"
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/rwset/kvrwset"
+	"github.com/kr/pretty"
 	"github.com/mapleaiorg/fabric/core/ledger/internal/version"
 	"github.com/mapleaiorg/fabric/core/ledger/util"
-	"github.com/kr/pretty"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

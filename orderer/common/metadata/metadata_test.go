@@ -18,8 +18,8 @@ import (
 
 func TestGetVersionInfo(t *testing.T) {
 	expected := fmt.Sprintf(
-		"%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s\n",
-		metadata.ProgramName, common.Version,
+		"%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s\n",
+		metadata.ProgramName, metadata.Distribution, common.Version,
 		common.CommitSHA,
 		runtime.Version(),
 		fmt.Sprintf("%s/%s", runtime.GOOS, runtime.GOARCH),

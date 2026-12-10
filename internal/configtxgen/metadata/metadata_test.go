@@ -21,8 +21,8 @@ func TestGetVersionInfo(t *testing.T) {
 	for _, sha := range testSHAs {
 		metadata.CommitSHA = sha
 
-		expected := fmt.Sprintf("%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
-			metadata.ProgramName, metadata.Version, sha, runtime.Version(),
+		expected := fmt.Sprintf("%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
+			metadata.ProgramName, metadata.Distribution, metadata.Version, sha, runtime.Version(),
 			fmt.Sprintf("%s/%s", runtime.GOOS, runtime.GOARCH))
 		require.Equal(t, expected, metadata.GetVersionInfo())
 	}

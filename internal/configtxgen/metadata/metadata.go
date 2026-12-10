@@ -16,12 +16,13 @@ import (
 const ProgramName = "configtxgen"
 
 var (
-	CommitSHA = metadata.CommitSHA
-	Version   = metadata.Version
+	CommitSHA    = metadata.CommitSHA
+	Version      = metadata.Version
+	Distribution = metadata.Brand
 )
 
 func GetVersionInfo() string {
-	return fmt.Sprintf("%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
-		ProgramName, Version, CommitSHA, runtime.Version(),
+	return fmt.Sprintf("%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
+		ProgramName, Distribution, Version, CommitSHA, runtime.Version(),
 		fmt.Sprintf("%s/%s", runtime.GOOS, runtime.GOARCH))
 }

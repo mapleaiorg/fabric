@@ -45,9 +45,9 @@ func GetInfo() string {
 		metadata.BaseDockerLabel,
 		metadata.DockerNamespace)
 
-	return fmt.Sprintf("%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n"+
+	return fmt.Sprintf("%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n"+
 		" OS/Arch: %s\n"+
 		" Chaincode:\n%s\n",
-		ProgramName, metadata.Version, metadata.CommitSHA, runtime.Version(),
+		ProgramName, metadata.Brand, metadata.Version, metadata.CommitSHA, runtime.Version(),
 		fmt.Sprintf("%s/%s", runtime.GOOS, runtime.GOARCH), ccinfo)
 }

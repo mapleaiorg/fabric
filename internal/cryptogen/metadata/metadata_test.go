@@ -17,8 +17,9 @@ import (
 
 func TestGetVersionInfo(t *testing.T) {
 	expected := fmt.Sprintf(
-		"%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
+		"%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
 		metadata.ProgramName,
+		metadata.Distribution,
 		metadata.Version,
 		"development build",
 		runtime.Version(),
@@ -29,8 +30,9 @@ func TestGetVersionInfo(t *testing.T) {
 	testSHA := "abcdefg"
 	metadata.CommitSHA = testSHA
 	expected = fmt.Sprintf(
-		"%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
+		"%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
 		metadata.ProgramName,
+		metadata.Distribution,
 		metadata.Version,
 		testSHA,
 		runtime.Version(),

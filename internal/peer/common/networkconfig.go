@@ -13,7 +13,7 @@ import (
 	"go.yaml.in/yaml/v4"
 )
 
-// NetworkConfig provides a static definition of a Hyperledger Fabric network
+// NetworkConfig provides a static definition of a MapleAI Fabric network
 type NetworkConfig struct {
 	Name                   string                          `yaml:"name"`
 	Xtype                  string                          `yaml:"x-type"`

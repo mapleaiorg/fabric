@@ -24,7 +24,7 @@ const (
 	testCountry            = "US"
 	testProvince           = "California"
 	testLocality           = "San Francisco"
-	testOrganizationalUnit = "Hyperledger Fabric"
+	testOrganizationalUnit = "MapleAI Fabric"
 	testStreetAddress      = "testStreetAddress"
 	testPostalCode         = "123456"
 	ECDSA                  = "ecdsa"

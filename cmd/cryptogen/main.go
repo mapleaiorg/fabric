@@ -124,7 +124,7 @@ PeerOrgs:
     #    Country: US
     #    Province: California
     #    Locality: San Francisco
-    #    OrganizationalUnit: Hyperledger Fabric
+    #    OrganizationalUnit: MapleAI Fabric
     #    StreetAddress: address for org # default nil
     #    PostalCode: postalCode for org # default nil
     #    PublicKeyAlgorithm: ecdsa # CA's key algorithm ("ecdsa" or "ed25519")
@@ -212,7 +212,7 @@ PeerOrgs:
 
 // command line flags
 var (
-	app = kingpin.New("cryptogen", "Utility for generating Hyperledger Fabric key material")
+	app = kingpin.New("cryptogen", "Utility for generating MapleAI Fabric key material")
 
 	gen           = app.Command("generate", "Generate key material")
 	outputDir     = gen.Flag("output", "The output directory in which to place artifacts").Default("crypto-config").String()
