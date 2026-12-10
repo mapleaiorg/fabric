@@ -2,10 +2,10 @@
 
 This directory contains the scripts necessary to bring up a simple development
 environment with Vagrant. This environment is focused on the requirements for
-building and testing the Fabric code and is not intended to be used for
+building and testing the MapleAI Fabric code and is not intended to be used for
 application development or chaincode.
 
-Most people will not need to use vagrant. Fabric can be easily built and
+Most people will not need to use vagrant. MapleAI Fabric can be easily built and
 tested on Linux and macOS after installing the prerequisite tools and
 libraries that are described in the documentation.
 
@@ -13,7 +13,7 @@ libraries that are described in the documentation.
 
 Once the fabric code has been cloned, `vagrant up` can be run from the
 `vagrant` folder. This will start an Ubuntu based virtual machine and
-provision the tools necessary to build and test Fabric.
+provision the tools necessary to build and test MapleAI Fabric.
 
 ## Building and Testing in Vagrant
 

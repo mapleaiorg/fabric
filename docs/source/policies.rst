@@ -1,7 +1,7 @@
-Policies in Hyperledger Fabric
+Policies in MapleAI Fabric
 ==============================
 
-Configuration for a Hyperledger Fabric blockchain network is managed by
+Configuration for a MapleAI Fabric blockchain network is managed by
 policies. These policies generally reside in the channel configuration.
 The primary purpose of this document is to explain how policies are
 defined in and interact with the channel configuration. However,

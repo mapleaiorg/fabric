@@ -16,7 +16,7 @@ and non-technical or business participants in a software project. Feel free to r
 .. _BDD: https://semaphoreci.com/community/tutorials/getting-started-with-bdd-in-go-using-ginkgo
 
 
-This directory contains implementations of integration and feature testing for Hyperledger Fabric.
+This directory contains implementations of integration and feature testing for MapleAI Fabric.
 
 
 Pre-requisites

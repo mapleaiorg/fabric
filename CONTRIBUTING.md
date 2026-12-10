@@ -10,9 +10,11 @@ intelligence distribution of Hyperledger Fabric.
 | MapleAI branding, docs chrome, fork DX, MapleAI roadmap features | **This repository** — https://github.com/mapleaiorg/fabric |
 | Core protocol / consensus fixes that belong upstream | Prefer contributing to [hyperledger/fabric](https://github.com/hyperledger/fabric) first, then cherry-pick or sync here |
 
-Upstream contribution mechanics (DCO, coding guidelines, communication
-channels) are described in the Hyperledger Fabric docs:
-https://hyperledger-fabric.readthedocs.io/en/latest/CONTRIBUTING.html
+See [docs/source/mapleai_fabric_identity.md](docs/source/mapleai_fabric_identity.md)
+for what MapleAI Fabric is, what stays compatible with upstream, and how
+downstream Go users migrate. Upstream contribution mechanics (DCO, coding
+guidelines, communication channels) are described in the Hyperledger Fabric
+docs: https://hyperledger-fabric.readthedocs.io/en/latest/CONTRIBUTING.html
 
 ## Developer Certificate of Origin (DCO)
 

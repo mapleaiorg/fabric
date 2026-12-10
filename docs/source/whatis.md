@@ -41,24 +41,26 @@ For enterprise use, we need to consider the following requirements:
   transactions
 
 While many early blockchain platforms are currently being _adapted_ for
-enterprise use, Hyperledger Fabric has been _designed_ for enterprise use from
-the outset. The following sections describe how Hyperledger Fabric (Fabric)
-differentiates itself from other blockchain platforms and describes some of the
-motivation for its architectural decisions.
+enterprise use, Hyperledger Fabric was _designed_ for enterprise use from the
+outset, a property that MapleAI Fabric inherits. The following sections describe
+how MapleAI Fabric (Fabric) differentiates itself from other blockchain
+platforms and describes some of the motivation for its architectural decisions.
 
-## Hyperledger Fabric
+## MapleAI Fabric
 
-Hyperledger Fabric is an open-source enterprise-grade permissioned distributed
-ledger technology (DLT) platform, designed for use in enterprise contexts,
-that delivers some key differentiating capabilities over other popular
+MapleAI Fabric is an independent, open-source, enterprise-grade permissioned
+distributed ledger technology (DLT) distribution based on Hyperledger Fabric.
+It is designed for use in enterprise contexts and delivers the key
+differentiating capabilities of the Fabric platform over other popular
 distributed ledger or blockchain platforms.
 
-One key point of differentiation is that Hyperledger was established under the
-Linux Foundation, which itself has a long and very successful history of
+The Fabric platform originates in Hyperledger, which was established under the
+Linux Foundation, an organization with a long and very successful history of
 nurturing open-source projects under **open governance** that grow strong, sustainable communities and thriving ecosystems. Hyperledger is governed by a
-diverse technical oversight committee (TOC), while the Hyperledger Fabric project is handled by a
+diverse technical oversight committee (TOC), while the upstream Hyperledger Fabric project is handled by a
 diverse set of maintainers from multiple organizations. Hundreds of developers
-spanning many organizations have contributed to Hyperledger Fabric.
+spanning many organizations have contributed to Hyperledger Fabric. MapleAI
+Fabric builds on that work and is independently maintained by MapleAI.
 
 Fabric has a highly **modular** and **configurable** architecture, enabling
 innovation, versatility, and optimization for a broad range of industry use cases
@@ -106,7 +108,7 @@ Let's explore these differentiating features in more detail.
 
 ## Modularity
 
-Hyperledger Fabric has been specifically architected to have a modular
+Fabric has been specifically architected to have a modular
 architecture. Whether it is consensus, identity management
 protocols, key management protocols or
 cryptographic libraries, the platform has been designed at its core to be
@@ -128,7 +130,7 @@ have direct access to the ledger state.
 independently configured per application.
 
 There is fair agreement in the industry that there is no "one blockchain to
-rule them all". Hyperledger Fabric can be configured in multiple ways to
+rule them all". Fabric can be configured in multiple ways to
 satisfy the diverse solution requirements for multiple industry use cases.
 
 ## Permissioned vs Permissionless Blockchains
@@ -268,7 +270,7 @@ In a permissioned context that can leverage alternate forms of consensus, one
 might explore approaches that restrict the distribution of confidential
 information exclusively to authorized nodes.
 
-Hyperledger Fabric, being a permissioned platform, enables confidentiality
+Fabric, being a permissioned platform, enables confidentiality
 through its channel architecture and [private data](./private-data/private-data.html)
 feature. In channels, participants on a Fabric network establish a sub-network
 where every member has visibility to a particular set of transactions. Thus, only
@@ -314,8 +316,8 @@ as well as test, deploy, and manage production networks.
 
 ## Conclusion
 
-Any serious evaluation of blockchain platforms should include Hyperledger Fabric
-in its short list.
+Any serious evaluation of permissioned blockchain platforms should include
+MapleAI Fabric in its short list.
 
 Combined, the differentiating capabilities of Fabric make it a highly scalable
 system for permissioned blockchains supporting flexible trust assumptions that

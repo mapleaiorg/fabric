@@ -1,7 +1,7 @@
 Upgrading to the latest release
 ===============================
 
-If you’re familiar with previous releases of Hyperledger Fabric, you’re aware
+If you’re familiar with previous releases of Fabric, you’re aware
 that upgrading the nodes and channels to the latest version of Fabric is, at a
 high level, a four step process.
 

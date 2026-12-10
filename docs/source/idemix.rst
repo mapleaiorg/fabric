@@ -50,7 +50,7 @@ X.509 technologies in detail in the technical section below.
 How to use Idemix
 -----------------
 
-To understand how to use Idemix with Hyperledger Fabric, we need to see which
+To understand how to use Idemix with MapleAI Fabric, we need to see which
 Fabric components correspond to the user, issuer, and verifier in Idemix.
 
 * The Fabric Java SDK is the API for the **user**. In the future, other Fabric
@@ -63,7 +63,7 @@ Fabric components correspond to the user, issuer, and verifier in Idemix.
 
 * The **verifier** is an Idemix MSP in Fabric.
 
-In order to use Idemix in Hyperledger Fabric, the following three basic steps
+In order to use Idemix in MapleAI Fabric, the following three basic steps
 are required:
 
 .. image:: images/idemix-three-steps.png

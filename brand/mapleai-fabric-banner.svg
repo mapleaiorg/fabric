@@ -1,0 +1,66 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="MapleAI Fabric — Programmable State Intelligence">
+  <defs>
+    <linearGradient id="ember" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <pattern id="lattice" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0H48M0 24H48M0 48H48" stroke="#1E293B" stroke-width="1" fill="none"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="#0B1220"/>
+  <rect width="1200" height="320" rx="28" fill="url(#lattice)" opacity="0.55"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="28" fill="none" stroke="#1E293B"/>
+
+  <!-- mark -->
+  <g transform="translate(84 84)">
+    <rect width="152" height="152" rx="36" fill="#0F172A" stroke="#1E293B"/>
+    <g filter="url(#glow)" opacity="0.55">
+      <path d="M76 18 L94 54 L118 40 L109 78 L142 72 L124 101 L150 118 L115 126 L76 148 L37 126 L2 118 L28 101 L10 72 L43 78 L34 40 L58 54 Z" fill="url(#ember)"/>
+    </g>
+    <path d="M76 22 L92 55 L114 43 L106 77 L136 71 L120 98 L144 113 L112 121 L76 141 L40 121 L8 113 L32 98 L16 71 L46 77 L38 43 L60 55 Z" fill="url(#ember)"/>
+    <g stroke="#0B1220" stroke-width="2.2" opacity="0.5">
+      <path d="M20 96 L132 96 M38 66 L114 126 M38 126 L114 66"/>
+    </g>
+    <circle cx="76" cy="96" r="5.5" fill="#FDE68A"/>
+    <circle cx="38" cy="66" r="3.4" fill="#F8FAFC" opacity="0.9"/>
+    <circle cx="114" cy="66" r="3.4" fill="#F8FAFC" opacity="0.9"/>
+    <circle cx="38" cy="126" r="3.4" fill="#F8FAFC" opacity="0.9"/>
+    <circle cx="114" cy="126" r="3.4" fill="#F8FAFC" opacity="0.9"/>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="278" y="146" font-size="66" font-weight="700" letter-spacing="-0.5" fill="url(#wordmark)">MapleAI Fabric</text>
+    <text x="280" y="192" font-size="26" font-weight="500" letter-spacing="0.4" fill="#F97316">Programmable State Intelligence</text>
+    <g font-size="15" font-weight="600" letter-spacing="0.6" fill="#94A3B8">
+      <rect x="280" y="222" width="150" height="34" rx="17" fill="#111C2E" stroke="#1E293B"/>
+      <text x="355" y="244" text-anchor="middle">APACHE-2.0</text>
+      <rect x="444" y="222" width="186" height="34" rx="17" fill="#111C2E" stroke="#1E293B"/>
+      <text x="537" y="244" text-anchor="middle">FABRIC-COMPATIBLE</text>
+      <rect x="644" y="222" width="158" height="34" rx="17" fill="#111C2E" stroke="#1E293B"/>
+      <text x="723" y="244" text-anchor="middle">INTENT-NATIVE</text>
+    </g>
+  </g>
+
+  <!-- deterministic lattice flourish -->
+  <g stroke="#F97316" stroke-width="1.6" opacity="0.35">
+    <path d="M980 96 H1140 M980 128 H1108 M980 160 H1140 M980 192 H1080" stroke-dasharray="2 8"/>
+  </g>
+  <g fill="#0EA5E9" opacity="0.9">
+    <circle cx="1140" cy="96" r="4"/><circle cx="1108" cy="128" r="4"/>
+    <circle cx="1140" cy="160" r="4"/><circle cx="1080" cy="192" r="4"/>
+  </g>
+  <text x="1120" y="272" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#475569">sha256:intent//audit</text>
+</svg>

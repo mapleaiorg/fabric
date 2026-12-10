@@ -17,7 +17,7 @@ and for contributors working with upstream Hyperledger Fabric.
 # Upstream Hyperledger Fabric governance (retained)
 
 This file outlines the initial sub-projects of the Hyperledger Fabric project and their respective Technical Steering Committees (TSCs)
-as of July 22, 2025, in accordance with the [Technical Charter](https://github.com/hyperledger/fabric/blob/main/Hyperledger_Fabric_Technical_Charter.md).
+as of July 22, 2025, in accordance with the [Technical Charter](https://github.com/mapleaiorg/fabric/blob/main/Hyperledger_Fabric_Technical_Charter.md) (the upstream charter is retained unmodified in this repository for attribution; it does not govern this fork).
 
 ## Sub-projects and TSCs
 

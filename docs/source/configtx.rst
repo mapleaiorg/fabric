@@ -8,7 +8,7 @@ Channel Configuration (configtx)
           `Channel Configuration (configtx) <https://hyperledger-fabric.readthedocs.io/en/release-2.2/configtx.html>`_
           from the v2.2 documentation.
 
-Shared configuration for a Hyperledger Fabric blockchain network is
+Shared configuration for a MapleAI Fabric blockchain network is
 stored in a collection configuration transactions, one per channel. Each
 configuration transaction is usually referred to by the shorter name
 *configtx*.

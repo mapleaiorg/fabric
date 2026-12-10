@@ -1,7 +1,7 @@
 Glossary
 ===========================
 
-Terminology is important, so that all Hyperledger Fabric users and developers
+Terminology is important, so that all MapleAI Fabric users and developers
 agree on what we mean by each specific term. What is a smart contract for
 example. The documentation will reference the glossary as needed, but feel free
 to read the entire thing in one sitting if you like; it's pretty enlightening!
@@ -216,7 +216,7 @@ function) will start the chaincode on the channel.
 Dynamic Membership
 ------------------
 
-Hyperledger Fabric supports the addition/removal of members, peers, and ordering service
+MapleAI Fabric supports the addition/removal of members, peers, and ordering service
 nodes, without compromising the operationality of the overall network. Dynamic
 membership is critical when business relationships adjust and entities need to
 be added/removed for various reasons.
@@ -394,7 +394,7 @@ Membership Service Provider
 
 The Membership Service Provider (MSP) refers to an abstract component of the
 system that provides credentials to clients, and peers for them to participate
-in a Hyperledger Fabric network. Clients use these credentials to authenticate
+in a MapleAI Fabric network. Clients use these credentials to authenticate
 their transactions, and peers use these credentials to authenticate transaction
 processing results (endorsements). While strongly connected to the transaction
 processing components of the systems, this interface aims to have membership
@@ -557,7 +557,7 @@ its decisions are replicated by the followers.
 Software Development Kit (SDK)
 ------------------------------
 
-The Hyperledger Fabric client SDK provides a structured environment of libraries
+The Fabric client SDK provides a structured environment of libraries
 for developers to write and test chaincode applications. The SDK is fully
 configurable and extensible through a standard interface. Components, including
 cryptographic algorithms for signatures, logging frameworks and state stores,
@@ -574,7 +574,7 @@ Smart Contract
 
 A smart contract is code -- invoked by a client application external to the
 blockchain network -- that manages access and modifications to a set of
-key-value pairs in the :ref:`World-State` via :ref:`Transaction`. In Hyperledger Fabric,
+key-value pairs in the :ref:`World-State` via :ref:`Transaction`. In MapleAI Fabric,
 smart contracts are packaged as chaincode. Chaincode is installed on peers
 and then defined and used on one or more channels.
 

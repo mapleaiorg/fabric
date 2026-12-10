@@ -1,7 +1,7 @@
-Hyperledger Fabric Model
+MapleAI Fabric Model
 ========================
 
-This section outlines the key design features woven into Hyperledger Fabric that
+This section outlines the key design features woven into MapleAI Fabric that
 fulfill its promise of a comprehensive, yet customizable, enterprise blockchain solution:
 
 * `Assets`_ --- Asset definitions enable the exchange of almost anything with
@@ -28,10 +28,10 @@ Assets
 ------
 
 Assets can range from the tangible (real estate and hardware) to the intangible
-(contracts and intellectual property). Hyperledger Fabric provides the
+(contracts and intellectual property). MapleAI Fabric provides the
 ability to modify assets using chaincode transactions.
 
-Assets are represented in Hyperledger Fabric as a collection of
+Assets are represented in MapleAI Fabric as a collection of
 key-value pairs, with state changes recorded as transactions on a :ref:`Channel`
 ledger.  Assets can be represented in binary and/or JSON form.
 
@@ -79,7 +79,7 @@ See the :doc:`ledger/ledger` topic for a deeper dive on the databases, storage s
 Privacy
 -------
 
-Hyperledger Fabric employs an immutable ledger on a per-channel basis, as well as
+MapleAI Fabric employs an immutable ledger on a per-channel basis, as well as
 chaincode that can manipulate and modify the current state of assets (i.e. update
 key-value pairs).  A ledger exists in the scope of a channel --- it can be shared
 across the entire network (assuming every participant is operating on one common
@@ -114,12 +114,12 @@ privacy on your blockchain network.
 Security & Membership Services
 ------------------------------
 
-Hyperledger Fabric underpins a transactional network where all participants have
+MapleAI Fabric underpins a transactional network where all participants have
 known identities.  Public Key Infrastructure is used to generate cryptographic
 certificates which are tied to organizations, network components, and end users
 or client applications.  As a result, data access control can be manipulated and
 governed on the broader network and on channel levels.  This "permissioned" notion
-of Hyperledger Fabric, coupled with the existence and capabilities of channels,
+of MapleAI Fabric, coupled with the existence and capabilities of channels,
 helps address scenarios where privacy and confidentiality are paramount concerns.
 
 For more information see the :doc:`security_model` topic.
@@ -130,7 +130,7 @@ Consensus
 In distributed ledger technology, consensus has recently become synonymous with
 a specific algorithm, within a single function. However, consensus encompasses more
 than simply agreeing upon the order of transactions, and this differentiation is
-highlighted in Hyperledger Fabric through its fundamental role in the entire
+highlighted in MapleAI Fabric through its fundamental role in the entire
 transaction flow, from proposal and endorsement, to ordering, validation and commitment.
 In a nutshell, consensus is defined as the full-circle verification of the correctness of
 a set of transactions comprising a block.

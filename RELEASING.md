@@ -13,11 +13,13 @@ reference. MapleAI Fabric releases from `mapleaiorg/fabric` should:
 
 # Releasing
 
-Hyperledger Fabric uses a Github Actions [Release workflow](https://github.com/hyperledger/fabric/actions/workflows/release.yml).
+The MapleAI Fabric fork publishes releases through a GitHub Actions
+[Release workflow](https://github.com/mapleaiorg/fabric/actions/workflows/release.yml).
+Upstream Hyperledger Fabric uses the equivalent workflow in its own repository.
 
 The following artifacts are published when creating a new release:
 
-- [Github release](https://github.com/hyperledger/fabric/releases) with release notes and attached binary tars for the following architectures:
+- [Github release](https://github.com/mapleaiorg/fabric/releases) with release notes and attached binary tars for the following architectures:
   - darwin-amd64
   - darwin-arm64 (new since v2.5.0)
   - linux-amd64
@@ -25,7 +27,11 @@ The following artifacts are published when creating a new release:
   - windows-amd64
   - windows-arm64
 
-- DockerHub images for [peer](https://hub.docker.com/r/hyperledger/fabric-peer/tags), orderer, ccenv, baseos, tools (CLI) for the following architectures:
+- Container images for peer, orderer, ccenv, baseos, and tools (CLI) for the
+  following architectures. Upstream Hyperledger Fabric publishes these to
+  [Docker Hub](https://hub.docker.com/r/hyperledger/fabric-peer/tags) under the
+  `hyperledger` namespace; MapleAI Fabric builds publish to the registry
+  configured in the release workflow.
   - linux-amd64
   - linux-arm64 (new since v2.5.0)
 
@@ -40,21 +46,21 @@ Create a release commit that updates version, documentation, release notes, inst
 
 ## Create Release
 
-Draft a GitHub release on the [releases page](https://github.com/hyperledger/fabric/releases) to trigger the release workflow to publish the new release.
+Draft a GitHub release on the [releases page](https://github.com/mapleaiorg/fabric/releases) to trigger the release workflow to publish the new release.
 - Specify a tag name and matching release title, e.g. `v2.5.0`.
 - Choose the branch to release from
 
-Technically, this will simply create a tagged release with no artifacts, and then the tagging action will actually trigger the [release workflow](https://github.com/hyperledger/fabric/blob/main/.github/workflows/release.yml) that publishes the release artifacts.
+Technically, this will simply create a tagged release with no artifacts, and then the tagging action will actually trigger the [release workflow](https://github.com/mapleaiorg/fabric/blob/main/.github/workflows/release.yml) that publishes the release artifacts.
 
 The release workflow performs 3 jobs:
 - Build Fabric Binaries
 - Build and Push docker images
 - Create Github Release based on release_notes/vX.X.X.md and binaries built in first job
 
-Navigate to the [release workflow](https://github.com/hyperledger/fabric/actions/workflows/release.yml) to monitor progress.
+Navigate to the [release workflow](https://github.com/mapleaiorg/fabric/actions/workflows/release.yml) to monitor progress.
 
 [NOTE FOR release-2.2 ONLY] - `release-2.2` still uses a manually dispatched workflow instead of the tag trigger described above. Follow these steps instead:
-- Navigate to [Release workflow](https://github.com/hyperledger/fabric/actions/workflows/release.yml)
+- Navigate to [Release workflow](https://github.com/mapleaiorg/fabric/actions/workflows/release.yml)
 - Select to run workflow for branch `release-2.2`
 - Set the version, two digit version, and commit hash, click Run Workflow
 
@@ -65,7 +71,7 @@ Verify Github release and DockerHub images got created.
 Pull down the artifacts and run test-network as a user reading the documentation would:
 
 ```
-curl -sSLO https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh
+curl -sSLO https://raw.githubusercontent.com/mapleaiorg/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh
 
 ./install-fabric.sh --fabric-version 2.5.0 --ca-version 1.5.6
 

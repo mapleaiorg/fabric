@@ -35,6 +35,14 @@ author = "MapleAI and Contributors to Hyperledger Fabric"
 release = "main"
 version = "main"
 
+# This build publishes the documentation for the MapleAI Fabric distribution.
+# The upstream Hyperledger Fabric documentation at
+# https://hyperledger-fabric.readthedocs.io/ remains the authoritative
+# reference for unmodified Fabric protocol behaviour; links to it are marked
+# as upstream references rather than as this project's own documentation.
+html_title = "MapleAI Fabric Documentation"
+html_short_title = "MapleAI Fabric"
+
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 

@@ -21,15 +21,15 @@ A BFT cluster is configured in two places:
 * **Channel configuration**: Defines the membership of the  BFT cluster for the
   corresponding channel, as well as protocol specific parameters such as timeouts.
 
-Unlike the [Raft ordering service](./raft_configuration.html), where nodes identify each other using TLS pinning, 
+Unlike the [Raft ordering service](./raft_configuration.html), where nodes identify each other using TLS pinning,
 BFT nodes identify each other using their enrollment certificate.
 
 Each channel has its own instance of a BFT protocol running. Thus, each
 BFT node must be referenced in the configuration of each channel it participates in
 by adding its enrollment certificate (in `PEM` format) and MSP ID to the channel
-config. 
+config.
 
-The following [section](https://github.com/hyperledger/fabric/blob/main/sampleconfig/configtx.yaml) from `configtx.yaml` shows four BFT nodes (also called
+The following [section](https://github.com/mapleaiorg/fabric/blob/main/sampleconfig/configtx.yaml) from `configtx.yaml` shows four BFT nodes (also called
 “consenters”) in the channel:
 
 ```
@@ -161,7 +161,7 @@ It is possible to change these values dynamically at runtime, described in the R
 * `CollectTimeout`: Is the interval after which the node stops listening to `StateTransferResponse` messages, stops collecting information about view metadata from remote nodes.
 
 
-## Block validation policy 
+## Block validation policy
 The block validation policy in a Fabric channel defaults to a policy that requires a signature from any orderer:
 ```
         # BlockValidation specifies what signatures must be included in the block
@@ -186,9 +186,9 @@ Note that your cluster must be operational and able to achieve consensus before 
 As a rule, you should never attempt any configuration changes to the  BFT consenters, such as adding or removing a consenter, or rotating a consenter's certificate, unless all consenters are online and healthy.
 Unless it is a removal of a consenter that is known to be offline.
 
-If you do decide to change these parameters, it is recommended to only attempt such a change during a maintenance cycle. 
-Problems are most likely to occur when a reconfiguration is attempted in clusters with only a few nodes while a node is down. 
-For example, if you have four nodes in your consenters set and one of them is down, it means you have three out of four nodes alive. 
+If you do decide to change these parameters, it is recommended to only attempt such a change during a maintenance cycle.
+Problems are most likely to occur when a reconfiguration is attempted in clusters with only a few nodes while a node is down.
+For example, if you have four nodes in your consenters set and one of them is down, it means you have three out of four nodes alive.
 Extending the cluster to five nodes means until the fifth node finishes replicating, the cluster is not functional.
 To add a new node to the ordering service:
 

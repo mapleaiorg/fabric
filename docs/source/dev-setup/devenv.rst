@@ -10,8 +10,8 @@ In addition to the standard :doc:`../prereqs` for Fabric, the following prerequi
 -  (All platforms) `jq <https://stedolan.github.io/jq/download/>`__
 -  (All platforms) `SoftHSM <https://github.com/opendnssec/SoftHSMv2>`__ use version 2.5 as 2.6 is not operable in this environment
 
-For Linux platforms, including WSL2 on Windows, also required are various build tools such as gnu-make and 
-C compiler. On ubuntu and it's derivatives you can install the required toolset by using the command 
+For Linux platforms, including WSL2 on Windows, also required are various build tools such as gnu-make and
+C compiler. On ubuntu and it's derivatives you can install the required toolset by using the command
 ``sudo apt install build-essential``. Other distributions may already have the appropriate tools installed
 or provide a convenient way to install the various build tools.
 
@@ -62,7 +62,7 @@ Developing on Windows
 
 It is recommended that all development be done within your WSL2 Linux distribution.
 
-Clone the Hyperledger Fabric source
+Clone the MapleAI Fabric source
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 First navigate to https://github.com/hyperledger/fabric and fork the fabric
@@ -178,7 +178,7 @@ few commands.
 
 If those commands completely successfully, you're ready to Go!
 
-If you plan to use the Hyperledger Fabric Gateway application SDKs for Node.js, Java, or Go, then be sure to check out their prerequisites in the Fabric Gateway `documentation <https://hyperledger.github.io/fabric-gateway/>`__.
+If you plan to use the Fabric Gateway application SDKs for Node.js, Java, or Go, then be sure to check out their prerequisites in the Fabric Gateway `documentation <https://hyperledger.github.io/fabric-gateway/>`__.
 
 .. Licensed under Creative Commons Attribution 4.0 International License
    https://creativecommons.org/licenses/by/4.0/

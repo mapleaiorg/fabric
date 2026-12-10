@@ -1,7 +1,7 @@
 Gossip data dissemination protocol
 ==================================
 
-Hyperledger Fabric optimizes blockchain network performance, security,
+MapleAI Fabric optimizes blockchain network performance, security,
 and scalability by dividing workload across transaction execution
 (endorsing and committing) peers and transaction ordering nodes. This
 decoupling of network operations requires a secure, reliable and

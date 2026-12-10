@@ -1,9 +1,10 @@
 # Connect with other writers
 
-**Audience**: Writers who would like to contribute to the Fabric documentation.
+**Audience**: Writers who would like to contribute to the MapleAI Fabric documentation.
 
-This topic gives you general advice on how to contribute to one of the many
-language translations provided by Fabric.
+MapleAI Fabric inherits the documentation model of Hyperledger Fabric. This
+topic gives you general advice on how to contribute to the documentation and to
+the upstream language translations it builds on.
 
 In this topic, we're going to cover:
 
@@ -16,12 +17,14 @@ In this topic, we're going to cover:
 ## Getting started
 
 Before you make a documentation change, you might like to connect with other
-people working on the Fabric documentation. Use any or all of the following
-mechanisms to connect with others.
+people working on the MapleAI Fabric documentation. The channels below are
+hosted by the upstream Hyperledger Fabric project; use them for upstream
+documentation topics, and the repository issue tracker for this distribution's
+own docs.
 
 ## Discord
 
-Hyperledger Fabric uses [Discord](https://discord.com/invite/hyperledger) for
+The upstream Hyperledger Fabric project uses [Discord](https://discord.com/invite/hyperledger) for
 interactive discussions on a variety of project topics.
 Reach out to us on the fabric-documentation channel to discuss documentation
 topics including contributions, questions, feedback, and translation.
@@ -44,7 +47,7 @@ Each workgroup has a list of members and their contact information.
 
 ## Other ways to connect
 
-Hyperledger Fabric has many other collaboration mechanisms such as mailing
+The upstream Hyperledger Fabric project has many other collaboration mechanisms such as mailing
 list and contributor meetings. Find out about these and
 more [here](./CONTRIBUTING.html).
 

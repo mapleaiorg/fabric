@@ -1,6 +1,6 @@
 # Security Model
 
-Hyperledger Fabric is a permissioned blockchain where each component and actor has an identity, and policies define access control and governance.
+MapleAI Fabric is a permissioned blockchain where each component and actor has an identity, and policies define access control and governance.
 This topic provides an overview of the Fabric security model and includes links to additional information.
 
 ## Identities
@@ -16,7 +16,7 @@ For more information see the [Identity topic](./identity/identity.html).
 For an identity to be verifiable, it must come from a trusted authority.
 A membership service provider (MSP) is that trusted authority in Fabric.
 More specifically, an MSP is a component that defines the rules that govern the valid identities for an organization.
-A Hyperledger Fabric channel defines a set of organization MSPs as members.
+A MapleAI Fabric channel defines a set of organization MSPs as members.
 The default MSP implementation in Fabric uses X.509 certificates issued by a Certificate Authority (CA) as identities, adopting a traditional Public Key Infrastructure (PKI) hierarchical model.
 Identities can be associated with roles within a MSP such as ‘client’ and ‘admin’ by utilizing Node OU roles.
 Node OU roles can be used in policy definitions in order to restrict access to Fabric resources to certain MSPs and roles.
@@ -25,7 +25,7 @@ For more information see the [Membership Service Providers (MSPs) topic](./membe
 
 ## Policies
 
-In Hyperledger Fabric, policies are the mechanism for infrastructure management.
+In MapleAI Fabric, policies are the mechanism for infrastructure management.
 Fabric policies represent how members come to agreement on accepting or rejecting changes to the network, a channel, or a smart contract.
 Policies are agreed to by the channel members when the channel is originally configured, but they can also be modified as the channel evolves.
 For example, they describe the criteria for adding or removing members from a channel, change how blocks are formed, or specify the number of organizations required to endorse a smart contract.

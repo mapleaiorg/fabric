@@ -5,7 +5,7 @@
 
 # cryptogen
 
-`cryptogen` is an utility for generating Hyperledger Fabric key material.
+`cryptogen` is an utility for generating MapleAI Fabric key material.
 It is provided as a means of preconfiguring a network for testing purposes.
 It would normally not be used in the operation of a production network.
 
@@ -23,7 +23,7 @@ The ``cryptogen`` command has five subcommands, as follows:
 ```
 usage: cryptogen [<flags>] <command> [<args> ...]
 
-Utility for generating Hyperledger Fabric key material
+Utility for generating MapleAI Fabric key material
 
 Flags:
   --help  Show context-sensitive help (also try --help-long and --help-man).

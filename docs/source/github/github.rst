@@ -4,13 +4,13 @@
 Forking the repository
 ----------------------
 
-To protect the Hyperledger Fabric source code, and maintain a clean state in
-the official GitHub repositories, Hyperledger Fabric GitHub pull requests
+To protect the MapleAI Fabric source code, and maintain a clean state in
+the official GitHub repositories, MapleAI Fabric GitHub pull requests
 are accepted from forked repositories only. The act of forking a GitHub
 repository creates an identical copy of the repository in your personal
 GitHub account. You are then able to edit code and propose these changes
-to the official Hyperledger Fabric repositories you forked the code from via
-the GitHub pull request process.
+to the repository you forked the code from (for this distribution,
+https://github.com/mapleaiorg/fabric) via the GitHub pull request process.
 
 To fork a repository:
 

@@ -118,7 +118,7 @@ Chaincode (Smart Contracts and Digital Assets)
 ----------------------------------------------
 
 :Question:
-  Does Hyperledger Fabric support smart contract logic?
+  Does MapleAI Fabric support smart contract logic?
 
 :Answer:
   Yes. We call this feature :ref:`chaincode`. It is our interpretation of the
@@ -165,7 +165,7 @@ Chaincode (Smart Contracts and Digital Assets)
   containers. Currently, Go, Node.js and Java chaincode are supported.
 
 :Question:
-  Does the Hyperledger Fabric have native currency?
+  Does the MapleAI Fabric have native currency?
 
 :Answer:
   No. However, if you really need a native currency for your chain network,
@@ -224,9 +224,9 @@ Ordering Service
   against raft_ . You can study it to learn more for your own implementation. The ordering service code can be found under
   the `orderer package`_.
 
-.. _consensus package: https://github.com/hyperledger/fabric/blob/release-2.0/orderer/consensus/consensus.go
-.. _raft: https://github.com/hyperledger/fabric/tree/release-2.0/orderer/consensus/etcdraft
-.. _orderer package: https://github.com/hyperledger/fabric/tree/release-2.0/orderer
+.. _consensus package: https://github.com/mapleaiorg/fabric/blob/release-2.0/orderer/consensus/consensus.go
+.. _raft: https://github.com/mapleaiorg/fabric/tree/release-2.0/orderer/consensus/etcdraft
+.. _orderer package: https://github.com/mapleaiorg/fabric/tree/release-2.0/orderer
 
 ..
 

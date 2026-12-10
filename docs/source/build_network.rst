@@ -2,7 +2,7 @@ Building Your First Network
 ===========================
 
 .. note:: The Build your first network (BYFN) tutorial has been removed.
-   If you are getting started with Hyperledger Fabric and would like to deploy
+   If you are getting started with MapleAI Fabric and would like to deploy
    a basic network, see :doc:`test_network`.
    If you are deploying Fabric in production, see the guide for :doc:`deployment_guide_overview`.
 

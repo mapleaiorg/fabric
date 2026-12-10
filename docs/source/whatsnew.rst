@@ -1,7 +1,7 @@
-What's new in Hyperledger Fabric
+What's new in MapleAI Fabric
 ================================
 
-What's New in Hyperledger Fabric v3.1
+What's New in MapleAI Fabric v3.1
 -------------------------------------
 
 Performance optimization - Batching of chaincode writes
@@ -44,13 +44,13 @@ This function is useful when performing bulk operations on all composite keys in
 The new feature requires chaincode to utilize fabric-chaincode-go v2.3.0 or higher.
 
 
-What's New in Hyperledger Fabric v3.0
+What's New in MapleAI Fabric v3.0
 -------------------------------------
 
 Byzantine Fault Tolerant (BFT) ordering service
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Hyperledger Fabric has utilized a Raft crash fault tolerant (CFT) ordering service since version v1.4.
+Fabric has utilized a Raft crash fault tolerant (CFT) ordering service since version v1.4.
 A Byzantine Fault Tolerant (BFT) ordering service can withstand not only crash failures, but also a subset of nodes behaving maliciously.
 Fabric v3.0 is the first release to provide a BFT ordering service based on the
 `SmartBFT <https://arxiv.org/abs/2107.06922>`_ `consensus library <https://github.com/hyperledger/SmartBFT>`_.
@@ -73,10 +73,10 @@ Ed25519 cryptographic algorithm is now supported in addition to ECDSA for MSP fu
 
 Channel capability `V3_0` must be enabled to utilize certificates with Ed25519 keys.
 
-Hyperledger Fabric v2.5
+MapleAI Fabric v2.5
 -----------------------
 
-Hyperledger Fabric v2.5 remains the long-term support (LTS) release for production users.
+Fabric v2.5 remains the long-term support (LTS) release for production users.
 Check out the `What's New in v2.5 topic <https://hyperledger-fabric.readthedocs.io/en/release-2.5/whatsnew.html>`_
 to learn about features since the prior v2.2 LTS release, including
 the ability to manage channels without a system channel,
@@ -86,7 +86,7 @@ and the new Fabric Gateway and related client application libraries.
 Upgrading to Fabric v2.5
 ^^^^^^^^^^^^^^^^^^^^^^^^
 
-Hyperledger Fabric v2.5 will be maintained for an extended period of time.
+Fabric v2.5 will be maintained for an extended period of time.
 Users of prior versions are encouraged to upgrade to Fabric v2.5 to continue receiving fixes and security updates in subsequent v2.5.x releases.
 A simple in-place upgrade from the prior Fabric v2.2 LTS release is possible.
 If you would like to upgrade from earlier releases there are additional considerations.

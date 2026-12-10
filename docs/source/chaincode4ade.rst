@@ -31,7 +31,7 @@ Fabric Contract API
 -------------------
 
 The ``fabric-contract-api`` provides the contract interface, a high level API for application developers to implement Smart Contracts.
-Within Hyperledger Fabric, Smart Contracts are also known as Chaincode. Working with this API provides a high level entry point to writing business logic.
+Within MapleAI Fabric, Smart Contracts are also known as Chaincode. Working with this API provides a high level entry point to writing business logic.
 Documentation of the Fabric Contract API for different languages can be found at the links below:
 
   - `Go <https://godoc.org/github.com/hyperledger/fabric-contract-api-go/contractapi>`__

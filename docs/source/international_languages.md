@@ -1,9 +1,10 @@
 # Creating a new translation
 
-**Audience**: Writers who would like to create a new Fabric translation.
+**Audience**: Writers who would like to work on a Fabric documentation translation.
 
-If the Hyperledger Fabric documentation is not available in your chosen language
-then why not start a new language translation? It's relatively easy to get
+Language translations are managed by the upstream Hyperledger Fabric project in
+the `fabric-docs-i18n` repository. If the upstream documentation is not available
+in your chosen language then why not start a new language translation? It's relatively easy to get
 started, and creating a new language translation can be a very satisfying
 activity for you and other Fabric users.
 
@@ -14,8 +15,9 @@ In this topic, we're going to cover:
 
 ## Introduction
 
-Hyperledger Fabric documentation is being translated into many different
-languages. For example:
+The upstream Hyperledger Fabric documentation is being translated into many different
+languages; these translations remain authoritative for the corresponding
+upstream content. For example:
 
 * [Chinese](https://github.com/hyperledger/fabric-docs-i18n/tree/main/docs/locale/zh_CN)
 * [Malayalam](https://github.com/hyperledger/fabric-docs-i18n/tree/main/docs/locale/ml_IN)
@@ -229,8 +231,8 @@ order of translation in your workgroup.
   This topic covers the latest features in Hyperledger Fabric.
 
 
-Finally, we wish you good luck, and thank you for your contribution to
-Hyperledger Fabric.
+Finally, we wish you good luck, and thank you for your contribution to the
+upstream Hyperledger Fabric documentation.
 
 <!--- Licensed under Creative Commons Attribution 4.0 International License
 https://creativecommons.org/licenses/by/4.0/ -->
