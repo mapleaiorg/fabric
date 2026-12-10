@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# A modified version of the Fabric bootstrap script
+# A modified version of the MapleAI Fabric bootstrap script
 # Use positional arguments to select components to install
 #
 # Has exactly the same functional power of bootstrap.sh
@@ -36,8 +36,13 @@ PLATFORM=${OS}-${ARCH}
 # Fabric < 1.2 uses uname -m for architecture.
 MARCH=$(uname -m)
 
+# MapleAI Fabric publishes its platform images under ghcr.io/mapleaiorg; the
+# fabric-ca image is still consumed from the upstream Hyperledger project.
+MAPLEAI_NAMESPACE=mapleaiorg
 HYPERLEDGER_NAMESPACE=hyperledger
-DOCKER_NAMESPACE="${FABRIC_DOCKER_REGISTRY:-${HYPERLEDGER_NAMESPACE}}"
+# Namespace used for local (re-)tagging of pulled images; matches the DOCKER_NS
+# default in docker-env.mk. Override with FABRIC_DOCKER_REGISTRY.
+DOCKER_NAMESPACE="${FABRIC_DOCKER_REGISTRY:-mapleai}"
 
 
 die()
@@ -191,7 +196,7 @@ dockerComponentRegistry() {
             echo -n "$(dockerCARegistry "${image_version}")/${HYPERLEDGER_NAMESPACE}"
             ;;
         *)
-            echo -n "$(dockerFabricRegistry "${image_version}")/${HYPERLEDGER_NAMESPACE}"
+            echo -n "$(dockerFabricRegistry "${image_version}")/${MAPLEAI_NAMESPACE}"
             ;;
     esac
 }
@@ -209,17 +214,10 @@ dockerCARegistry() {
     esac
 }
 
+# MapleAI Fabric publishes its platform images to GitHub Container Registry only
+# (regardless of the requested version); no Docker Hub namespace is maintained.
 dockerFabricRegistry() {
-    local version="$1"
-
-    case "${version}" in
-        1.*|2.[0-4].*|2.5.[0-9]|2.5.10|3.0.0)
-            echo -n 'docker.io'
-            ;;
-        *)
-            echo -n 'ghcr.io'
-            ;;
-    esac
+    echo -n 'ghcr.io'
 }
 
 cloneSamplesRepo() {
@@ -268,14 +266,14 @@ download() {
 }
 
 pullBinaries() {
-    echo "===> Downloading version ${FABRIC_TAG} platform specific fabric binaries"
-    download "${BINARY_FILE}" "https://github.com/hyperledger/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
+    echo "===> Downloading version ${FABRIC_TAG} platform specific MapleAI Fabric binaries"
+    download "${BINARY_FILE}" "https://github.com/mapleaiorg/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
     local rc=$?
     # windows-arm64 binaries are not published for older releases, fall back to windows-amd64 (runs under emulation)
     if [ $rc -eq 22 ] && [ "${PLATFORM}" = "windows-arm64" ]; then
         echo "===> windows-arm64 binaries are not available for ${VERSION}, falling back to windows-amd64"
-        BINARY_FILE=hyperledger-fabric-windows-amd64-${VERSION}.tar.gz
-        download "${BINARY_FILE}" "https://github.com/hyperledger/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
+        BINARY_FILE=mapleai-fabric-windows-amd64-${VERSION}.tar.gz
+        download "${BINARY_FILE}" "https://github.com/mapleaiorg/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
         rc=$?
     fi
     if [ $rc -eq 22 ]; then
@@ -313,8 +311,8 @@ pullImages() {
         echo "===> Pulling fabric ca Image"
         CA_IMAGE=(ca)
         singleImagePull "${CA_TAG}" "${CA_IMAGE[@]}"
-        echo "===> List out hyperledger images"
-        ${CONTAINER_CLI} images | grep hyperledger
+        echo "===> List out MapleAI Fabric images"
+        ${CONTAINER_CLI} images | grep -E "hyperledger|mapleai"
     else
         echo "========================================================="
         echo "${CONTAINER_CLI} not installed, bypassing download of Fabric images"
@@ -347,7 +345,7 @@ if [[ $VERSION =~ ^2\.[0-4]\.* ]]; then
   PLATFORM=$(echo $PLATFORM | sed 's/darwin-arm64/darwin-amd64/g')
 fi
 
-BINARY_FILE=hyperledger-fabric-${PLATFORM}-${VERSION}.tar.gz
+BINARY_FILE=mapleai-fabric-${PLATFORM}-${VERSION}.tar.gz
 # fabric-ca does not publish windows-arm64 binaries, use windows-amd64 (runs under emulation)
 CA_PLATFORM=$(echo $PLATFORM | sed 's/windows-arm64/windows-amd64/g')
 CA_BINARY_FILE=hyperledger-fabric-ca-${CA_PLATFORM}-${CA_VERSION}.tar.gz
@@ -371,14 +369,14 @@ fi
 
 if [[ "${_arg_comp[@]}" =~ (^| |,)b(inary)? ]]; then
         echo
-        echo "Pull Hyperledger Fabric binaries"
+        echo "Pull MapleAI Fabric binaries"
         echo
         pullBinaries
 fi
 
 if [[ "${_arg_comp[@]}" =~ (^| |,)p(odman)? ]]; then
         echo
-        echo "Pull Hyperledger Fabric podman images"
+        echo "Pull MapleAI Fabric podman images"
         echo
         CONTAINER_CLI=podman
         pullImages
@@ -386,7 +384,7 @@ fi
 
 if [[ "${_arg_comp[@]}" =~ (^| |,)d(ocker)? ]]; then
         echo
-        echo "Pull Hyperledger Fabric docker images"
+        echo "Pull MapleAI Fabric docker images"
         echo
         CONTAINER_CLI=docker
         pullImages

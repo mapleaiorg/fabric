@@ -21,7 +21,7 @@
 
 <!--- Required for MapleAI Fabric. -->
 
-- [ ] Does **not** break Go import path `github.com/hyperledger/fabric`
+- [ ] Does **not** break the Go import path `github.com/mapleaiorg/fabric`
 - [ ] Does **not** rename protocol / MSP / capability identifiers (or documents an intentional break)
 - [ ] Retains Apache-2.0 copyright headers / NOTICE obligations
 - [ ] If Docker-related: documents `DOCKER_NS` / label impact

@@ -73,7 +73,7 @@ linters:
           files:
             - "!**/common/ledger/util/dbfactory/*.go"
           deny:
-            - pkg: "github.com/hyperledger/fabric/common/ledger/util/leveldbhelper"
+            - pkg: "github.com/mapleaiorg/fabric/common/ledger/util/leveldbhelper"
               desc: "the 'leveldbhelper' package may only be imported by the 'common/ledger/util/dbfactory' package"
     govet:
       settings:

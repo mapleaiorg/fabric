@@ -1,8 +1,12 @@
 #!/bin/bash
 #
 # Copyright IBM Corp. All Rights Reserved.
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
+#
+# MapleAI Fabric bootstrap script (derived from the upstream Hyperledger Fabric
+# bootstrap script). Downloads MapleAI Fabric binaries and container images.
 #
 
 # if version not passed in, default to latest released version
@@ -10,7 +14,7 @@ VERSION=2.5.16
 # if ca version not passed in, default to latest released version
 CA_VERSION=1.5.17
 
-REGISTRY=${FABRIC_DOCKER_REGISTRY:-docker.io/hyperledger}
+REGISTRY=${FABRIC_DOCKER_REGISTRY:-ghcr.io/mapleaiorg}
 
 OS=$(uname -s|tr '[:upper:]' '[:lower:]'|sed -e 's/mingw64_nt.*/windows/' -e 's/msys_nt.*/windows/' -e 's/cygwin_nt.*/windows/')
 ARCH=$(uname -m | sed 's/x86_64/amd64/g' | sed 's/aarch64/arm64/g')
@@ -101,14 +105,14 @@ download() {
 }
 
 pullBinaries() {
-    echo "===> Downloading version ${FABRIC_TAG} platform specific fabric binaries"
-    download "${BINARY_FILE}" "https://github.com/hyperledger/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
+    echo "===> Downloading version ${FABRIC_TAG} platform specific MapleAI Fabric binaries"
+    download "${BINARY_FILE}" "https://github.com/mapleaiorg/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
     local rc=$?
     # windows-arm64 binaries are not published for older releases, fall back to windows-amd64 (runs under emulation)
     if [ $rc -eq 22 ] && [ "${PLATFORM}" = "windows-arm64" ]; then
         echo "===> windows-arm64 binaries are not available for ${VERSION}, falling back to windows-amd64"
-        BINARY_FILE=hyperledger-fabric-windows-amd64-${VERSION}.tar.gz
-        download "${BINARY_FILE}" "https://github.com/hyperledger/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
+        BINARY_FILE=mapleai-fabric-windows-amd64-${VERSION}.tar.gz
+        download "${BINARY_FILE}" "https://github.com/mapleaiorg/fabric/releases/download/v${VERSION}/${BINARY_FILE}"
         rc=$?
     fi
     if [ $rc -eq 22 ]; then
@@ -145,8 +149,8 @@ pullDockerImages() {
         echo "===> Pulling fabric ca Image"
         CA_IMAGE=(ca)
         dockerPull "${CA_TAG}" "${CA_IMAGE[@]}"
-        echo "===> List out hyperledger docker images"
-        ${CONTAINER_CLI} images | grep hyperledger
+        echo "===> List out MapleAI Fabric docker images"
+        ${CONTAINER_CLI} images | grep -E "hyperledger|mapleai"
     else
         echo "========================================================="
         echo "${CONTAINER_CLI} not installed, bypassing download of Fabric images"
@@ -187,7 +191,7 @@ if [[ $VERSION =~ ^2\.[0-4]\.* ]]; then
   PLATFORM=$(echo $PLATFORM | sed 's/darwin-arm64/darwin-amd64/g')
 fi
 
-BINARY_FILE=hyperledger-fabric-${PLATFORM}-${VERSION}.tar.gz
+BINARY_FILE=mapleai-fabric-${PLATFORM}-${VERSION}.tar.gz
 # fabric-ca does not publish windows-arm64 binaries, use windows-amd64 (runs under emulation)
 CA_PLATFORM=$(echo $PLATFORM | sed 's/windows-arm64/windows-amd64/g')
 CA_BINARY_FILE=hyperledger-fabric-ca-${CA_PLATFORM}-${CA_VERSION}.tar.gz
@@ -216,13 +220,13 @@ if [ "$SAMPLES" == "true" ]; then
 fi
 if [ "$BINARIES" == "true" ]; then
     echo
-    echo "Pull Hyperledger Fabric binaries"
+    echo "Pull MapleAI Fabric binaries"
     echo
     pullBinaries
 fi
 if [ "$DOCKER" == "true" ]; then
     echo
-    echo "Pull Hyperledger Fabric docker images"
+    echo "Pull MapleAI Fabric docker images"
     echo
     pullDockerImages
 fi

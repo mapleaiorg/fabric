@@ -77,16 +77,16 @@ Organizations:
 #
 #   CAPABILITIES
 #
-#   This section defines the capabilities of fabric network. This is a new
-#   concept as of v1.1.0 and should not be utilized in mixed networks with
+#   This section defines the capabilities of a MapleAI Fabric network. This is
+#   a new concept as of v1.1.0 and should not be utilized in mixed networks with
 #   v1.0.x peers and orderers.  Capabilities define features which must be
-#   present in a fabric binary for that binary to safely participate in the
-#   fabric network.  For instance, if a new MSP type is added, newer binaries
-#   might recognize and validate the signatures from this type, while older
-#   binaries without this support would be unable to validate those
-#   transactions.  This could lead to different versions of the fabric binaries
-#   having different world states.  Instead, defining a capability for a channel
-#   informs those binaries without this capability that they must cease
+#   present in a MapleAI Fabric binary for that binary to safely participate in
+#   the MapleAI Fabric network.  For instance, if a new MSP type is added, newer
+#   binaries might recognize and validate the signatures from this type, while
+#   older binaries without this support would be unable to validate those
+#   transactions.  This could lead to different versions of the MapleAI Fabric
+#   binaries having different world states.  Instead, defining a capability for a
+#   channel informs those binaries without this capability that they must cease
 #   processing transactions until they have been upgraded.  For v1.0.x if any
 #   capabilities are defined (including a map with all capabilities turned off)
 #   then the v1.0.x peer will deliberately crash.
@@ -121,7 +121,7 @@ Capabilities:
   # Set the value of the capability to true to require it.
   Application: &ApplicationCapabilities
     # V2.5 for Application enables the new non-backwards compatible
-    # features of fabric v2.5, namely the ability to purge private data.
+    # features of MapleAI Fabric v2.5, namely the ability to purge private data.
     # Prior to enabling V2.5 application capabilities, ensure that all
     # peers on a channel are at v2.5.0 or later.
     V2_5: true
@@ -271,7 +271,7 @@ Orderer: &OrdererDefaults
 
   # Batch Size: Controls the number of messages batched into a block.
   # The orderer views messages opaquely, but typically, messages may
-  # be considered to be Fabric transactions.  The 'batch' is the group
+  # be considered to be MapleAI Fabric transactions.  The 'batch' is the group
   # of messages in the 'data' field of the block.  Blocks will be a few kb
   # larger than the batch size, when signatures, hashes, and other metadata
   # is applied.

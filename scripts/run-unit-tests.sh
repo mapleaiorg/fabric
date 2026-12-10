@@ -14,12 +14,12 @@ excluded_packages=(
 )
 
 no_coverage_packages=(
-    "github.com/hyperledger/fabric/core/handlers/library"
+    "github.com/mapleaiorg/fabric/core/handlers/library"
 )
 
 # packages which need to be tested with build tag pkcs11
 pkcs11_packages=(
-    "github.com/hyperledger/fabric/internal/peer/common"
+    "github.com/mapleaiorg/fabric/internal/peer/common"
 )
 
 # join array elements by the specified string
@@ -51,7 +51,7 @@ packages_diff() {
     git -C "${base_dir}" diff --no-commit-id --name-only -r "${1:-HEAD}" |
         (grep '.go$' || true) | \
         sed 's%/[^/]*$%%' | sort -u | \
-        awk '{print "github.com/hyperledger/fabric/"$1}'
+        awk '{print "github.com/mapleaiorg/fabric/"$1}'
 }
 
 # obtain list of changed packages for verification
@@ -131,7 +131,7 @@ run_tests_with_coverage() {
 
 main() {
     # default behavior is to run all tests
-    local -a package_spec=("${TEST_PKGS:-github.com/hyperledger/fabric/...}")
+    local -a package_spec=("${TEST_PKGS:-github.com/mapleaiorg/fabric/...}")
 
     # when running a "verify" job, only test packages that have changed
     if [ "${JOB_TYPE}" = "VERIFY" ]; then

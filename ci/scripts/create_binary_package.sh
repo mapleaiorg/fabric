@@ -1,5 +1,6 @@
 #!/bin/bash
 # Copyright IBM Corp. All Rights Reserved.
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
 set -euo pipefail
@@ -23,4 +24,4 @@ fi
 # Trim the semrev 'v' from the start of the RELEASE attribute
 VERSION=$(echo $RELEASE | sed -e  's/^v\(.*\)/\1/')
 
-tar -czvf "hyperledger-fabric-${TARGET}-${VERSION}.tar.gz" bin config builders
+tar -czvf "mapleai-fabric-${TARGET}-${VERSION}.tar.gz" bin config builders

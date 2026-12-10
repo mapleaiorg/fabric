@@ -4,8 +4,8 @@
 
 repository:
   name: fabric
-  description: MapleAI Fabric — universal programmable state intelligence
-    (MapleAI distribution of Hyperledger Fabric)
+  description: MapleAI Fabric — Programmable State Intelligence
+    (independent MapleAI distribution of Hyperledger Fabric)
   homepage: https://github.com/mapleaiorg/fabric
   default_branch: main
   has_downloads: true

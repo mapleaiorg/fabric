@@ -214,7 +214,7 @@ General:
       # bytes before any authentication check runs, so the worst-case
       # pre-auth memory is BroadcastPreAuth x MaxRecvMsgSize, and only
       # until the first message arrives or the stream idle timeout
-      # expires. The default of 64 covers fabric's own exercised fan-out
+      # expires. The default of 64 covers MapleAI Fabric's own exercised fan-out
       # (the integration TPS measurement opens 50 concurrent broadcast
       # streams to one orderer before releasing them to send) plus
       # reconnect churn; at the sample 100 MiB MaxRecvMsgSize the

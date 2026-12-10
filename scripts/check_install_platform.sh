@@ -51,7 +51,7 @@ check() {
         bash "${SCRIPTS_DIR}/${script}" "${args[@]}" > /dev/null 2>&1)
     local rc=$?
     local got
-    got=$(sed -e 's/^hyperledger-//' -e 's/-[0-9][0-9.]*\.tar\.gz$//' "${TMP_DIR}/log" | tr '\n' ' ' | sed 's/ $//')
+    got=$(sed -e 's/^hyperledger-//' -e 's/^mapleai-//' -e 's/-[0-9][0-9.]*\.tar\.gz$//' "${TMP_DIR}/log" | tr '\n' ' ' | sed 's/ $//')
 
     if [ "${rc}" -ne "${want_rc}" ] || [ "${got}" != "${want}" ]; then
         echo "FAIL: ${script} uname=${uname_s}/${uname_m} missing='${missing}'"
