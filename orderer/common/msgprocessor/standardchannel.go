@@ -10,11 +10,11 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	"github.com/hyperledger/fabric/common/policies"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	"github.com/hyperledger/fabric/orderer/common/localconfig"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	"github.com/mapleaiorg/fabric/orderer/common/localconfig"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

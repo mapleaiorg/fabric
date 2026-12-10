@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/cryptogen/metadata"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/metadata"
 	"github.com/stretchr/testify/require"
 )
 

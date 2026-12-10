@@ -13,11 +13,11 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/configtx/test"
-	"github.com/hyperledger/fabric/core/ledger/ledgermgmt"
-	"github.com/hyperledger/fabric/core/ledger/ledgermgmt/ledgermgmttest"
-	"github.com/hyperledger/fabric/core/ledger/snapshotgrpc/mock"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/configtx/test"
+	"github.com/mapleaiorg/fabric/core/ledger/ledgermgmt"
+	"github.com/mapleaiorg/fabric/core/ledger/ledgermgmt/ledgermgmttest"
+	"github.com/mapleaiorg/fabric/core/ledger/snapshotgrpc/mock"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/stretchr/testify/require"
 )
 

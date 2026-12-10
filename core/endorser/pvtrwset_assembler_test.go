@@ -14,8 +14,8 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/rwset"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/ledger/mock"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger/mock"
 	"github.com/stretchr/testify/require"
 )
 

@@ -11,7 +11,7 @@ import (
 	"math/rand/v2"
 	"sort"
 
-	"github.com/hyperledger/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
 )
 
 // Filter filters and sorts the given endorsers

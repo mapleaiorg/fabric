@@ -19,11 +19,11 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp/factory"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/configtx"
-	"github.com/hyperledger/fabric/internal/configtxgen/encoder"
-	"github.com/hyperledger/fabric/internal/configtxgen/genesisconfig"
-	"github.com/hyperledger/fabric/internal/configtxgen/metadata"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/configtx"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/encoder"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/genesisconfig"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/metadata"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

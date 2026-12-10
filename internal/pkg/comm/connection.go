@@ -12,8 +12,8 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	"github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/msp"
 	"google.golang.org/grpc/credentials"
 )
 

@@ -11,7 +11,7 @@ import (
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/orderer/common/msgprocessor/mocks"
+	"github.com/mapleaiorg/fabric/orderer/common/msgprocessor/mocks"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

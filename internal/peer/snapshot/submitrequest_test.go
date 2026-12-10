@@ -10,7 +10,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/peer/snapshot/mock"
+	"github.com/mapleaiorg/fabric/internal/peer/snapshot/mock"
 	"github.com/onsi/gomega/gbytes"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/types/known/emptypb"

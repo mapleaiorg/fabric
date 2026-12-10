@@ -17,12 +17,12 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/discovery"
 	pm "github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/common/policydsl"
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	. "github.com/hyperledger/fabric/internal/test"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/policydsl"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	. "github.com/mapleaiorg/fabric/internal/test"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/protoutil"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -108,7 +108,7 @@ var _ = Describe("DiscoveryService", func() {
 			chaincodeWhenNoAnchorPeers := nwo.Chaincode{
 				Name:            "mycc",
 				Version:         "0.0",
-				Path:            components.Build("github.com/hyperledger/fabric/integration/chaincode/simple/cmd"),
+				Path:            components.Build("github.com/mapleaiorg/fabric/integration/chaincode/simple/cmd"),
 				Lang:            "binary",
 				PackageFile:     filepath.Join(testDir, "simplecc.tar.gz"),
 				Ctor:            `{"Args":["init","a","100","b","200"]}`,
@@ -358,7 +358,7 @@ var _ = Describe("DiscoveryService", func() {
 			Expect(sess.Err).To(gbytes.Say(`failed constructing descriptor for chaincodes:{name:"mycc-lifecycle"`))
 
 			By("deploying chaincode using org1 and org2")
-			chaincodePath := components.Build("github.com/hyperledger/fabric/integration/chaincode/simple/cmd")
+			chaincodePath := components.Build("github.com/mapleaiorg/fabric/integration/chaincode/simple/cmd")
 			chaincode := nwo.Chaincode{
 				Name:                "mycc-lifecycle",
 				Version:             "1.0",

@@ -9,9 +9,9 @@ package privdata
 import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/chaincode/implicitcollection"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/core/chaincode/implicitcollection"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 var logger = flogging.MustGetLogger("common.privdata")

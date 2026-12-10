@@ -8,9 +8,9 @@ package gossip
 
 import (
 	mspproto "github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/msp/mgmt"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/msp/mgmt"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 // DeserializersManager is a support interface to

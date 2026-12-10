@@ -4,7 +4,7 @@ package mocks
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/internal/pkg/gateway/ledger"
+	"github.com/mapleaiorg/fabric/internal/pkg/gateway/ledger"
 )
 
 type Provider struct {

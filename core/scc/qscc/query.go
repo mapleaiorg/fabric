@@ -13,9 +13,9 @@ import (
 	"github.com/hyperledger/fabric-chaincode-go/v2/shim"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/aclmgmt"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/core/aclmgmt"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 // LedgerGetter gets the PeerLedger associated with a channel.

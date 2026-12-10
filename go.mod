@@ -1,4 +1,4 @@
-module github.com/hyperledger/fabric
+module github.com/mapleaiorg/fabric
 
 go 1.27.3
 

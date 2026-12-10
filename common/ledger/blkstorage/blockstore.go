@@ -11,8 +11,8 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/snapshot"
+	"github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/snapshot"
 )
 
 // BlockStore - filesystem based implementation for `BlockStore`

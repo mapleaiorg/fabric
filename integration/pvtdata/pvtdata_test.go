@@ -24,13 +24,13 @@ import (
 	mspp "github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/crypto"
-	"github.com/hyperledger/fabric/core/ledger/util"
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	"github.com/hyperledger/fabric/integration/pvtdata/marblechaincodeutil"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/crypto"
+	"github.com/mapleaiorg/fabric/core/ledger/util"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/pvtdata/marblechaincodeutil"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/protoutil"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -84,7 +84,7 @@ var _ = Describe("PrivateData", func() {
 			testChaincode := nwo.Chaincode{
 				Name:         "marblesp",
 				Version:      "1.0",
-				Path:         components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:         components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Ctor:         `{"Args":["init"]}`,
 				InitRequired: true,
 				Lang:         "binary",
@@ -110,7 +110,7 @@ var _ = Describe("PrivateData", func() {
 			testChaincodeHighRequiredPeerCount := nwo.Chaincode{
 				Name:              "marblespHighRequiredPeerCount",
 				Version:           "1.0",
-				Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Lang:              "binary",
 				PackageFile:       filepath.Join(network.RootDir, "marbles-pvtdata.tar.gz"),
 				Label:             "marblesp",
@@ -150,7 +150,7 @@ var _ = Describe("PrivateData", func() {
 				testChaincode := nwo.Chaincode{
 					Name:              "marblesp",
 					Version:           "1.0",
-					Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+					Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 					Ctor:              `{"Args":["init"]}`,
 					InitRequired:      true,
 					Lang:              "binary",
@@ -213,7 +213,7 @@ var _ = Describe("PrivateData", func() {
 			testChaincode := nwo.Chaincode{
 				Name:         "marblesp",
 				Version:      "1.0",
-				Path:         components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:         components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Ctor:         `{"Args":["init"]}`,
 				InitRequired: true,
 				Lang:         "binary",
@@ -305,7 +305,7 @@ var _ = Describe("PrivateData", func() {
 			chaincode := nwo.Chaincode{
 				Name:              "marblesp",
 				Version:           "1.0",
-				Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Ctor:              `{"Args":["init"]}`,
 				InitRequired:      true,
 				Lang:              "binary",
@@ -414,7 +414,7 @@ var _ = Describe("PrivateData", func() {
 			newLifecycleChaincode = nwo.Chaincode{
 				Name:              "marblesp",
 				Version:           "1.0",
-				Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Lang:              "binary",
 				PackageFile:       filepath.Join(network.RootDir, "marbles-pvtdata.tar.gz"),
 				Label:             "marbles-private-20",
@@ -705,7 +705,7 @@ var _ = Describe("PrivateData", func() {
 			newLifecycleChaincode = nwo.Chaincode{
 				Name:              "marblesp",
 				Version:           "1.0",
-				Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Lang:              "binary",
 				PackageFile:       filepath.Join(network.RootDir, "marbles-pvtdata.tar.gz"),
 				Label:             "marbles-private-20",

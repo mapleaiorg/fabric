@@ -12,8 +12,8 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/metrics"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/common/semaphore"
-	"github.com/hyperledger/fabric/orderer/common/localconfig"
+	"github.com/mapleaiorg/fabric/common/semaphore"
+	"github.com/mapleaiorg/fabric/orderer/common/localconfig"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"

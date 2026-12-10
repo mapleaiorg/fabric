@@ -11,7 +11,7 @@ import (
 	"os"
 
 	"github.com/hyperledger/fabric-chaincode-go/v2/shim"
-	"github.com/hyperledger/fabric/integration/chaincode/multi"
+	"github.com/mapleaiorg/fabric/integration/chaincode/multi"
 )
 
 func main() {

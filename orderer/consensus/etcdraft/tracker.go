@@ -12,7 +12,7 @@ import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-lib-go/common/metrics"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer/etcdraft"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"go.etcd.io/raft/v3"
 )
 

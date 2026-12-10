@@ -4,8 +4,8 @@ package mock
 import (
 	"sync"
 
-	ledgera "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/core/ledger"
+	ledgera "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger"
 )
 
 type TxSimulator struct {

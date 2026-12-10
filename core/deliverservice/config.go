@@ -12,10 +12,10 @@ import (
 	"slices"
 	"time"
 
-	"github.com/hyperledger/fabric/common/deliverclient/orderers"
-	"github.com/hyperledger/fabric/common/viperutil"
-	"github.com/hyperledger/fabric/core/config"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/common/deliverclient/orderers"
+	"github.com/mapleaiorg/fabric/common/viperutil"
+	"github.com/mapleaiorg/fabric/core/config"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/pkg/errors"
 	"github.com/spf13/viper"
 )

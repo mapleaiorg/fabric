@@ -10,9 +10,9 @@ import (
 	"errors"
 
 	lb "github.com/hyperledger/fabric-protos-go-apiv2/peer/lifecycle"
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle"
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle/mock"
-	"github.com/hyperledger/fabric/core/scc"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle/mock"
+	"github.com/mapleaiorg/fabric/core/scc"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

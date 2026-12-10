@@ -6,7 +6,7 @@ import (
 	"time"
 
 	mspa "github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/msp"
 )
 
 type Identity struct {

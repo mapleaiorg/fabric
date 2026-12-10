@@ -11,13 +11,13 @@ import (
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	mspproto "github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	"github.com/hyperledger/fabric/common/genesis"
-	"github.com/hyperledger/fabric/core/config/configtest"
-	"github.com/hyperledger/fabric/internal/configtxgen/encoder"
-	"github.com/hyperledger/fabric/internal/configtxgen/genesisconfig"
-	"github.com/hyperledger/fabric/internal/pkg/txflags"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/common/genesis"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/encoder"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/genesisconfig"
+	"github.com/mapleaiorg/fabric/internal/pkg/txflags"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 var logger = flogging.MustGetLogger("common.configtx.test")

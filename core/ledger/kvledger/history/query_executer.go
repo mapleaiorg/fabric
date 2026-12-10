@@ -9,10 +9,10 @@ package history
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/queryresult"
-	commonledger "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/blkstorage"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/rwsetutil"
-	"github.com/hyperledger/fabric/protoutil"
+	commonledger "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/blkstorage"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/rwsetutil"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

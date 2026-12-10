@@ -13,7 +13,7 @@ import (
 
 	"github.com/bits-and-blooms/bitset"
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/rwset"
-	"github.com/hyperledger/fabric/core/ledger/internal/version"
+	"github.com/mapleaiorg/fabric/core/ledger/internal/version"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/encoding/protowire"
 	"google.golang.org/protobuf/proto"

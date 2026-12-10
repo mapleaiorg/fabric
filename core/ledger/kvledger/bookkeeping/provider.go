@@ -9,8 +9,8 @@ package bookkeeping
 import (
 	"fmt"
 
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
 )
 
 // Category is an enum type for representing the bookkeeping of different type

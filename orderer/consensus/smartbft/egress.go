@@ -13,8 +13,8 @@ import (
 	protos "github.com/hyperledger/SmartBFT/smartbftprotos"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/orderer/common/cluster"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/orderer/common/cluster"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"google.golang.org/protobuf/proto"
 )
 

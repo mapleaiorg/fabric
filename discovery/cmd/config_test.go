@@ -12,9 +12,9 @@ import (
 
 	discprotos "github.com/hyperledger/fabric-protos-go-apiv2/discovery"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/cmd/common"
-	discovery "github.com/hyperledger/fabric/discovery/cmd"
-	"github.com/hyperledger/fabric/discovery/cmd/mocks"
+	"github.com/mapleaiorg/fabric/cmd/common"
+	discovery "github.com/mapleaiorg/fabric/discovery/cmd"
+	"github.com/mapleaiorg/fabric/discovery/cmd/mocks"
 	"github.com/pkg/errors"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"

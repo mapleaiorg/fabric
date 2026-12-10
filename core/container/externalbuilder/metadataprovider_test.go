@@ -11,7 +11,7 @@ import (
 	"bytes"
 	"io"
 
-	"github.com/hyperledger/fabric/core/container/externalbuilder"
+	"github.com/mapleaiorg/fabric/core/container/externalbuilder"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

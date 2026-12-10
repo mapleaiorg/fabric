@@ -9,8 +9,8 @@ package library
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/core/handlers/auth"
-	"github.com/hyperledger/fabric/core/handlers/decoration"
+	"github.com/mapleaiorg/fabric/core/handlers/auth"
+	"github.com/mapleaiorg/fabric/core/handlers/decoration"
 	"github.com/stretchr/testify/require"
 )
 

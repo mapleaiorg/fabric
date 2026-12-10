@@ -7,12 +7,12 @@ SPDX-License-Identifier: Apache-2.0
 package kvledger
 
 import (
-	"github.com/hyperledger/fabric/common/ledger/blkstorage"
-	"github.com/hyperledger/fabric/core/ledger/confighistory"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/bookkeeping"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/history"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/privacyenabledstate"
-	"github.com/hyperledger/fabric/core/ledger/pvtdatastorage"
+	"github.com/mapleaiorg/fabric/common/ledger/blkstorage"
+	"github.com/mapleaiorg/fabric/core/ledger/confighistory"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/bookkeeping"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/history"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/privacyenabledstate"
+	"github.com/mapleaiorg/fabric/core/ledger/pvtdatastorage"
 )
 
 type ledgerDataRemover struct {

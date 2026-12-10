@@ -4,7 +4,7 @@ package mock
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger"
 )
 
 type SimpleQueryExecutor struct {

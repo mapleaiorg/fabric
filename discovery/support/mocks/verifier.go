@@ -4,7 +4,7 @@ package mocks
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 type Verifier struct {

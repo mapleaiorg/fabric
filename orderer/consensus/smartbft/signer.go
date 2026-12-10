@@ -9,9 +9,9 @@ package smartbft
 import (
 	"github.com/hyperledger/SmartBFT/pkg/types"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/crypto"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/crypto"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 //go:generate mockery --dir . --name SignerSerializer --case underscore --with-expecter=true --output mocks

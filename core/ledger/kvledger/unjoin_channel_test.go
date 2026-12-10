@@ -9,8 +9,8 @@ package kvledger
 import (
 	"testing"
 
-	configtxtest "github.com/hyperledger/fabric/common/configtx/test"
-	"github.com/hyperledger/fabric/core/ledger/mock"
+	configtxtest "github.com/mapleaiorg/fabric/common/configtx/test"
+	"github.com/mapleaiorg/fabric/core/ledger/mock"
 	"github.com/stretchr/testify/require"
 )
 

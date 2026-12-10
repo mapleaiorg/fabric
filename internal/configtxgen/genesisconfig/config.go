@@ -17,9 +17,9 @@ import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer/etcdraft"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer/smartbft"
-	"github.com/hyperledger/fabric/common/viperutil"
-	cf "github.com/hyperledger/fabric/core/config"
-	"github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/common/viperutil"
+	cf "github.com/mapleaiorg/fabric/core/config"
+	"github.com/mapleaiorg/fabric/msp"
 )
 
 const (

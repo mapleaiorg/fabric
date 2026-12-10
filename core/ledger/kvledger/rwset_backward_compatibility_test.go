@@ -12,11 +12,11 @@ import (
 	"testing"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/ledger/testutil"
-	"github.com/hyperledger/fabric/common/util"
-	lgr "github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/ledger/mock"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/ledger/testutil"
+	"github.com/mapleaiorg/fabric/common/util"
+	lgr "github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger/mock"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/stretchr/testify/require"
 )
 

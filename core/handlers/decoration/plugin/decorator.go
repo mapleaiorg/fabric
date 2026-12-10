@@ -8,7 +8,7 @@ package main
 
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/handlers/decoration"
+	"github.com/mapleaiorg/fabric/core/handlers/decoration"
 )
 
 // NewDecorator creates a new decorator

@@ -9,7 +9,7 @@ package container_test
 import (
 	"errors"
 
-	"github.com/hyperledger/fabric/core/container"
+	"github.com/mapleaiorg/fabric/core/container"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

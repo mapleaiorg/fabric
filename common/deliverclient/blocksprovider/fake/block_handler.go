@@ -5,7 +5,7 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/deliverclient/blocksprovider"
+	"github.com/mapleaiorg/fabric/common/deliverclient/blocksprovider"
 )
 
 type BlockHandler struct {

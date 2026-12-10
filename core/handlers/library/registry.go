@@ -12,10 +12,10 @@ import (
 	"time"
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	"github.com/hyperledger/fabric/core/handlers/auth"
-	"github.com/hyperledger/fabric/core/handlers/decoration"
-	endorsement2 "github.com/hyperledger/fabric/core/handlers/endorsement/api"
-	validation "github.com/hyperledger/fabric/core/handlers/validation/api"
+	"github.com/mapleaiorg/fabric/core/handlers/auth"
+	"github.com/mapleaiorg/fabric/core/handlers/decoration"
+	endorsement2 "github.com/mapleaiorg/fabric/core/handlers/endorsement/api"
+	validation "github.com/mapleaiorg/fabric/core/handlers/validation/api"
 )
 
 var logger = flogging.MustGetLogger("core.handlers")

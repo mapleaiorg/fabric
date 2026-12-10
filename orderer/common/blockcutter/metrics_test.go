@@ -7,8 +7,8 @@ SPDX-License-Identifier: Apache-2.0
 package blockcutter_test
 
 import (
-	"github.com/hyperledger/fabric/orderer/common/blockcutter"
-	"github.com/hyperledger/fabric/orderer/common/blockcutter/mock"
+	"github.com/mapleaiorg/fabric/orderer/common/blockcutter"
+	"github.com/mapleaiorg/fabric/orderer/common/blockcutter/mock"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

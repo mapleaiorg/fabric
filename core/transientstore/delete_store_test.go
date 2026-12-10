@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/hyperledger/fabric/orderer/consensus/smartbft"
+	"github.com/mapleaiorg/fabric/orderer/consensus/smartbft"
 	"github.com/stretchr/testify/require"
 )
 

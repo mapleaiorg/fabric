@@ -16,7 +16,7 @@ import (
 	"testing"
 
 	"github.com/hyperledger/fabric-lib-go/bccsp/utils"
-	"github.com/hyperledger/fabric/common/util"
+	"github.com/mapleaiorg/fabric/common/util"
 	"github.com/stretchr/testify/require"
 )
 

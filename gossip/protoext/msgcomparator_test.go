@@ -10,8 +10,8 @@ import (
 	"testing"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
 	"github.com/stretchr/testify/require"
 )
 

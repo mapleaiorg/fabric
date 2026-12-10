@@ -5,7 +5,7 @@ import (
 	"io"
 	"sync"
 
-	"github.com/hyperledger/fabric/core/container"
+	"github.com/mapleaiorg/fabric/core/container"
 )
 
 type ExternalBuilder struct {

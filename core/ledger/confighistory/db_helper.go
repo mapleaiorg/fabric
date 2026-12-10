@@ -11,8 +11,8 @@ import (
 	"encoding/binary"
 	"math"
 
-	dbpkg "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
+	dbpkg "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
 	"github.com/pkg/errors"
 )
 

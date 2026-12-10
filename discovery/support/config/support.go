@@ -15,8 +15,8 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/discovery"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	mspconstants "github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	mspconstants "github.com/mapleaiorg/fabric/msp"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

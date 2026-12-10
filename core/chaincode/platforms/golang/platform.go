@@ -22,8 +22,8 @@ import (
 	"strings"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/chaincode/platforms/util"
-	"github.com/hyperledger/fabric/internal/ccmetadata"
+	"github.com/mapleaiorg/fabric/core/chaincode/platforms/util"
+	"github.com/mapleaiorg/fabric/internal/ccmetadata"
 	"github.com/pkg/errors"
 	"github.com/spf13/viper"
 	"golang.org/x/mod/modfile"

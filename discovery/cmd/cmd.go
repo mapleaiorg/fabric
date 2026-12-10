@@ -10,8 +10,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/hyperledger/fabric/cmd/common"
-	discovery "github.com/hyperledger/fabric/discovery/client"
+	"github.com/mapleaiorg/fabric/cmd/common"
+	discovery "github.com/mapleaiorg/fabric/discovery/client"
 	"gopkg.in/alecthomas/kingpin.v2"
 )
 

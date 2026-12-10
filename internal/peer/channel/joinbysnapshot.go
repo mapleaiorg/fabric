@@ -10,8 +10,8 @@ import (
 	"errors"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/scc/cscc"
-	"github.com/hyperledger/fabric/internal/peer/common"
+	"github.com/mapleaiorg/fabric/core/scc/cscc"
+	"github.com/mapleaiorg/fabric/internal/peer/common"
 	"github.com/spf13/cobra"
 )
 

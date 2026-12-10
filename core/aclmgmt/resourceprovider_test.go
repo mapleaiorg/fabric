@@ -13,11 +13,11 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/aclmgmt/mocks"
-	"github.com/hyperledger/fabric/core/policy"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	msptesttools "github.com/hyperledger/fabric/msp/mgmt/testtools"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/core/aclmgmt/mocks"
+	"github.com/mapleaiorg/fabric/core/policy"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	msptesttools "github.com/mapleaiorg/fabric/msp/mgmt/testtools"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

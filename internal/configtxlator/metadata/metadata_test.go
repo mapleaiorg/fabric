@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/configtxlator/metadata"
+	"github.com/mapleaiorg/fabric/internal/configtxlator/metadata"
 	"github.com/stretchr/testify/require"
 )
 

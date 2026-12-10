@@ -11,8 +11,8 @@ import (
 	"time"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/peer/common"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/internal/peer/common"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"

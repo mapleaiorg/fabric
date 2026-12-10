@@ -10,8 +10,8 @@ import (
 	"fmt"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/api"
-	"github.com/hyperledger/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/api"
+	"github.com/mapleaiorg/fabric/gossip/common"
 )
 
 // ReceivedMessage is a GossipMessage wrapper that

@@ -10,8 +10,8 @@ import (
 	"sync"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	commonledger "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/core/common/ccprovider"
+	commonledger "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/core/common/ccprovider"
 	"github.com/pkg/errors"
 )
 

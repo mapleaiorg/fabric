@@ -10,7 +10,7 @@ import (
 	"net"
 	"strconv"
 
-	"github.com/hyperledger/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo"
 	. "github.com/onsi/gomega"
 )
 

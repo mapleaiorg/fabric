@@ -6,19 +6,19 @@ import (
 	api "github.com/hyperledger/SmartBFT/pkg/api"
 	bccsp "github.com/hyperledger/fabric-lib-go/bccsp"
 
-	cluster "github.com/hyperledger/fabric/orderer/common/cluster"
+	cluster "github.com/mapleaiorg/fabric/orderer/common/cluster"
 
 	common "github.com/hyperledger/fabric-protos-go-apiv2/common"
 
-	consensus "github.com/hyperledger/fabric/orderer/consensus"
+	consensus "github.com/mapleaiorg/fabric/orderer/consensus"
 
 	flogging "github.com/hyperledger/fabric-lib-go/common/flogging"
 
-	localconfig "github.com/hyperledger/fabric/orderer/common/localconfig"
+	localconfig "github.com/mapleaiorg/fabric/orderer/common/localconfig"
 
 	mock "github.com/stretchr/testify/mock"
 
-	smartbft "github.com/hyperledger/fabric/orderer/consensus/smartbft"
+	smartbft "github.com/mapleaiorg/fabric/orderer/consensus/smartbft"
 
 	types "github.com/hyperledger/SmartBFT/pkg/types"
 )

@@ -9,8 +9,8 @@ package common
 import (
 	"os"
 
-	"github.com/hyperledger/fabric/cmd/common/comm"
-	"github.com/hyperledger/fabric/cmd/common/signer"
+	"github.com/mapleaiorg/fabric/cmd/common/comm"
+	"github.com/mapleaiorg/fabric/cmd/common/signer"
 	"github.com/pkg/errors"
 	"go.yaml.in/yaml/v4"
 )

@@ -14,9 +14,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	"github.com/hyperledger/fabric/integration/nwo/fabricconfig"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/nwo/fabricconfig"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -80,7 +80,7 @@ var _ = Describe("EndToEnd", func() {
 		chaincode = nwo.Chaincode{
 			Name:            "mycc",
 			Version:         "0.0",
-			Path:            components.Build("github.com/hyperledger/fabric/integration/chaincode/simple/cmd"),
+			Path:            components.Build("github.com/mapleaiorg/fabric/integration/chaincode/simple/cmd"),
 			Lang:            "binary",
 			PackageFile:     filepath.Join(testDir, "simplecc.tar.gz"),
 			Ctor:            `{"Args":["init","a","100","b","200"]}`,
@@ -143,7 +143,7 @@ func compilePlugin(pluginType string) string {
 		"-buildmode=plugin",
 		"-tags=generic", // workaround to ensure github.com/kilic/bls12-381 dependency compiles on amd64 in plugin mode
 		"-o", pluginFilePath,
-		"github.com/hyperledger/fabric/integration/pluggable/testdata/plugins/"+pluginType,
+		"github.com/mapleaiorg/fabric/integration/pluggable/testdata/plugins/"+pluginType,
 	)
 	pw := gexec.NewPrefixedWriter(fmt.Sprintf("[build-plugin-%s] ", pluginType), GinkgoWriter)
 	sess, err := gexec.Start(cmd, pw, pw)

@@ -14,9 +14,9 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/gateway"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/integration/nwo"
-	. "github.com/hyperledger/fabric/internal/test"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	. "github.com/mapleaiorg/fabric/internal/test"
+	"github.com/mapleaiorg/fabric/protoutil"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -75,7 +75,7 @@ var _ = Describe("GatewayService with endorsing orgs", func() {
 		chaincode := nwo.Chaincode{
 			Name:              "pvtmarblescc",
 			Version:           "0.0",
-			Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+			Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 			Lang:              "binary",
 			PackageFile:       filepath.Join(testDir, "pvtmarblescc.tar.gz"),
 			Policy:            `OR ('Org1MSP.member', 'Org2MSP.member', 'Org3MSP.member')`,

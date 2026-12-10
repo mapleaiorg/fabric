@@ -5,7 +5,7 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/chaincode"
+	"github.com/mapleaiorg/fabric/core/chaincode"
 )
 
 type MessageHandler struct {

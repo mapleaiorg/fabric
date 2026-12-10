@@ -8,10 +8,10 @@ package queryutil
 
 import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	commonledger "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/privacyenabledstate"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/statedb"
-	"github.com/hyperledger/fabric/core/ledger/util"
+	commonledger "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/privacyenabledstate"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/statedb"
+	"github.com/mapleaiorg/fabric/core/ledger/util"
 	"github.com/pkg/errors"
 )
 

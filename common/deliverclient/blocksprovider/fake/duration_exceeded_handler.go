@@ -4,7 +4,7 @@ package fake
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/common/deliverclient/blocksprovider"
+	"github.com/mapleaiorg/fabric/common/deliverclient/blocksprovider"
 )
 
 type DurationExceededHandler struct {

@@ -12,9 +12,9 @@ import (
 	"time"
 
 	proto "github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/protoext"
-	"github.com/hyperledger/fabric/gossip/util"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/gossip/util"
 	"github.com/stretchr/testify/require"
 )
 

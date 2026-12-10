@@ -16,8 +16,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/hyperledger/fabric/core/container/ccintf"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/core/container/ccintf"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/pkg/errors"
 )
 

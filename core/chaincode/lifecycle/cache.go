@@ -13,13 +13,13 @@ import (
 	"sync"
 
 	lb "github.com/hyperledger/fabric-protos-go-apiv2/peer/lifecycle"
-	"github.com/hyperledger/fabric/common/chaincode"
-	"github.com/hyperledger/fabric/common/util"
-	"github.com/hyperledger/fabric/core/chaincode/implicitcollection"
-	"github.com/hyperledger/fabric/core/chaincode/persistence"
-	"github.com/hyperledger/fabric/core/container/externalbuilder"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/chaincode"
+	"github.com/mapleaiorg/fabric/common/util"
+	"github.com/mapleaiorg/fabric/core/chaincode/implicitcollection"
+	"github.com/mapleaiorg/fabric/core/chaincode/persistence"
+	"github.com/mapleaiorg/fabric/core/container/externalbuilder"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

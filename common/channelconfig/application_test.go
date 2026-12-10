@@ -10,8 +10,8 @@ import (
 	"testing"
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/capabilities"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/capabilities"
+	"github.com/mapleaiorg/fabric/protoutil"
 	. "github.com/onsi/gomega"
 	"google.golang.org/protobuf/proto"
 )

@@ -11,8 +11,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/hyperledger/fabric/internal/peer/common"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/internal/peer/common"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/spf13/cobra"
 )
 

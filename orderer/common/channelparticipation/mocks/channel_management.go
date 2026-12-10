@@ -5,8 +5,8 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/orderer/common/channelparticipation"
-	"github.com/hyperledger/fabric/orderer/common/types"
+	"github.com/mapleaiorg/fabric/orderer/common/channelparticipation"
+	"github.com/mapleaiorg/fabric/orderer/common/types"
 )
 
 type ChannelManagement struct {

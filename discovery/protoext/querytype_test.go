@@ -11,7 +11,7 @@ import (
 	"testing"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/discovery"
-	"github.com/hyperledger/fabric/discovery/protoext"
+	"github.com/mapleaiorg/fabric/discovery/protoext"
 	"github.com/stretchr/testify/require"
 )
 

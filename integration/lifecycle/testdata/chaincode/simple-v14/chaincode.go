@@ -11,8 +11,8 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/hyperledger/fabric/core/chaincode/shim"
-	pb "github.com/hyperledger/fabric/protos/peer"
+	"github.com/mapleaiorg/fabric/core/chaincode/shim"
+	pb "github.com/mapleaiorg/fabric/protos/peer"
 )
 
 // SimpleChaincode example simple Chaincode implementation

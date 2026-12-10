@@ -4,7 +4,7 @@ package mock
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/common/ledger/blkstorage"
+	"github.com/mapleaiorg/fabric/common/ledger/blkstorage"
 )
 
 type BlockStoreProvider struct {

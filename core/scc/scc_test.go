@@ -9,9 +9,9 @@ package scc_test
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle"
-	"github.com/hyperledger/fabric/core/scc"
-	"github.com/hyperledger/fabric/core/scc/mock"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle"
+	"github.com/mapleaiorg/fabric/core/scc"
+	"github.com/mapleaiorg/fabric/core/scc/mock"
 	. "github.com/onsi/gomega"
 )
 

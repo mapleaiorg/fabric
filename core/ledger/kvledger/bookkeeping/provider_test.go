@@ -9,7 +9,7 @@ package bookkeeping
 import (
 	"testing"
 
-	db "github.com/hyperledger/fabric/common/ledger"
+	db "github.com/mapleaiorg/fabric/common/ledger"
 	"github.com/stretchr/testify/require"
 )
 

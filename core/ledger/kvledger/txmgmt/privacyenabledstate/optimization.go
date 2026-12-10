@@ -6,7 +6,7 @@ SPDX-License-Identifier: Apache-2.0
 
 package privacyenabledstate
 
-import db "github.com/hyperledger/fabric/common/ledger"
+import db "github.com/mapleaiorg/fabric/common/ledger"
 
 type metadataHint struct {
 	cache      map[string]bool

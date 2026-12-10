@@ -3,8 +3,8 @@
 package mocks
 
 import (
-	ledger "github.com/hyperledger/fabric/common/ledger"
-	coreledger "github.com/hyperledger/fabric/core/ledger"
+	ledger "github.com/mapleaiorg/fabric/common/ledger"
+	coreledger "github.com/mapleaiorg/fabric/core/ledger"
 
 	mock "github.com/stretchr/testify/mock"
 )

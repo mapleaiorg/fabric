@@ -10,7 +10,7 @@ import (
 	"bytes"
 	"context"
 
-	"github.com/hyperledger/fabric/common/util"
+	"github.com/mapleaiorg/fabric/common/util"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

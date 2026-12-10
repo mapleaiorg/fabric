@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"runtime"
 
-	"github.com/hyperledger/fabric/common/metadata"
+	"github.com/mapleaiorg/fabric/common/metadata"
 	"github.com/spf13/cobra"
 )
 

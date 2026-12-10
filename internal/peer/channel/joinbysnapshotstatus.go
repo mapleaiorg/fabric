@@ -13,8 +13,8 @@ import (
 
 	common2 "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/scc/cscc"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/core/scc/cscc"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/spf13/cobra"
 	"google.golang.org/protobuf/proto"
 )

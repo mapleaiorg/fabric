@@ -9,7 +9,7 @@ package channelconfig
 import (
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/capabilities"
+	"github.com/mapleaiorg/fabric/common/capabilities"
 	"github.com/pkg/errors"
 )
 

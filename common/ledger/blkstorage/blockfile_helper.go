@@ -14,7 +14,7 @@ import (
 
 	"github.com/davecgh/go-spew/spew"
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/internal/fileutil"
+	"github.com/mapleaiorg/fabric/internal/fileutil"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

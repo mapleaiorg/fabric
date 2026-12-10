@@ -7,9 +7,9 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	"github.com/hyperledger/fabric/common/deliverclient/blocksprovider"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	"github.com/hyperledger/fabric/orderer/consensus/smartbft"
+	"github.com/mapleaiorg/fabric/common/deliverclient/blocksprovider"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	"github.com/mapleaiorg/fabric/orderer/consensus/smartbft"
 )
 
 type BFTDelivererFactory struct {

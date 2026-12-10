@@ -9,7 +9,7 @@ package statecouchdb
 import (
 	"encoding/base64"
 
-	"github.com/hyperledger/fabric/core/ledger/internal/version"
+	"github.com/mapleaiorg/fabric/core/ledger/internal/version"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

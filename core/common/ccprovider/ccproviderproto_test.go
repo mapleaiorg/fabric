@@ -8,7 +8,7 @@ package ccprovider_test
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/core/common/ccprovider"
+	"github.com/mapleaiorg/fabric/core/common/ccprovider"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/encoding/prototext"
 	"google.golang.org/protobuf/proto"

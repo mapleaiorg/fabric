@@ -8,10 +8,10 @@ package gossip
 
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/api"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/discovery"
-	"github.com/hyperledger/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/gossip/api"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
 )
 
 //go:generate counterfeiter -o mocks/gossip.go -fake-name Gossip . Gossip

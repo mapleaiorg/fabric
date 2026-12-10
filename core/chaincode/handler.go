@@ -16,16 +16,16 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	commonledger "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/core/aclmgmt/resources"
-	"github.com/hyperledger/fabric/core/common/ccprovider"
-	"github.com/hyperledger/fabric/core/common/privdata"
-	"github.com/hyperledger/fabric/core/common/sysccprovider"
-	"github.com/hyperledger/fabric/core/container/ccintf"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/scc"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	commonledger "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/core/aclmgmt/resources"
+	"github.com/mapleaiorg/fabric/core/common/ccprovider"
+	"github.com/mapleaiorg/fabric/core/common/privdata"
+	"github.com/mapleaiorg/fabric/core/common/sysccprovider"
+	"github.com/mapleaiorg/fabric/core/container/ccintf"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/scc"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )
@@ -257,7 +257,7 @@ func (h *Handler) HandleTransaction(msg *pb.ChaincodeMessage, delegate handleFun
 	// (e.g., iterators closed) due to execution timeout while this goroutine is still
 	// actively using those resources. This prevents peer crashes from nil pointer
 	// dereferences in the underlying LevelDB iterator.
-	// See https://github.com/hyperledger/fabric/issues/5048
+	// See https://github.com/mapleaiorg/fabric/issues/5048
 	defer func() {
 		if r := recover(); r != nil {
 			chaincodeLogger.Errorf("[%s] Recovered from panic handling %s: %v", shorttxid(msg.GetTxid()), msg.GetType(), r)

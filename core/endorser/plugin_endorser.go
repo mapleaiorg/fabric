@@ -11,9 +11,9 @@ import (
 	"sync"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	endorsement "github.com/hyperledger/fabric/core/handlers/endorsement/api"
-	endorsement3 "github.com/hyperledger/fabric/core/handlers/endorsement/api/identities"
-	"github.com/hyperledger/fabric/core/transientstore"
+	endorsement "github.com/mapleaiorg/fabric/core/handlers/endorsement/api"
+	endorsement3 "github.com/mapleaiorg/fabric/core/handlers/endorsement/api/identities"
+	"github.com/mapleaiorg/fabric/core/transientstore"
 	"github.com/pkg/errors"
 )
 

@@ -13,10 +13,10 @@ import (
 	"path/filepath"
 	"text/template"
 
-	"github.com/hyperledger/fabric/internal/cryptogen/ca"
-	"github.com/hyperledger/fabric/internal/cryptogen/csp"
-	"github.com/hyperledger/fabric/internal/cryptogen/metadata"
-	"github.com/hyperledger/fabric/internal/cryptogen/msp"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/ca"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/csp"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/metadata"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/msp"
 	"go.yaml.in/yaml/v4"
 	"gopkg.in/alecthomas/kingpin.v2"
 )

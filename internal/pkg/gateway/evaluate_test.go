@@ -14,9 +14,9 @@ import (
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/gateway"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/gossip/common"
-	gdiscovery "github.com/hyperledger/fabric/gossip/discovery"
-	"github.com/hyperledger/fabric/internal/pkg/gateway/mocks"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	gdiscovery "github.com/mapleaiorg/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/internal/pkg/gateway/mocks"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"

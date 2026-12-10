@@ -9,7 +9,7 @@ package blkstorage
 import (
 	"os"
 
-	"github.com/hyperledger/fabric/internal/fileutil"
+	"github.com/mapleaiorg/fabric/internal/fileutil"
 	"github.com/pkg/errors"
 )
 

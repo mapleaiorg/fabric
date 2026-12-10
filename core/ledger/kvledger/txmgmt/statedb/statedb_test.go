@@ -10,7 +10,7 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/hyperledger/fabric/core/ledger/internal/version"
+	"github.com/mapleaiorg/fabric/core/ledger/internal/version"
 	"github.com/stretchr/testify/require"
 )
 

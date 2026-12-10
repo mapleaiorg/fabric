@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/hyperledger/fabric/internal/ledgerutil/compare"
-	"github.com/hyperledger/fabric/internal/ledgerutil/identifytxs"
-	"github.com/hyperledger/fabric/internal/ledgerutil/verify"
+	"github.com/mapleaiorg/fabric/internal/ledgerutil/compare"
+	"github.com/mapleaiorg/fabric/internal/ledgerutil/identifytxs"
+	"github.com/mapleaiorg/fabric/internal/ledgerutil/verify"
 	"gopkg.in/alecthomas/kingpin.v2"
 )
 

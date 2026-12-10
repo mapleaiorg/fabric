@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hyperledger/fabric/cmd/common/comm"
-	"github.com/hyperledger/fabric/cmd/common/signer"
+	"github.com/mapleaiorg/fabric/cmd/common/comm"
+	"github.com/mapleaiorg/fabric/cmd/common/signer"
 	"github.com/stretchr/testify/require"
 )
 

@@ -9,8 +9,8 @@ package valinforetriever
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/committer/txvalidator/v20/plugindispatcher"
-	"github.com/hyperledger/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/committer/txvalidator/v20/plugindispatcher"
+	"github.com/mapleaiorg/fabric/core/ledger"
 	"google.golang.org/protobuf/proto"
 )
 

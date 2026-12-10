@@ -4,7 +4,7 @@ package mocks
 
 import (
 	common "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	errors "github.com/hyperledger/fabric/common/errors"
+	errors "github.com/mapleaiorg/fabric/common/errors"
 
 	mock "github.com/stretchr/testify/mock"
 

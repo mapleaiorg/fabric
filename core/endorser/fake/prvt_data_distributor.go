@@ -5,7 +5,7 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/transientstore"
-	"github.com/hyperledger/fabric/core/endorser"
+	"github.com/mapleaiorg/fabric/core/endorser"
 )
 
 type PrivateDataDistributor struct {

@@ -12,10 +12,10 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	"github.com/hyperledger/fabric/integration/nwo/fabricconfig"
-	"github.com/hyperledger/fabric/integration/nwo/runner"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/nwo/fabricconfig"
+	"github.com/mapleaiorg/fabric/integration/nwo/runner"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -26,9 +26,9 @@ import (
 )
 
 const (
-	chaincodePathWithNoIndex = "github.com/hyperledger/fabric/integration/chaincode/marbles/cmd"
-	chaincodePathWithIndex   = "github.com/hyperledger/fabric/integration/chaincode/marbles/cmdwithindexspec"
-	chaincodePathWithIndexes = "github.com/hyperledger/fabric/integration/chaincode/marbles/cmdwithindexspecs"
+	chaincodePathWithNoIndex = "github.com/mapleaiorg/fabric/integration/chaincode/marbles/cmd"
+	chaincodePathWithIndex   = "github.com/mapleaiorg/fabric/integration/chaincode/marbles/cmdwithindexspec"
+	chaincodePathWithIndexes = "github.com/mapleaiorg/fabric/integration/chaincode/marbles/cmdwithindexspecs"
 )
 
 var (

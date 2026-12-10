@@ -5,9 +5,9 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle"
-	"github.com/hyperledger/fabric/core/common/ccprovider"
-	"github.com/hyperledger/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle"
+	"github.com/mapleaiorg/fabric/core/common/ccprovider"
+	"github.com/mapleaiorg/fabric/core/ledger"
 )
 
 type Support struct {

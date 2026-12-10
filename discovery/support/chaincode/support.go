@@ -9,9 +9,9 @@ package chaincode
 import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	common2 "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/chaincode"
-	"github.com/hyperledger/fabric/common/policies"
-	"github.com/hyperledger/fabric/common/policies/inquire"
+	"github.com/mapleaiorg/fabric/common/chaincode"
+	"github.com/mapleaiorg/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/common/policies/inquire"
 	"google.golang.org/protobuf/proto"
 )
 

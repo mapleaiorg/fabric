@@ -11,17 +11,17 @@ import (
 	"strconv"
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/capabilities"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	"github.com/hyperledger/fabric/common/configtx"
-	"github.com/hyperledger/fabric/core/config/configtest"
-	"github.com/hyperledger/fabric/internal/configtxgen/encoder"
-	"github.com/hyperledger/fabric/internal/configtxgen/genesisconfig"
-	"github.com/hyperledger/fabric/orderer/common/blockcutter"
-	"github.com/hyperledger/fabric/orderer/common/msgprocessor"
-	"github.com/hyperledger/fabric/orderer/common/types"
-	"github.com/hyperledger/fabric/orderer/consensus"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/capabilities"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/common/configtx"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/encoder"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/genesisconfig"
+	"github.com/mapleaiorg/fabric/orderer/common/blockcutter"
+	"github.com/mapleaiorg/fabric/orderer/common/msgprocessor"
+	"github.com/mapleaiorg/fabric/orderer/common/types"
+	"github.com/mapleaiorg/fabric/orderer/consensus"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 type mockChainCluster struct {

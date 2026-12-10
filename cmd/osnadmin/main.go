@@ -19,8 +19,8 @@ import (
 	"strconv"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/internal/osnadmin"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/internal/osnadmin"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"google.golang.org/protobuf/proto"
 	"gopkg.in/alecthomas/kingpin.v2"
 )

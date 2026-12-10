@@ -10,7 +10,7 @@ import (
 	"encoding/json/v2"
 	"path/filepath"
 
-	"github.com/hyperledger/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
 	. "github.com/onsi/gomega"
 	"github.com/onsi/gomega/gexec"
 )

@@ -20,9 +20,9 @@ import (
 	"github.com/gorilla/mux"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/configtx"
-	"github.com/hyperledger/fabric/orderer/common/localconfig"
-	"github.com/hyperledger/fabric/orderer/common/types"
+	"github.com/mapleaiorg/fabric/common/configtx"
+	"github.com/mapleaiorg/fabric/orderer/common/localconfig"
+	"github.com/mapleaiorg/fabric/orderer/common/types"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

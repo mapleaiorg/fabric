@@ -4,7 +4,7 @@ package fakes
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/common/fabhttp"
+	"github.com/mapleaiorg/fabric/common/fabhttp"
 )
 
 type Logger struct {

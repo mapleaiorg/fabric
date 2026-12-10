@@ -10,11 +10,11 @@ import (
 	"context"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/discovery"
-	"github.com/hyperledger/fabric/cmd/common"
-	"github.com/hyperledger/fabric/cmd/common/comm"
-	"github.com/hyperledger/fabric/cmd/common/signer"
-	discoveryclient "github.com/hyperledger/fabric/discovery/client"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/cmd/common"
+	"github.com/mapleaiorg/fabric/cmd/common/comm"
+	"github.com/mapleaiorg/fabric/cmd/common/signer"
+	discoveryclient "github.com/mapleaiorg/fabric/discovery/client"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

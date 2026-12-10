@@ -10,8 +10,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/hyperledger/fabric/core/dispatcher"
-	"github.com/hyperledger/fabric/core/dispatcher/mock"
+	"github.com/mapleaiorg/fabric/core/dispatcher"
+	"github.com/mapleaiorg/fabric/core/dispatcher/mock"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	"google.golang.org/protobuf/proto"

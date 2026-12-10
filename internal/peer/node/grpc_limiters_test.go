@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/hyperledger/fabric/core/peer"
+	"github.com/mapleaiorg/fabric/core/peer"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/grpc"
 )

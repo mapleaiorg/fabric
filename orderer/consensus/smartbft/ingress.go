@@ -9,7 +9,7 @@ package smartbft
 import (
 	protos "github.com/hyperledger/SmartBFT/smartbftprotos"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

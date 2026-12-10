@@ -12,7 +12,7 @@ import (
 	"testing"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/orderer/consensus/smartbft"
+	"github.com/mapleaiorg/fabric/orderer/consensus/smartbft"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

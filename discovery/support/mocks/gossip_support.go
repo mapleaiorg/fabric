@@ -3,10 +3,10 @@
 package mocks
 
 import (
-	api "github.com/hyperledger/fabric/gossip/api"
-	common "github.com/hyperledger/fabric/gossip/common"
+	api "github.com/mapleaiorg/fabric/gossip/api"
+	common "github.com/mapleaiorg/fabric/gossip/common"
 
-	discovery "github.com/hyperledger/fabric/gossip/discovery"
+	discovery "github.com/mapleaiorg/fabric/gossip/discovery"
 
 	mock "github.com/stretchr/testify/mock"
 )

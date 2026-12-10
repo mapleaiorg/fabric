@@ -10,10 +10,10 @@ import (
 	"testing"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/chaincode"
-	"github.com/hyperledger/fabric/core/chaincode/mock"
-	"github.com/hyperledger/fabric/core/container"
-	"github.com/hyperledger/fabric/core/container/ccintf"
+	"github.com/mapleaiorg/fabric/core/chaincode"
+	"github.com/mapleaiorg/fabric/core/chaincode/mock"
+	"github.com/mapleaiorg/fabric/core/container"
+	"github.com/mapleaiorg/fabric/core/container/ccintf"
 	"github.com/pkg/errors"
 	"github.com/stretchr/testify/require"
 )

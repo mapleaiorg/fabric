@@ -13,12 +13,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hyperledger/fabric/gossip/comm"
-	"github.com/hyperledger/fabric/gossip/discovery"
-	"github.com/hyperledger/fabric/gossip/election"
-	"github.com/hyperledger/fabric/gossip/gossip"
-	"github.com/hyperledger/fabric/gossip/gossip/algo"
-	peercomm "github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/gossip/comm"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/election"
+	"github.com/mapleaiorg/fabric/gossip/gossip"
+	"github.com/mapleaiorg/fabric/gossip/gossip/algo"
+	peercomm "github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
 )

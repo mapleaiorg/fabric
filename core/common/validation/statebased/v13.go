@@ -7,9 +7,9 @@ SPDX-License-Identifier: Apache-2.0
 package statebased
 
 import (
-	commonerrors "github.com/hyperledger/fabric/common/errors"
-	validation "github.com/hyperledger/fabric/core/handlers/validation/api/policies"
-	"github.com/hyperledger/fabric/protoutil"
+	commonerrors "github.com/mapleaiorg/fabric/common/errors"
+	validation "github.com/mapleaiorg/fabric/core/handlers/validation/api/policies"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

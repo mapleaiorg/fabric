@@ -8,9 +8,9 @@ package pvtstatepurgemgmt
 
 import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/util"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/bookkeeping"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/util"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/bookkeeping"
 	"google.golang.org/protobuf/proto"
 )
 

@@ -6,9 +6,9 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	ledgerb "github.com/hyperledger/fabric/common/ledger"
-	ledgera "github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/internal/pkg/gateway/ledger"
+	ledgerb "github.com/mapleaiorg/fabric/common/ledger"
+	ledgera "github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/internal/pkg/gateway/ledger"
 )
 
 type Ledger struct {

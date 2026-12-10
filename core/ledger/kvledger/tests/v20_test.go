@@ -10,9 +10,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/hyperledger/fabric/common/ledger/testutil"
-	"github.com/hyperledger/fabric/core/chaincode/implicitcollection"
-	"github.com/hyperledger/fabric/core/ledger/kvledger"
+	"github.com/mapleaiorg/fabric/common/ledger/testutil"
+	"github.com/mapleaiorg/fabric/core/chaincode/implicitcollection"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger"
 	"github.com/stretchr/testify/require"
 )
 

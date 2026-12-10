@@ -11,8 +11,8 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	mspprotos "github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/msp/cache"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/msp/cache"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

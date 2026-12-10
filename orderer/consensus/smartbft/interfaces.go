@@ -7,9 +7,9 @@ SPDX-License-Identifier: Apache-2.0
 package smartbft
 
 import (
-	"github.com/hyperledger/fabric/common/policies"
-	"github.com/hyperledger/fabric/orderer/common/cluster"
-	"github.com/hyperledger/fabric/orderer/consensus"
+	"github.com/mapleaiorg/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/orderer/common/cluster"
+	"github.com/mapleaiorg/fabric/orderer/consensus"
 )
 
 //go:generate mockery --dir . --name consenterSupport --case underscore --with-expecter=true --exported --output mocks

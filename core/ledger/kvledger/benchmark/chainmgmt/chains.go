@@ -14,10 +14,10 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/configtx/test"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/ledger/ledgermgmt"
-	"github.com/hyperledger/fabric/core/ledger/ledgermgmt/ledgermgmttest"
+	"github.com/mapleaiorg/fabric/common/configtx/test"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger/ledgermgmt"
+	"github.com/mapleaiorg/fabric/core/ledger/ledgermgmt/ledgermgmttest"
 )
 
 // ChainID is a type used for the ids for the chains for experiments

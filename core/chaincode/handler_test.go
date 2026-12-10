@@ -12,16 +12,16 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/metrics/metricsfakes"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/policydsl"
-	"github.com/hyperledger/fabric/common/util"
-	ar "github.com/hyperledger/fabric/core/aclmgmt/resources"
-	"github.com/hyperledger/fabric/core/chaincode"
-	"github.com/hyperledger/fabric/core/chaincode/fake"
-	"github.com/hyperledger/fabric/core/chaincode/mock"
-	"github.com/hyperledger/fabric/core/common/ccprovider"
-	"github.com/hyperledger/fabric/core/common/sysccprovider"
-	"github.com/hyperledger/fabric/core/scc"
-	. "github.com/hyperledger/fabric/internal/test"
+	"github.com/mapleaiorg/fabric/common/policydsl"
+	"github.com/mapleaiorg/fabric/common/util"
+	ar "github.com/mapleaiorg/fabric/core/aclmgmt/resources"
+	"github.com/mapleaiorg/fabric/core/chaincode"
+	"github.com/mapleaiorg/fabric/core/chaincode/fake"
+	"github.com/mapleaiorg/fabric/core/chaincode/mock"
+	"github.com/mapleaiorg/fabric/core/common/ccprovider"
+	"github.com/mapleaiorg/fabric/core/common/sysccprovider"
+	"github.com/mapleaiorg/fabric/core/scc"
+	. "github.com/mapleaiorg/fabric/internal/test"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	"github.com/pkg/errors"
@@ -497,7 +497,7 @@ var _ = Describe("Handler", func() {
 			})
 		})
 
-		// Regression test for https://github.com/hyperledger/fabric/issues/5048
+		// Regression test for https://github.com/mapleaiorg/fabric/issues/5048
 		// When a transaction times out during a range query, the timeout path closes
 		// the LevelDB iterator while the handler goroutine is still using it, causing
 		// a nil pointer dereference panic. The recover() in HandleTransaction prevents

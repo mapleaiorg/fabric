@@ -8,7 +8,7 @@ package ccintf
 
 import (
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 )
 
 // These structures can/should probably be moved out of here.

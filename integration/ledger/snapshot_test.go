@@ -22,13 +22,13 @@ import (
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/ledger/util"
-	"github.com/hyperledger/fabric/integration/chaincode/kvexecutor"
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	"github.com/hyperledger/fabric/integration/nwo/runner"
-	"github.com/hyperledger/fabric/integration/pvtdata/marblechaincodeutil"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/core/ledger/util"
+	"github.com/mapleaiorg/fabric/integration/chaincode/kvexecutor"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/nwo/runner"
+	"github.com/mapleaiorg/fabric/integration/pvtdata/marblechaincodeutil"
+	"github.com/mapleaiorg/fabric/protoutil"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -279,7 +279,7 @@ var _ = Describe("Snapshot Generation and Bootstrap", func() {
 			cc2 := nwo.Chaincode{
 				Name:            "kvexecutor",
 				Version:         "1.0",
-				Path:            components.Build("github.com/hyperledger/fabric/integration/chaincode/kvexecutor/cmd"),
+				Path:            components.Build("github.com/mapleaiorg/fabric/integration/chaincode/kvexecutor/cmd"),
 				Lang:            "binary",
 				SignaturePolicy: `OR ('Org1MSP.member','Org2MSP.member', 'Org3MSP.member', 'Org4MSP.member')`,
 				PackageFile:     filepath.Join(setup.testDir, "kvexecutor20.tar.gz"),
@@ -302,7 +302,7 @@ var _ = Describe("Snapshot Generation and Bootstrap", func() {
 			chaincode = nwo.Chaincode{
 				Name:              "marblesp",
 				Version:           "1.0",
-				Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+				Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 				Lang:              "binary",
 				PackageFile:       filepath.Join(setup.testDir, "marbles-pvtdata.tar.gz"),
 				Label:             "marbles-private-20",
