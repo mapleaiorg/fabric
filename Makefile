@@ -164,7 +164,7 @@ integration-test: integration-test-prereqs ## Runs the integration tests
 integration-test-prereqs: gotool.ginkgo baseos-docker ccenv-docker docker-thirdparty ccaasbuilder ## Setup prerequisites for integration tests
 
 .PHONY: unit-test
-unit-test: unit-test-clean docker-thirdparty-couchdb ## Runs the go-test based unit tests
+unit-test: unit-test-clean docker-thirdparty-couchdb ccenv-docker ## Runs the go-test based unit tests
 	./scripts/run-unit-tests.sh
 
 .PHONY: unit-tests

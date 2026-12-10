@@ -165,7 +165,7 @@ func TestDockerBuildOptions(t *testing.T) {
 	require.NoError(t, err, "unexpected error from DockerBuildOptions")
 
 	expectedOpts := util.DockerBuildOptions{
-		Image: "hyperledger/fabric-javaenv:2.5",
+		Image: util.GetDockerImageFromConfig("chaincode.java.runtime"),
 		Cmd:   "./build.sh",
 	}
 	require.Equal(t, expectedOpts, opts)

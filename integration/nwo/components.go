@@ -11,6 +11,7 @@ import (
 	"io"
 	"net/http"
 
+	"github.com/mapleaiorg/fabric/common/metadata"
 	"github.com/mapleaiorg/fabric/integration/nwo/runner"
 	. "github.com/onsi/gomega"
 	"github.com/onsi/gomega/gexec"
@@ -69,7 +70,10 @@ func (c *Components) Build(path string) string {
 	return string(body)
 }
 
-const CCEnvDefaultImage = "hyperledger/fabric-ccenv:latest"
+// CCEnvDefaultImage is the chaincode builder image built by the local tooling.
+// It follows the distribution Docker namespace so integration tests assert on
+// the images that `make docker` produces for this fork.
+var CCEnvDefaultImage = metadata.DockerNamespace + "/fabric-ccenv:latest"
 
 var RequiredImages = []string{
 	CCEnvDefaultImage,
