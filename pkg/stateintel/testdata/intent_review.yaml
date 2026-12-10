@@ -1,0 +1,44 @@
+# Copyright MapleAI and contributors 2026.
+# SPDX-License-Identifier: Apache-2.0
+#
+# A structurally valid intent that is expected to evaluate to REVIEW under the
+# default policy: six unguarded effects push the residual risk into the review
+# band even though authority is satisfied.
+apiVersion: stateintel.mapleai.io/v1
+id: bulk-rebalance-007
+channel: supplychain
+chaincode: treasurycc
+function: Rebalance
+description: Rebalance six treasury buckets without an approval precondition.
+args:
+  - bulk-rebalance
+reads:
+  - treasury.bucket.alpha
+  - treasury.bucket.beta
+  - treasury.bucket.delta
+  - treasury.bucket.epsilon
+  - treasury.bucket.gamma
+  - treasury.bucket.zeta
+authority:
+  requiredMSPs:
+    - Org1MSP
+  quorum: 1
+effects:
+  - op: set
+    key: treasury.bucket.alpha
+    value: "120"
+  - op: set
+    key: treasury.bucket.beta
+    value: "220"
+  - op: set
+    key: treasury.bucket.gamma
+    value: "320"
+  - op: set
+    key: treasury.bucket.delta
+    value: "420"
+  - op: set
+    key: treasury.bucket.epsilon
+    value: "520"
+  - op: set
+    key: treasury.bucket.zeta
+    value: "620"

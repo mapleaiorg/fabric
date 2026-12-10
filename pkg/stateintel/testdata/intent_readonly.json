@@ -1,0 +1,18 @@
+{
+  "apiVersion": "stateintel.mapleai.io/v1",
+  "id": "attest-readonly-002",
+  "channel": "supplychain",
+  "chaincode": "assetcc",
+  "function": "CheckAsset",
+  "description": "Read-only attestation that never mutates state.",
+  "args": ["asset:B"],
+  "reads": ["asset:B.owner", "asset:B.status"],
+  "authority": {
+    "requiredMSPs": ["Org1MSP"],
+    "quorum": 1
+  },
+  "preconditions": [
+    {"key": "asset:B.owner", "op": "=", "value": "bob"},
+    {"key": "asset:B.status", "op": "=", "value": "ACTIVE"}
+  ]
+}
