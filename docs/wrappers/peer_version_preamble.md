@@ -12,8 +12,13 @@ information. For example:
    OS/Arch: linux/amd64
    Chaincode:
     Base Docker Label: org.hyperledger.fabric
-    Docker Namespace: hyperledger
+    Docker Namespace: mapleai
 ```
+
+On MapleAI Fabric, the default Docker namespace for images built from this
+repository is `mapleai`. The base Docker label remains
+`org.hyperledger.fabric` for chaincode compatibility with the Fabric
+ecosystem.
 
 ## Syntax
 

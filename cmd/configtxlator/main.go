@@ -34,7 +34,7 @@ import (
 
 // command line flags
 var (
-	app = kingpin.New("configtxlator", "Utility for generating Hyperledger Fabric channel configurations")
+	app = kingpin.New("configtxlator", "Utility for generating MapleAI Fabric / Hyperledger Fabric channel configurations")
 
 	start    = app.Command("start", "Start the configtxlator REST server")
 	hostname = start.Flag("hostname", "The hostname or IP on which the REST server will listen").Default("0.0.0.0").String()

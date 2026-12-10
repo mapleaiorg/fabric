@@ -1,5 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0
+#
+# MapleAI Fabric code owners (this fork).
+# Upstream Hyperledger Fabric uses @hyperledger/fabric-core-maintainers;
+# those teams are not active on mapleaiorg/fabric.
+# Create github.com/orgs/mapleaiorg/teams/fabric-maintainers when ready.
 
-# Fabric Maintainers
-*       @hyperledger/fabric-core-maintainers
-/docs/  @hyperledger/fabric-core-doc-maintainers @hyperledger/fabric-core-maintainers
+*       @qwy16
+/docs/  @qwy16

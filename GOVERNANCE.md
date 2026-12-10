@@ -1,5 +1,21 @@
 # GOVERNANCE.md
 
+## MapleAI Fabric (this fork)
+
+**MapleAI Fabric** (`mapleaiorg/fabric`) is maintained by MapleAI as an
+independent distribution of Hyperledger Fabric. Day-to-day technical direction
+for *this repository* is set by the MapleAI maintainers listed in
+`MAINTAINERS.md` (MapleAI section).
+
+This fork is **not** governed by the Hyperledger Fabric Technical Steering
+Committee unless MapleAI explicitly re-aligns under Hyperledger governance in
+the future. Upstream governance documents below are retained for attribution
+and for contributors working with upstream Hyperledger Fabric.
+
+---
+
+# Upstream Hyperledger Fabric governance (retained)
+
 This file outlines the initial sub-projects of the Hyperledger Fabric project and their respective Technical Steering Committees (TSCs)
 as of July 22, 2025, in accordance with the [Technical Charter](https://github.com/hyperledger/fabric/blob/main/Hyperledger_Fabric_Technical_Charter.md).
 

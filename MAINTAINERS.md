@@ -1,3 +1,27 @@
+MapleAI Fabric Maintainers
+==========================
+
+This repository (`mapleaiorg/fabric`) is the **MapleAI Fabric** fork.
+MapleAI maintainers below own merge rights and release decisions *for this
+fork*. The Hyperledger Fabric maintainer tables that follow are retained for
+attribution and upstream reference; they do not automatically have admin
+rights on `mapleaiorg/fabric`.
+
+**Active MapleAI Maintainers**
+
+| Name        | GitHub   | Notes                          |
+|-------------|----------|--------------------------------|
+| Wenyan Qin  | [qwy16](https://github.com/qwy16) | MapleAI Fabric fork steward |
+
+To become a MapleAI Fabric maintainer, open a PR updating this section after
+demonstrated sustained contribution and agreement from existing MapleAI
+maintainers.
+
+---
+
+Upstream Hyperledger Fabric Maintainers (retained)
+==================================================
+
 Maintainers
 ===========
 

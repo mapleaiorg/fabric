@@ -1,4 +1,8 @@
-# Hyperledger Fabric Ordering Service
+# MapleAI Fabric Ordering Service
+
+> Part of **MapleAI Fabric**, based on the Hyperledger Fabric ordering service.
+> Protocol identifiers and protobuf packages remain Fabric-compatible.
+
 
 The Hyperledger Fabric ordering service provides an atomic broadcast ordering service for consumption by the peers. This means that many clients can submit messages to the ordering service, and the same sequence of ordered batches will be delivered to all clients in response.
 

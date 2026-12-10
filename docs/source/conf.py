@@ -29,9 +29,9 @@ placeholder_replacements = {
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = "Hyperledger Fabric Docs"
-copyright = "2017-2026, Contributors to Hyperledger Fabric"
-author = "Contributors to Hyperledger Fabric"
+project = "MapleAI Fabric Docs"
+copyright = "2017-2026, Contributors to Hyperledger Fabric; 2026, MapleAI and contributors"
+author = "MapleAI and Contributors to Hyperledger Fabric"
 release = "main"
 version = "main"
 

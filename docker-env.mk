@@ -24,7 +24,8 @@ endif
 DOCKER_BUILD ?= docker build --force-rm
 DBUILD = $(DOCKER_BUILD) $(DOCKER_BUILD_FLAGS)
 
-DOCKER_NS ?= hyperledger
+# MapleAI Fabric default image namespace (override with DOCKER_NS=hyperledger for upstream-style tags)
+DOCKER_NS ?= mapleai
 DOCKER_TAG=$(ARCH)-$(PROJECT_VERSION)
 
 BASE_DOCKER_LABEL=org.hyperledger.fabric

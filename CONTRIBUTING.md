@@ -1,30 +1,46 @@
-## Contributing
+# Contributing to MapleAI Fabric
 
-We welcome contributions to the Hyperledger Fabric Project in many forms, and
-there's always plenty to do!
+Thank you for helping evolve **MapleAI Fabric** — MapleAI's programmable state
+intelligence distribution of Hyperledger Fabric.
 
-Please visit the
-[contributors guide](http://hyperledger-fabric.readthedocs.io/en/latest/CONTRIBUTING.html) in the
-docs to learn how to make contributions to this exciting project.
+## Where to contribute
 
-## Running Unit tests
+| Change type | Where |
+|-------------|--------|
+| MapleAI branding, docs chrome, fork DX, MapleAI roadmap features | **This repository** — https://github.com/mapleaiorg/fabric |
+| Core protocol / consensus fixes that belong upstream | Prefer contributing to [hyperledger/fabric](https://github.com/hyperledger/fabric) first, then cherry-pick or sync here |
 
-An example of using the script as used in the CI pipeline to run Unit Tests 
+Upstream contribution mechanics (DCO, coding guidelines, communication
+channels) are described in the Hyperledger Fabric docs:
+https://hyperledger-fabric.readthedocs.io/en/latest/CONTRIBUTING.html
 
-```
-TEST_PKGS=github.com/hyperledger/fabric/core/chaincode/... ./scripts/run-unit-tests.sh
-```
+## Developer Certificate of Origin (DCO)
 
-## Creating the mocks for unit tests
+All commits must be signed off (`git commit -s`) under the
+[Developer Certificate of Origin](https://developercertificate.org/), same as
+upstream Fabric.
 
-A number of mock implementations of interfaces are used within the unit tests. For historical reasons there are two tools
-with the repo to generate these mocks. [mockery](https://github.com/vektra/mockery) and [counterfeiter](https://github.com/maxbrunsfeld/counterfeiter)
+## Licence of contributions
 
-- look in the already created mock - the first line will indicate which tool it was created with
-- for counterfieter, run `go generate ./<dir>/...` in the <dir> where you want the mocks directory to be created
+Code contributions are accepted under [Apache-2.0](LICENSE). Documentation
+contributions under `docs/` are accepted under CC-BY-4.0. Do not remove
+upstream copyright headers; add your own copyright line when you make
+substantial edits to a file, per Apache-2.0 practice.
 
-- for mockery the command is `mockery --name ApplicationCapabilities --dir ~/github.com/hyperledger/fabric/common/channelconfig --filename application_capabilities.go`
-    - this will create the mock with the filename given in the mocks directory based of the cwd
-    - the `--name` and `--dir` indicate where the 'source' interface is to be mocked
+## Pull requests
 
-<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
+1. Fork `mapleaiorg/fabric` and branch from `main`.
+2. Keep changes focused; call out any protocol or compatibility impact.
+3. Fill out the pull request template.
+4. Ensure CI / local checks relevant to your change pass.
+
+## Code of conduct
+
+Participants are expected to follow the
+[Hyperledger Code of Conduct](CODE_OF_CONDUCT.md) spirit of respect and
+inclusion in MapleAI Fabric spaces as well.
+
+## Maintainers
+
+See [MAINTAINERS.md](MAINTAINERS.md) for MapleAI maintainers of this fork and
+the historical upstream maintainer list.

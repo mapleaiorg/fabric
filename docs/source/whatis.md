@@ -1,5 +1,11 @@
 # Introduction
 
+> **MapleAI Fabric** builds on Hyperledger Fabric as a *programmable state
+> intelligence* platform: the same permissioned ledger architecture, positioned
+> for multi-party systems where verifiable state and intelligent automation
+> meet. The sections below describe the Fabric foundations this distribution
+> inherits. Product vision: see `VISION.md` in the repository root.
+
 Generally, a blockchain is an immutable transaction ledger, maintained
 within a distributed network of _peer nodes_. These nodes each maintain a copy
 of the ledger by applying transactions that have been validated by a _consensus

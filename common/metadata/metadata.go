@@ -11,5 +11,5 @@ var (
 	Version         = "latest"
 	CommitSHA       = "development build"
 	BaseDockerLabel = "org.hyperledger.fabric"
-	DockerNamespace = "hyperledger"
+	DockerNamespace = "mapleai"
 )
