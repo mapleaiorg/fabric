@@ -52,7 +52,7 @@ var _ = Describe("Tar", func() {
 				Expect(err).NotTo(HaveOccurred())
 				defer file.Close()
 				err = externalbuilder.Untar(file, dst)
-				Expect(err).To(MatchError("tar contains the absolute or escaping path '/home/yellickj/go/src/github.com/mapleaiorg/fabric/core/chaincode/externalbuilders/testdata/a/test.file'"))
+				Expect(err).To(MatchError("tar contains the absolute or escaping path '/home/yellickj/go/src/github.com/hyperledger/fabric/core/chaincode/externalbuilders/testdata/a/test.file'"))
 			})
 		})
 
