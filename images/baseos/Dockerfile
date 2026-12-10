@@ -1,5 +1,6 @@
 #
 # Copyright contributors to the Hyperledger Fabric project
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -20,6 +21,12 @@ ARG GO_VER
 ARG UBUNTU_VER
 
 FROM ubuntu:${UBUNTU_VER} AS base
+
+LABEL org.opencontainers.image.title="fabric-baseos" \
+      org.opencontainers.image.description="MapleAI Fabric base OS image for chaincode runtimes" \
+      org.opencontainers.image.source="https://github.com/mapleaiorg/fabric" \
+      org.opencontainers.image.vendor="MapleAI" \
+      org.opencontainers.image.licenses="Apache-2.0"
 
 RUN apt update && apt install -y \
     tzdata

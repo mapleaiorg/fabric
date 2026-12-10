@@ -22,9 +22,9 @@ import (
 	_ "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	_ "github.com/hyperledger/fabric-protos-go-apiv2/orderer/etcdraft"
 	_ "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/configtxlator/metadata"
-	"github.com/hyperledger/fabric/internal/configtxlator/rest"
-	"github.com/hyperledger/fabric/internal/configtxlator/update"
+	"github.com/mapleaiorg/fabric/internal/configtxlator/metadata"
+	"github.com/mapleaiorg/fabric/internal/configtxlator/rest"
+	"github.com/mapleaiorg/fabric/internal/configtxlator/update"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"
@@ -34,7 +34,7 @@ import (
 
 // command line flags
 var (
-	app = kingpin.New("configtxlator", "Utility for generating MapleAI Fabric / Hyperledger Fabric channel configurations")
+	app = kingpin.New("configtxlator", "Utility for generating MapleAI Fabric channel configurations")
 
 	start    = app.Command("start", "Start the configtxlator REST server")
 	hostname = start.Flag("hostname", "The hostname or IP on which the REST server will listen").Default("0.0.0.0").String()

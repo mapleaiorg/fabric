@@ -13,8 +13,8 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"google.golang.org/protobuf/proto"
 )
 

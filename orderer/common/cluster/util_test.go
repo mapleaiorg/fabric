@@ -32,20 +32,20 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/common/capabilities"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	"github.com/hyperledger/fabric/common/configtx"
-	"github.com/hyperledger/fabric/common/configtx/test"
-	fabriccrypto "github.com/hyperledger/fabric/common/crypto"
-	"github.com/hyperledger/fabric/common/crypto/tlsgen"
-	"github.com/hyperledger/fabric/common/policies"
-	"github.com/hyperledger/fabric/core/config/configtest"
-	"github.com/hyperledger/fabric/internal/configtxgen/encoder"
-	"github.com/hyperledger/fabric/internal/configtxgen/genesisconfig"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
-	"github.com/hyperledger/fabric/orderer/common/cluster"
-	"github.com/hyperledger/fabric/orderer/common/cluster/mocks"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/capabilities"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/common/configtx"
+	"github.com/mapleaiorg/fabric/common/configtx/test"
+	fabriccrypto "github.com/mapleaiorg/fabric/common/crypto"
+	"github.com/mapleaiorg/fabric/common/crypto/tlsgen"
+	"github.com/mapleaiorg/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/encoder"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/genesisconfig"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/orderer/common/cluster"
+	"github.com/mapleaiorg/fabric/orderer/common/cluster/mocks"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/onsi/gomega/gexec"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
@@ -544,7 +544,7 @@ func TestEndpointconfigFromConfigBlockFailures(t *testing.T) {
 func TestBlockValidationPolicyVerifier(t *testing.T) {
 	dir := t.TempDir()
 
-	cryptogen, err := gexec.Build("github.com/hyperledger/fabric/cmd/cryptogen")
+	cryptogen, err := gexec.Build("github.com/mapleaiorg/fabric/cmd/cryptogen")
 	require.NoError(t, err)
 	defer os.Remove(cryptogen)
 

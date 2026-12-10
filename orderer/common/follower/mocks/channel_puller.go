@@ -5,8 +5,8 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/orderer/common/cluster"
-	"github.com/hyperledger/fabric/orderer/common/follower"
+	"github.com/mapleaiorg/fabric/orderer/common/cluster"
+	"github.com/mapleaiorg/fabric/orderer/common/follower"
 )
 
 type ChannelPuller struct {

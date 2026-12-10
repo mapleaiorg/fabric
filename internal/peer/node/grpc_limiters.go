@@ -10,8 +10,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/hyperledger/fabric/common/semaphore"
-	"github.com/hyperledger/fabric/core/peer"
+	"github.com/mapleaiorg/fabric/common/semaphore"
+	"github.com/mapleaiorg/fabric/core/peer"
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"
 )

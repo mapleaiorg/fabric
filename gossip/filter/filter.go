@@ -9,8 +9,8 @@ package filter
 import (
 	"math/rand/v2"
 
-	"github.com/hyperledger/fabric/gossip/comm"
-	"github.com/hyperledger/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/comm"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
 )
 
 // RoutingFilter defines a predicate on a NetworkMember

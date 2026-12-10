@@ -10,8 +10,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/internal/pkg/gateway/commit/mocks"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/internal/pkg/gateway/commit/mocks"
 	"github.com/stretchr/testify/require"
 )
 

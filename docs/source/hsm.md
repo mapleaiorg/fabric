@@ -21,7 +21,7 @@ enter the path to the PKCS11 library that you would like to use. You also need
 to provide the `Label` and `PIN` of the token that you created for your cryptographic
 operations. You can use one token to generate and store multiple keys.
 
-The prebuilt Hyperledger Fabric Docker images are not enabled to use PKCS11. If
+The prebuilt Fabric Docker images are not enabled to use PKCS11. If
 you are deploying Fabric using docker, you need to build your own images and
 enable PKCS11 using the following command:
 ```

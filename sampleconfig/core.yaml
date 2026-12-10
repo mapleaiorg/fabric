@@ -604,7 +604,7 @@ chaincode:
     name:
 
   # Generic builder image with Go pre-installed.
-  # TWO_DIGIT_VERSION represents Fabric major.minor version.
+  # TWO_DIGIT_VERSION represents the MapleAI Fabric major.minor version.
   builder: $(DOCKER_NS)/fabric-ccenv:$(TWO_DIGIT_VERSION)
 
   # Enables/disables force pulling of the base docker images (listed below)
@@ -614,7 +614,7 @@ chaincode:
 
   golang:
     # Compiled Go chaincodes will be copied to the fabric-baseos runtime image.
-    # TWO_DIGIT_VERSION represents Fabric major.minor version.
+    # TWO_DIGIT_VERSION represents the MapleAI Fabric major.minor version.
     runtime: $(DOCKER_NS)/fabric-baseos:$(TWO_DIGIT_VERSION)
 
     # whether or not golang chaincode should be linked dynamically

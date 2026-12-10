@@ -10,10 +10,10 @@ import (
 	"bytes"
 	"encoding/gob"
 
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
-	"github.com/hyperledger/fabric/core/ledger/internal/version"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/statedb"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
+	"github.com/mapleaiorg/fabric/core/ledger/internal/version"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/statedb"
 )
 
 var redoLogKey = []byte{byte(0)}

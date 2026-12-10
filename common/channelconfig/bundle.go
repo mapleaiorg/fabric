@@ -10,11 +10,11 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/cauthdsl"
-	"github.com/hyperledger/fabric/common/configtx"
-	"github.com/hyperledger/fabric/common/policies"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/cauthdsl"
+	"github.com/mapleaiorg/fabric/common/configtx"
+	"github.com/mapleaiorg/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 )
 

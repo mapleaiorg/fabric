@@ -12,10 +12,10 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-lib-go/common/metrics"
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/dataformat"
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
-	"github.com/hyperledger/fabric/internal/fileutil"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/dataformat"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
+	"github.com/mapleaiorg/fabric/internal/fileutil"
 	"github.com/pkg/errors"
 )
 

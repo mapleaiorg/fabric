@@ -8,7 +8,7 @@ package main
 
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	endorsement "github.com/hyperledger/fabric/core/handlers/endorsement/api"
+	endorsement "github.com/mapleaiorg/fabric/core/handlers/endorsement/api"
 )
 
 type NoOpEndorser struct {

@@ -1,10 +1,20 @@
-Contributions Welcome!
-======================
+Contributing to MapleAI Fabric
+==============================
 
-We welcome contributions to Hyperledger in many forms, and there's always plenty
-to do!
+.. note::
+   This page adapts the upstream Hyperledger Fabric contribution guide for the
+   MapleAI Fabric distribution. Distribution-specific workflow (issues, pull
+   requests, branding, and maintainers) is described in ``CONTRIBUTING.md``,
+   ``GOVERNANCE.md`` and ``MAINTAINERS.md`` in the repository root. Upstream
+   processes and community channels are retained below; they remain the right
+   place for work that belongs upstream rather than in this distribution.
 
-First things first, please review the Hyperledger `Code of
+We welcome contributions to MapleAI Fabric in many forms, and there's always
+plenty to do!
+
+First things first, please review the `MapleAI Fabric Code of
+Conduct <https://github.com/mapleaiorg/fabric/blob/main/CODE_OF_CONDUCT.md>`__
+and the upstream Hyperledger `Code of
 Conduct <https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19595281/Hyperledger+Code+of+Conduct>`__
 before participating. It is important that we keep things civil.
 
@@ -12,7 +22,7 @@ before participating. It is important that we keep things civil.
 
 Ways to contribute
 ------------------
-There are many ways you can contribute to Hyperledger Fabric, both as a user and
+There are many ways you can contribute to MapleAI Fabric, both as a user and
 as a developer.
 
 As a user:
@@ -28,13 +38,14 @@ As a writer or information developer:
   other users to understand and use Fabric, and grows your open source commit
   history.
 
-- Participate in a language translation to keep the Fabric documentation current
-  in your chosen language.  The Fabric documentation is available in a number of
-  languages -- English, Chinese, Malayalam and Brazilian Portuguese -- so why
-  not join a team that keeps your favorite documentation up-to-date? You'll find
-  a friendly community of users, writers and developers to collaborate with.
+- Participate in an upstream language translation to keep the Fabric
+  documentation current in your chosen language.  The upstream Fabric
+  documentation is available in a number of languages -- English, Chinese,
+  Malayalam and Brazilian Portuguese -- so why not join a team that keeps your
+  favorite documentation up-to-date? You'll find a friendly community of users,
+  writers and developers to collaborate with.
 
-- Start a new language translation if the Fabric documentation isn't
+- Start a new upstream language translation if the Fabric documentation isn't
   available in your language.  The Chinese, Malayalam and Portuguese Brazilian
   teams got started this way, and you can too!  It's more work, as you'll have
   to form a community of writers, and organize contributions; but it's really
@@ -45,13 +56,13 @@ Jump to `Contributing documentation`_ to get started on your journey.
 As a developer:
 
 - If you only have a little time, consider picking up a
-  `"good first issue" <https://github.com/hyperledger/fabric/labels/good%20first%20issue>`_ task,
+  `"good first issue" <https://github.com/mapleaiorg/fabric/labels/good%20first%20issue>`_ task,
   see `Fixing issues and working stories`_.
 - If you can commit to full-time development, either propose a new feature
   (see `Making Feature/Enhancement Proposals`_) and
   bring a team to implement it, or join one of the teams working on an existing Epic.
   If you see an Epic that interests you on the
-  `GitHub epic backlog <https://github.com/hyperledger/fabric/labels/Epic>`_,
+  `GitHub epic backlog <https://github.com/mapleaiorg/fabric/labels/Epic>`_,
   contact the Epic assignee via the GitHub issue.
 
 Contributing documentation
@@ -73,20 +84,28 @@ contribution process.  Use the following topics to help you get started:
 Project Governance
 ------------------
 
-Hyperledger Fabric is managed under an open governance model as described in
-our `charter <https://www.hyperledger.org/about/charter>`__. Projects and
-sub-projects are lead by a set of maintainers. New sub-projects can
-designate an initial set of maintainers that will be approved by the
-top-level project's existing maintainers when the project is first
-approved.
+The upstream Hyperledger Fabric project is managed under an open governance
+model as described in the Hyperledger `charter
+<https://www.hyperledger.org/about/charter>`__. Projects and sub-projects are
+lead by a set of maintainers. New sub-projects can designate an initial set of
+maintainers that will be approved by the top-level project's existing
+maintainers when the project is first approved.
+
+MapleAI Fabric itself is an independent MapleAI distribution. Its technical
+direction is set by the MapleAI maintainers identified in ``MAINTAINERS.md`` and
+``GOVERNANCE.md`` in the repository root, not by the upstream Hyperledger Fabric
+Technical Steering Committee.
 
 Maintainers
 ~~~~~~~~~~~
 
-The Fabric project is lead by the project's top level `maintainers <https://github.com/hyperledger/fabric/blob/main/MAINTAINERS.md>`__.
-The maintainers are responsible for reviewing and merging all patches submitted
-for review, and they guide the overall technical direction of the project within
-the guidelines established by the Hyperledger Technical Oversight Committee (TOC).
+The upstream Fabric project is lead by its top level `maintainers
+<https://github.com/hyperledger/fabric/blob/main/MAINTAINERS.md>`__. Those
+maintainers are responsible for reviewing and merging all patches submitted to
+the upstream project, and they guide its overall technical direction within the
+guidelines established by the Hyperledger Technical Oversight Committee (TOC).
+For this distribution, the MapleAI maintainers listed in ``MAINTAINERS.md`` own
+merge and release decisions.
 
 Becoming a maintainer
 ~~~~~~~~~~~~~~~~~~~~~
@@ -98,11 +117,12 @@ adding a maintainer, based on the following criteria:
 - Demonstrated thought leadership in the project
 - Demonstrated shepherding of project work and contributors
 
-An existing maintainer can submit a pull request to the
-`maintainers <https://github.com/hyperledger/fabric/blob/main/MAINTAINERS.md>`__ file.
-A nominated Contributor may become a Maintainer by a majority approval of the proposal
-by the existing Maintainers. Once approved, the change set is then merged
-and the individual is added to the maintainers group.
+An existing upstream maintainer can submit a pull request to the upstream
+`maintainers <https://github.com/hyperledger/fabric/blob/main/MAINTAINERS.md>`__
+file. A nominated Contributor may become an upstream Maintainer by a majority
+approval of the proposal by the existing Maintainers. To become a MapleAI Fabric
+maintainer, follow the process described in ``MAINTAINERS.md`` in the repository
+root instead.
 
 Maintainers may be removed by explicit resignation, for prolonged
 inactivity (e.g. 3 or more months with no review comments),
@@ -116,29 +136,30 @@ and reviews (a month or more) demonstrating a renewed commitment to the project.
 Releases
 ~~~~~~~~
 
-Fabric provides periodic releases with new features and improvements.
-New feature work is merged to the Fabric main branch on `GitHub <https://github.com/hyperledger/fabric>`__.
+MapleAI Fabric provides periodic releases that track upstream Hyperledger Fabric
+releases. New feature work is merged to the MapleAI Fabric main branch on
+`GitHub <https://github.com/mapleaiorg/fabric>`__.
 Releases branches are created prior to each release so that the code can stabilize while
 new features continue to get merged to the main branch.
 Important fixes will also be backported to the most recent LTS (long-term support) release branch,
 and to the prior LTS release branch during periods of LTS release overlap.
 
-See `releases <https://github.com/hyperledger/fabric#releases>`__ for more details.
+See `releases <https://github.com/mapleaiorg/fabric#releases>`__ for more details.
 
 Making Feature/Enhancement Proposals
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Minor improvements can be implemented and reviewed via the normal `GitHub pull request workflow <https://guides.github.com/introduction/flow/>`__ but for changes that are more substantial Fabric follows the RFC (request for comments) process.
+Minor improvements can be implemented and reviewed via the normal `GitHub pull request workflow <https://guides.github.com/introduction/flow/>`__. For changes that are more substantial, the upstream Fabric project follows the RFC (request for comments) process; protocol changes that belong in Fabric itself should be proposed upstream.
 
-This process is intended to provide a consistent and controlled path for major changes to Fabric and other official project components, so that all stakeholders can be confident about the direction in which Fabric is evolving.
+The upstream RFC process provides a consistent and controlled path for major changes to Fabric and other official project components, so that all stakeholders can be confident about the direction in which Fabric is evolving.
 
 To propose a new feature, first, check the
-`GitHub issues backlog <https://github.com/hyperledger/fabric/issues>`__ and the `Fabric RFC repository <https://github.com/hyperledger/fabric-rfcs/>`__ to be sure that there isn't already an open (or recently closed) proposal for the same functionality. If there isn't, follow `the RFC process <https://github.com/hyperledger/fabric-rfcs/blob/main/README.md>`__ to make a proposal.
+`GitHub issues backlog <https://github.com/mapleaiorg/fabric/issues>`__ and the upstream `Fabric RFC repository <https://github.com/hyperledger/fabric-rfcs/>`__ to be sure that there isn't already an open (or recently closed) proposal for the same functionality. If there isn't, follow `the upstream RFC process <https://github.com/hyperledger/fabric-rfcs/blob/main/README.md>`__ to make a proposal.
 
 Contributor meeting
 ~~~~~~~~~~~~~~~~~~~
 
-The maintainers hold regular contributors meetings.
+The upstream maintainers hold regular contributors meetings.
 The purpose of the contributors meeting is to plan for and review the progress of
 releases and contributions, and to discuss the technical and operational direction of the project
 and sub-projects.
@@ -154,23 +175,25 @@ Release roadmap
 ~~~~~~~~~~~~~~~
 
 The Fabric release roadmap is managed as a list of
-`GitHub issues with Epic label <https://github.com/hyperledger/fabric/labels/Epic>`__.
+`GitHub issues with Epic label <https://github.com/mapleaiorg/fabric/labels/Epic>`__.
 
 Communications and Getting Help
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-We use the `Fabric mailing list <https://lists.hyperledger.org/g/fabric/>`__ for formal communication and
+The upstream project uses the `Fabric mailing list <https://lists.hyperledger.org/g/fabric/>`__ for formal communication and
 `Discord <https://discord.com/invite/hyperledger/>`__ for community chat.
 Feel free to reach out for help on one of the Fabric channels!
 If you'd like contribution help or suggestions reach out on the #fabric-code-contributors channel.
+For this distribution, open an issue or pull request at
+https://github.com/mapleaiorg/fabric instead.
 
-Our development planning and prioritization is done using a
+Upstream development planning and prioritization is done using a
 `GitHub Issues ZenHub board <https://app.zenhub.com/workspaces/fabric-57c43689b6f3d8060d082cf1/board>`__, and we take longer running
 discussions/decisions to the `Fabric contributor meeting <https://lf-hyperledger.atlassian.net/wiki/spaces/fabric/pages/22840714/Contributor+Meetings>`__.
 
 The mailing list, Discord, and GitHub each require their own login which you can request upon your first interaction.
 
-The Hyperledger Fabric `wiki <https://lf-hyperledger.atlassian.net/wiki/spaces/fabric>`__
+The upstream Hyperledger Fabric `wiki <https://lf-hyperledger.atlassian.net/wiki/spaces/fabric>`__
 requires a `Linux Foundation ID <https://identity.linuxfoundation.org/>`__,
 but these resources are primarily for read-only reference and you will likely not need an ID.
 
@@ -183,19 +206,21 @@ Install prerequisites
 Before we begin, if you haven't already done so, you may wish to check that
 you have all the :doc:`prerequisites <prereqs>` installed on the platform(s)
 on which you'll be developing blockchain applications and/or operating
-Hyperledger Fabric.
+MapleAI Fabric.
 
 Reporting bugs
 ~~~~~~~~~~~~~~
 
 If you are a user and you have found a bug, please submit an issue using
-`GitHub Issues <https://github.com/hyperledger/fabric/issues>`__.
+`GitHub Issues <https://github.com/mapleaiorg/fabric/issues>`__.
 Before you create a new GitHub issue, please try to search the existing issues to
 be sure no one else has previously reported it. If it has been previously
 reported, then you might add a comment that you also are interested in seeing
 the defect fixed.
 
-.. note:: If the defect is security-related, please follow the Hyperledger
+.. note:: If the defect is security-related, please follow the process in
+          ``SECURITY.md`` in the repository root. Defects that exist upstream as
+          well should also be reported through the Hyperledger
           `security bug reporting process <https://lf-hyperledger.atlassian.net/wiki/spaces/SEC/pages/20283657/Defect.Response>`__.
 
 If it has not been previously reported, you may either submit a PR with a
@@ -204,7 +229,7 @@ may create a new GitHub issue. Please try to provide
 sufficient information for someone else to reproduce the
 issue. One of the project's maintainers should respond to your issue within 24
 hours. If not, please bump the issue with a comment and request that it be
-reviewed. You can also post to the relevant Hyperledger Fabric channel in
+reviewed. You can also post to the relevant upstream Fabric channel in
 `Hyperledger Discord <https://discord.com/servers/hyperledger-foundation-905194001349627914>`__.  For example, a doc bug should
 be broadcast to ``#fabric-documentation``, a peer bug to ``#fabric-peer``,
 and so on...
@@ -220,10 +245,10 @@ for a detailed workflow.
 Fixing issues and working stories
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Fabric issues and bugs are managed in `GitHub issues <https://github.com/hyperledger/fabric/issues>`__.
+Fabric issues and bugs are managed in `GitHub issues <https://github.com/mapleaiorg/fabric/issues>`__.
 Review the list of issues and find
 something that interests you. You could also check the
-`"good first issue" <https://github.com/hyperledger/fabric/labels/good%20first%20issue>`__
+`"good first issue" <https://github.com/mapleaiorg/fabric/labels/good%20first%20issue>`__
 list. It is wise to start with something relatively straight forward and
 achievable, and that no one is already assigned.
 Please note, due to GitHub permissions, you might not be able to assign issues to yourself.
@@ -240,7 +265,7 @@ you can submit a pull request to `Github <https://github.com/hyperledger/fabric>
 Reviewing submitted Pull Requests (PRs)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Another way to contribute and learn about Hyperledger Fabric is to help the
+Another way to contribute and learn about MapleAI Fabric is to help the
 maintainers with the review of the PRs that are open. Indeed
 maintainers have the difficult role of having to review all the PRs
 that are being submitted and evaluate whether they should be merged or
@@ -254,14 +279,15 @@ result, maintainers will be able to process PRs faster and everybody
 will gain from it.
 
 Just browse through `the open PRs on GitHub
-<https://github.com/hyperledger/fabric/pulls>`__ to get started.
+<https://github.com/mapleaiorg/fabric/pulls>`__ to get started.
 
 PR Aging
 ~~~~~~~~
 
 As the Fabric project has grown, so too has the backlog of open PRs. One
 problem that nearly all projects face is effectively managing that backlog
-and Fabric is no exception. In an effort to keep the backlog of Fabric and
+and Fabric is no exception. The upstream project applies the following aging
+policy, which this repository follows where automation is available. In an effort to keep the backlog of Fabric and
 related project PRs manageable, we are introducing an aging policy which
 will be enforced by bots.  This is consistent with how other large projects
 manage their PR backlog.
@@ -368,12 +394,12 @@ Legal stuff
 
 **Note:** Each source file must include a license header for the Apache
 Software License 2.0. See the template of the `license header
-<https://github.com/hyperledger/fabric/blob/main/docs/source/dev-setup/headers.txt>`__.
+<https://github.com/mapleaiorg/fabric/blob/main/docs/source/dev-setup/headers.txt>`__.
 
 We have tried to make it as easy as possible to make contributions. This
 applies to how we handle the legal aspects of contribution. We use the
 same approach—the `Developer's Certificate of Origin 1.1
-(DCO) <https://github.com/hyperledger/fabric/blob/main/docs/source/DCO1.1.txt>`__—that the Linux® Kernel
+(DCO) <https://github.com/mapleaiorg/fabric/blob/main/docs/source/DCO1.1.txt>`__—that the Linux® Kernel
 `community <https://elinux.org/Developer_Certificate_Of_Origin>`__ uses
 to manage code contributions.
 

@@ -13,10 +13,10 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp/sw"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/common/channelconfig"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	"github.com/hyperledger/fabric/orderer/common/msgprocessor/mocks"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	"github.com/mapleaiorg/fabric/orderer/common/msgprocessor/mocks"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/stretchr/testify/require"
 )
 

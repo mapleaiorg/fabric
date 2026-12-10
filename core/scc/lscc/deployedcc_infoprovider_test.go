@@ -12,11 +12,11 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/queryresult"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/common/ccprovider"
-	"github.com/hyperledger/fabric/core/common/privdata"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/scc/lscc"
-	"github.com/hyperledger/fabric/core/scc/lscc/mock"
+	"github.com/mapleaiorg/fabric/core/common/ccprovider"
+	"github.com/mapleaiorg/fabric/core/common/privdata"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/scc/lscc"
+	"github.com/mapleaiorg/fabric/core/scc/lscc/mock"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

@@ -12,7 +12,7 @@ import (
 	"slices"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/common/policies"
 	"google.golang.org/protobuf/proto"
 )
 

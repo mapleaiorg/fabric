@@ -16,12 +16,12 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/metrics/disabled"
 	proto "github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/discovery"
-	"github.com/hyperledger/fabric/gossip/metrics"
-	"github.com/hyperledger/fabric/gossip/metrics/mocks"
-	"github.com/hyperledger/fabric/gossip/protoext"
-	"github.com/hyperledger/fabric/gossip/util"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/metrics"
+	"github.com/mapleaiorg/fabric/gossip/metrics/mocks"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/gossip/util"
 	"github.com/stretchr/testify/require"
 )
 

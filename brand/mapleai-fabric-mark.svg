@@ -1,0 +1,32 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="MapleAI Fabric mark">
+  <defs>
+    <linearGradient id="ember" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0B1220"/>
+  <rect x="1" y="1" width="510" height="510" rx="111" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="256" cy="230" r="200" fill="url(#halo)"/>
+  <g transform="translate(96 58) scale(1.86)">
+    <path d="M80 12 L100 52 L126 36 L116 78 L152 70 L132 102 L160 122 L120 132 L80 158 L40 132 L0 122 L28 102 L8 70 L44 78 L34 36 L60 52 Z" fill="url(#ember)"/>
+    <g stroke="#0B1220" stroke-width="2.6" opacity="0.5">
+      <path d="M8 100 L152 100 M44 46 L116 154 M44 154 L116 46"/>
+    </g>
+    <circle cx="80" cy="100" r="7" fill="#FDE68A"/>
+    <g fill="#F8FAFC">
+      <circle cx="44" cy="46" r="4.2"/><circle cx="116" cy="46" r="4.2"/>
+      <circle cx="44" cy="154" r="4.2"/><circle cx="116" cy="154" r="4.2"/>
+    </g>
+  </g>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <text x="256" y="424" font-size="44" font-weight="700" fill="#F8FAFC">MapleAI</text>
+    <text x="256" y="462" font-size="22" font-weight="600" letter-spacing="4" fill="#F97316">FABRIC</text>
+  </g>
+</svg>

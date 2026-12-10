@@ -4,15 +4,15 @@
 > Protocol identifiers and protobuf packages remain Fabric-compatible.
 
 
-The Hyperledger Fabric ordering service provides an atomic broadcast ordering service for consumption by the peers. This means that many clients can submit messages to the ordering service, and the same sequence of ordered batches will be delivered to all clients in response.
+The MapleAI Fabric ordering service provides an atomic broadcast ordering service for consumption by the peers. This means that many clients can submit messages to the ordering service, and the same sequence of ordered batches will be delivered to all clients in response.
 
 ## Protocol definition
 
-The atomic broadcast ordering protocol for Hyperledger Fabric is described in `hyperledger/fabric-protos/orderer/ab.proto`. There are two services: the `Broadcast` service for injecting messages into the system and the `Deliver` service for receiving ordered batches from the service.
+The atomic broadcast ordering protocol (inherited from Hyperledger Fabric) is described in the upstream `fabric-protos/orderer/ab.proto` definition. There are two services: the `Broadcast` service for injecting messages into the system and the `Deliver` service for receiving ordered batches from the service.
 
 ## Service types
 
-* SmartBFT ordering service (pending): The SmartBFT ordering service will use the Hyperledger Fabric SmartBFT implementation (currently under development) to order messages in a byzantine fault tolerant way.
+* SmartBFT ordering service (pending): The SmartBFT ordering service uses the upstream SmartBFT implementation to order messages in a byzantine fault tolerant way.
 
 ### Choosing a service type
 
@@ -25,7 +25,7 @@ For details on the configuration structure of channels, refer to the [Channel Co
 
 `configtxgen` is a tool that allows for the creation of a genesis block using profiles, or grouped configuration parameters — refer to the [Configuring using the configtxgen tool](../docs/source/commands/configtxgen.md) guide for more.
 
-The location of this block can be set using the `ORDERER_GENERAL_BOOTSTRAPFILE` environment variable. As is the case with all the configuration paths for Fabric binaries, this location is relative to the path set via the `FABRIC_CFG_PATH` environment variable.
+The location of this block can be set using the `ORDERER_GENERAL_BOOTSTRAPFILE` environment variable. As is the case with all the configuration paths for MapleAI Fabric binaries, this location is relative to the path set via the `FABRIC_CFG_PATH` environment variable.
 
 ## Ledger
 
@@ -33,9 +33,9 @@ In order to tolerate crash faults, orderer uses file-based ledger to persist blo
 
 ## Experimenting with the orderer service
 
-To experiment with the orderer service you may build the orderer binary by simply typing `go build` in the `hyperledger/fabric/orderer` directory. You may then invoke the orderer binary with no parameters, or you can override the bind address and port by setting the environment variables `ORDERER_GENERAL_LISTENADDRESS` and `ORDERER_GENERAL_LISTENPORT` respectively.
+To experiment with the orderer service you may build the orderer binary by simply typing `go build` in the `mapleaiorg/fabric/orderer` directory. You may then invoke the orderer binary with no parameters, or you can override the bind address and port by setting the environment variables `ORDERER_GENERAL_LISTENADDRESS` and `ORDERER_GENERAL_LISTENPORT` respectively.
 
-There are sample clients in the `fabric/orderer/sample_clients` directory.
+There are sample clients in the `orderer/sample_clients` directory.
 
 * The `broadcast_timestamp` client sends a message containing the timestamp to the `Broadcast` service.
 * The `deliver_stdout` client prints received batches to stdout from the `Deliver` interface.

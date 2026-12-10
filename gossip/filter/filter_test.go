@@ -9,9 +9,9 @@ package filter
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/gossip/comm"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/comm"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
 	"github.com/stretchr/testify/require"
 )
 

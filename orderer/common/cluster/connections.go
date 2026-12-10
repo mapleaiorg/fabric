@@ -11,7 +11,7 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-lib-go/common/metrics"
-	"github.com/hyperledger/fabric/common/crypto"
+	"github.com/mapleaiorg/fabric/common/crypto"
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"
 )

@@ -14,7 +14,7 @@ import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	mb "github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/msp"
 	"go.uber.org/zap/zapcore"
 )
 

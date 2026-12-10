@@ -10,7 +10,7 @@ import (
 	"encoding/json/v2"
 	"testing"
 
-	"github.com/hyperledger/fabric/orderer/common/types"
+	"github.com/mapleaiorg/fabric/orderer/common/types"
 	"github.com/stretchr/testify/require"
 )
 

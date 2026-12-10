@@ -10,7 +10,7 @@ import (
 	"os"
 	"syscall"
 
-	"github.com/hyperledger/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"

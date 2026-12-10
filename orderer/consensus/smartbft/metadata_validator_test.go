@@ -10,9 +10,9 @@ import (
 	"github.com/hyperledger/SmartBFT/pkg/types"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	smartbftprotos "github.com/hyperledger/fabric-protos-go-apiv2/orderer/smartbft"
-	"github.com/hyperledger/fabric/orderer/consensus/smartbft"
-	smartBFTMocks "github.com/hyperledger/fabric/orderer/consensus/smartbft/mocks"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/orderer/consensus/smartbft"
+	smartBFTMocks "github.com/mapleaiorg/fabric/orderer/consensus/smartbft/mocks"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/stretchr/testify/require"
 )
 

@@ -14,9 +14,9 @@ import (
 	"time"
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/gossip/api"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/util"
+	"github.com/mapleaiorg/fabric/gossip/api"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/util"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 )

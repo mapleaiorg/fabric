@@ -3,7 +3,7 @@
 package mocks
 
 import (
-	discovery "github.com/hyperledger/fabric/discovery/client"
+	discovery "github.com/mapleaiorg/fabric/discovery/client"
 	mock "github.com/stretchr/testify/mock"
 )
 

@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/configtxlator/metadata"
+	"github.com/mapleaiorg/fabric/internal/configtxlator/metadata"
 	"github.com/stretchr/testify/require"
 )
 
@@ -19,8 +19,8 @@ func TestGetVersionInfo(t *testing.T) {
 	testSHA := "abcdefg"
 	metadata.CommitSHA = testSHA
 
-	expected := fmt.Sprintf("%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
-		metadata.ProgramName, metadata.Version, testSHA, runtime.Version(),
+	expected := fmt.Sprintf("%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
+		metadata.ProgramName, metadata.Distribution, metadata.Version, testSHA, runtime.Version(),
 		fmt.Sprintf("%s/%s", runtime.GOOS, runtime.GOARCH))
 	require.Equal(t, expected, metadata.GetVersionInfo())
 }

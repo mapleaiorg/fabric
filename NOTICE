@@ -18,6 +18,12 @@ under the Apache License, Version 2.0.
 Upstream project: https://github.com/hyperledger/fabric
 This fork:        https://github.com/mapleaiorg/fabric
 
+Modifications in this distribution include: a rebranded product identity
+(MapleAI Fabric), the Go module path github.com/mapleaiorg/fabric, MapleAI
+branding of documentation and operator surfaces, MapleAI release/packaging
+names, and additional components (pkg/stateintel, cmd/maple) authored by
+MapleAI and contributors. Ledger protocol identifiers are unchanged.
+
 The original Hyperledger Fabric copyright notices, LICENSE, and
 third-party attributions are retained in accordance with the Apache
 License, Version 2.0.

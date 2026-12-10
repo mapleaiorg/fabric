@@ -14,7 +14,7 @@ import (
 	"time"
 
 	proto "github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/util"
+	"github.com/mapleaiorg/fabric/gossip/util"
 	"github.com/stretchr/testify/require"
 )
 

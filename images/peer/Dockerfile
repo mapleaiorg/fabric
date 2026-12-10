@@ -1,5 +1,6 @@
 #
 # Copyright contributors to the Hyperledger Fabric project
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -59,6 +60,12 @@ ARG FABRIC_VER
 # - https://github.com/golang/go/blob/go1.26.4/src/net/conf.go#L351-L478
 # - docker run --rm debian:stretch grep '^hosts:' /etc/nsswitch.conf
 RUN echo 'hosts: files dns' > /etc/nsswitch.conf
+
+LABEL org.opencontainers.image.title="fabric-peer" \
+      org.opencontainers.image.description="MapleAI Fabric peer node" \
+      org.opencontainers.image.source="https://github.com/mapleaiorg/fabric" \
+      org.opencontainers.image.vendor="MapleAI" \
+      org.opencontainers.image.licenses="Apache-2.0"
 
 ENV FABRIC_CFG_PATH=/etc/hyperledger/fabric
 ENV FABRIC_VER=${FABRIC_VER}

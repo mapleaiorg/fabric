@@ -12,8 +12,8 @@ import (
 	"strconv"
 	"time"
 
-	coreconfig "github.com/hyperledger/fabric/core/config"
-	"github.com/hyperledger/fabric/core/ledger"
+	coreconfig "github.com/mapleaiorg/fabric/core/config"
+	"github.com/mapleaiorg/fabric/core/ledger"
 	"github.com/spf13/viper"
 )
 

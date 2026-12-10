@@ -22,9 +22,18 @@ MapleAI Fabric — Programmable State Intelligence
 Enterprise-grade permissioned state fabric — modular, private, and built
 for multi-party programmable intelligence on a verifiable ledger substrate.
 
+The platform core is protocol-compatible with Hyperledger Fabric. On top of it,
+MapleAI adds a deterministic **intent layer** (``pkg/stateintel``) and the
+``maple`` operator CLI, which evaluate proposed state transitions against
+explicit authority, preconditions and risk policy before they become endorsed
+transactions. Read :doc:`mapleai_fabric_identity` for what changed and
+:doc:`state-intelligence` for the capability itself.
+
 .. toctree::
    :maxdepth: 1
 
+   mapleai_fabric_identity
+   state-intelligence
    whatis
    whatsnew
    key_concepts

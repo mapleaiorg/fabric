@@ -20,9 +20,9 @@ import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/common/util"
-	"github.com/hyperledger/fabric/internal/pkg/identity"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/util"
+	"github.com/mapleaiorg/fabric/internal/pkg/identity"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"
 )

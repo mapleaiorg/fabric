@@ -20,10 +20,10 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/rwset/kvrwset"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	"github.com/hyperledger/fabric/integration/pvtdata/marblechaincodeutil"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/pvtdata/marblechaincodeutil"
+	"github.com/mapleaiorg/fabric/protoutil"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	"github.com/onsi/gomega/gbytes"
@@ -106,7 +106,7 @@ var _ = Describe("Pvtdata purge", func() {
 		chaincode = &nwo.Chaincode{
 			Name:              "marblesp",
 			Version:           "0.0",
-			Path:              components.Build("github.com/hyperledger/fabric/integration/chaincode/marbles_private/cmd"),
+			Path:              components.Build("github.com/mapleaiorg/fabric/integration/chaincode/marbles_private/cmd"),
 			Lang:              "binary",
 			PackageFile:       filepath.Join(testDir, "purgecc.tar.gz"),
 			Ctor:              `{"Args":[]}`,

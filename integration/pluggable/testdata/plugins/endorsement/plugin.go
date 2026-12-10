@@ -7,9 +7,9 @@ SPDX-License-Identifier: Apache-2.0
 package main
 
 import (
-	endorsement "github.com/hyperledger/fabric/core/handlers/endorsement/api"
-	"github.com/hyperledger/fabric/core/handlers/endorsement/builtin"
-	"github.com/hyperledger/fabric/integration/pluggable"
+	endorsement "github.com/mapleaiorg/fabric/core/handlers/endorsement/api"
+	"github.com/mapleaiorg/fabric/core/handlers/endorsement/builtin"
+	"github.com/mapleaiorg/fabric/integration/pluggable"
 )
 
 // go build -buildmode=plugin -o plugin.so

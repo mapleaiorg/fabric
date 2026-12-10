@@ -12,9 +12,9 @@ import (
 	"time"
 
 	"github.com/go-viper/mapstructure/v2"
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/core/config/configtest"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/stretchr/testify/require"
 )
 

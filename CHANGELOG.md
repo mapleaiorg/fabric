@@ -1,5 +1,12 @@
 # Hyperledger Fabric Changelog
 
+> **MapleAI Fabric note.** This file preserves the upstream Hyperledger Fabric
+> changelog history verbatim, including upstream links and release notes.
+> MapleAI Fabric is an independent distribution of Hyperledger Fabric; fork
+> changes are visible in the git history, [`VISION.md`](VISION.md),
+> [`ATTRIBUTION.md`](ATTRIBUTION.md) and the MapleAI release notes.
+> Upstream project: <https://github.com/hyperledger/fabric>
+
 Hyperledger Fabric [releases](https://github.com/hyperledger/fabric/releases) each have a changelog maintained by GitHub.
 
 # Early Hyperledger Fabric release Changelogs

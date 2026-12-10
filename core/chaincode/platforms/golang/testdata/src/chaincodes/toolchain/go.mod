@@ -1,4 +1,4 @@
-module github.com/hyperledger/fabric/core/chaincode/platforms/golang/testdata/src/chaincodes/toolchain
+module github.com/mapleaiorg/fabric/core/chaincode/platforms/golang/testdata/src/chaincodes/toolchain
 
 go 1.25.10
 

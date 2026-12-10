@@ -7,7 +7,7 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
 )
 
 type OrdererConfig struct {

@@ -1,8 +1,9 @@
 # Copyright the Hyperledger Fabric contributors. All rights reserved.
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
 
-name: Verify Build
+name: MapleAI Fabric Verify Build
 on:
   push:
     branches: ["**"]
@@ -11,7 +12,10 @@ on:
   workflow_dispatch:
 
 env:
-  GOPATH: /opt/go
+  # The upstream Hyperledger Fabric self-hosted runner installs Go under /opt/go.
+  # GitHub-hosted runners (used for mapleaiorg/fabric) rely on the default GOPATH
+  # managed by actions/setup-go, so GOPATH is left unset for any other owner.
+  GOPATH: ${{ github.repository == 'hyperledger/fabric' && '/opt/go' || '' }}
   PATH: /opt/go/bin:/bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin:/usr/local/sbin
 
 permissions:
@@ -23,7 +27,7 @@ jobs:
     runs-on: ${{ github.repository == 'hyperledger/fabric' && 'fabric-ubuntu-24.04' || 'ubuntu-24.04' }}
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
-        name: Checkout Fabric Code
+        name: Checkout MapleAI Fabric Code
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -53,7 +57,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-        name: Checkout Fabric Code
+        name: Checkout MapleAI Fabric Code
       - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         name: Install Go
         with:
@@ -81,7 +85,7 @@ jobs:
     runs-on: ${{ github.repository == 'hyperledger/fabric' && 'fabric-ubuntu-24.04' || 'ubuntu-24.04' }}
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
-        name: Checkout Fabric Code
+        name: Checkout MapleAI Fabric Code
         with:
           persist-credentials: false
       - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0

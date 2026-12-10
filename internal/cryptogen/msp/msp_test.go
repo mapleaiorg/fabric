@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/cryptogen/ca"
-	"github.com/hyperledger/fabric/internal/cryptogen/msp"
-	fabricmsp "github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/ca"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/msp"
+	fabricmsp "github.com/mapleaiorg/fabric/msp"
 	"github.com/stretchr/testify/require"
 	"go.yaml.in/yaml/v4"
 )
@@ -24,7 +24,7 @@ const (
 	testCountry            = "US"
 	testProvince           = "California"
 	testLocality           = "San Francisco"
-	testOrganizationalUnit = "Hyperledger Fabric"
+	testOrganizationalUnit = "MapleAI Fabric"
 	testStreetAddress      = "testStreetAddress"
 	testPostalCode         = "123456"
 	ECDSA                  = "ecdsa"

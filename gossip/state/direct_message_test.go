@@ -12,8 +12,8 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	proto "github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/gossip/comm"
-	"github.com/hyperledger/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/gossip/comm"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
 	"github.com/stretchr/testify/require"
 )
 

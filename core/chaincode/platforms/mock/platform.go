@@ -4,7 +4,7 @@ package mock
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/core/chaincode/platforms/util"
+	"github.com/mapleaiorg/fabric/core/chaincode/platforms/util"
 )
 
 type Platform struct {

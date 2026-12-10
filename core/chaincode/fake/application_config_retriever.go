@@ -4,7 +4,7 @@ package fake
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/common/channelconfig"
+	"github.com/mapleaiorg/fabric/common/channelconfig"
 )
 
 type ApplicationConfigRetriever struct {

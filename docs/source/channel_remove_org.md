@@ -6,7 +6,7 @@ As a prerequisite of this tutorial, a blockchain network consisting of 3 organiz
 
 ---
 
-This tutorial removes Org2 from the Hyperledger Fabric test network consisting of Org1, Org2 and Org3.
+This tutorial removes Org2 from the MapleAI Fabric test network consisting of Org1, Org2 and Org3.
 
 ## Stop Org2 Peer
 

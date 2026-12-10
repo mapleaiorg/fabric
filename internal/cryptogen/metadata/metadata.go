@@ -10,20 +10,22 @@ import (
 	"fmt"
 	"runtime"
 
-	"github.com/hyperledger/fabric/common/metadata"
+	"github.com/mapleaiorg/fabric/common/metadata"
 )
 
 const ProgramName = "cryptogen"
 
 var (
-	CommitSHA = metadata.CommitSHA
-	Version   = metadata.Version
+	CommitSHA    = metadata.CommitSHA
+	Version      = metadata.Version
+	Distribution = metadata.Brand
 )
 
 func GetVersionInfo() string {
 	return fmt.Sprintf(
-		"%s:\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
+		"%s:\n Distribution: %s\n Version: %s\n Commit SHA: %s\n Go version: %s\n OS/Arch: %s",
 		ProgramName,
+		Distribution,
 		Version,
 		CommitSHA,
 		runtime.Version(),

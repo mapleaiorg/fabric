@@ -9,14 +9,14 @@ package library
 import (
 	"time"
 
-	"github.com/hyperledger/fabric/core/handlers/auth"
-	"github.com/hyperledger/fabric/core/handlers/auth/filter"
-	"github.com/hyperledger/fabric/core/handlers/decoration"
-	"github.com/hyperledger/fabric/core/handlers/decoration/decorator"
-	endorsement "github.com/hyperledger/fabric/core/handlers/endorsement/api"
-	eb "github.com/hyperledger/fabric/core/handlers/endorsement/builtin"
-	validation "github.com/hyperledger/fabric/core/handlers/validation/api"
-	vb "github.com/hyperledger/fabric/core/handlers/validation/builtin"
+	"github.com/mapleaiorg/fabric/core/handlers/auth"
+	"github.com/mapleaiorg/fabric/core/handlers/auth/filter"
+	"github.com/mapleaiorg/fabric/core/handlers/decoration"
+	"github.com/mapleaiorg/fabric/core/handlers/decoration/decorator"
+	endorsement "github.com/mapleaiorg/fabric/core/handlers/endorsement/api"
+	eb "github.com/mapleaiorg/fabric/core/handlers/endorsement/builtin"
+	validation "github.com/mapleaiorg/fabric/core/handlers/validation/api"
+	vb "github.com/mapleaiorg/fabric/core/handlers/validation/builtin"
 )
 
 // HandlerLibrary is used to assert

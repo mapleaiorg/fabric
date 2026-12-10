@@ -14,13 +14,13 @@ import (
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	commonerrors "github.com/hyperledger/fabric/common/errors"
-	"github.com/hyperledger/fabric/core/common/validation/statebased"
-	vc "github.com/hyperledger/fabric/core/handlers/validation/api/capabilities"
-	vi "github.com/hyperledger/fabric/core/handlers/validation/api/identities"
-	vp "github.com/hyperledger/fabric/core/handlers/validation/api/policies"
-	vs "github.com/hyperledger/fabric/core/handlers/validation/api/state"
-	"github.com/hyperledger/fabric/protoutil"
+	commonerrors "github.com/mapleaiorg/fabric/common/errors"
+	"github.com/mapleaiorg/fabric/core/common/validation/statebased"
+	vc "github.com/mapleaiorg/fabric/core/handlers/validation/api/capabilities"
+	vi "github.com/mapleaiorg/fabric/core/handlers/validation/api/identities"
+	vp "github.com/mapleaiorg/fabric/core/handlers/validation/api/policies"
+	vs "github.com/mapleaiorg/fabric/core/handlers/validation/api/state"
+	"github.com/mapleaiorg/fabric/protoutil"
 )
 
 var logger = flogging.MustGetLogger("vscc")

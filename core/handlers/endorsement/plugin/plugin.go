@@ -11,8 +11,8 @@ import (
 	"fmt"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	endorsement "github.com/hyperledger/fabric/core/handlers/endorsement/api"
-	identities "github.com/hyperledger/fabric/core/handlers/endorsement/api/identities"
+	endorsement "github.com/mapleaiorg/fabric/core/handlers/endorsement/api"
+	identities "github.com/mapleaiorg/fabric/core/handlers/endorsement/api/identities"
 )
 
 // To build the plugin,

@@ -13,9 +13,9 @@ import (
 
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/deliverclient/orderers"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/common/deliverclient/orderers"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/connectivity"
 )

@@ -7,8 +7,8 @@ SPDX-License-Identifier: Apache-2.0
 package kvledger
 
 import (
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/msgs"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/msgs"
 	"github.com/pkg/errors"
 )
 

@@ -11,9 +11,9 @@ import (
 	"time"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/ledger/ledgermgmt"
-	"github.com/hyperledger/fabric/core/ledger/util"
+	"github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger/ledgermgmt"
+	"github.com/mapleaiorg/fabric/core/ledger/util"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

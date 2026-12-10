@@ -11,8 +11,8 @@ import (
 	"testing"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/ledger/testutil"
-	"github.com/hyperledger/fabric/internal/fileutil"
+	"github.com/mapleaiorg/fabric/common/ledger/testutil"
+	"github.com/mapleaiorg/fabric/internal/fileutil"
 	"github.com/stretchr/testify/require"
 )
 

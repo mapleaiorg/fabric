@@ -11,10 +11,10 @@ import (
 	"time"
 
 	peerprotos "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/crypto/tlsgen"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
-	"github.com/hyperledger/fabric/internal/pkg/gateway/mocks"
+	"github.com/mapleaiorg/fabric/common/crypto/tlsgen"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/internal/pkg/gateway/mocks"
 	"github.com/stretchr/testify/require"
 )
 

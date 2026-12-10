@@ -9,9 +9,9 @@ package lifecycle_test
 import (
 	"errors"
 
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle"
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle/mock"
-	"github.com/hyperledger/fabric/core/container"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle/mock"
+	"github.com/mapleaiorg/fabric/core/container"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

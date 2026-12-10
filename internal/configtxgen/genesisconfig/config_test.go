@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer/etcdraft"
-	"github.com/hyperledger/fabric/common/viperutil"
-	"github.com/hyperledger/fabric/core/config/configtest"
+	"github.com/mapleaiorg/fabric/common/viperutil"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
 	"github.com/stretchr/testify/require"
 )
 

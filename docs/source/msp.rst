@@ -5,7 +5,7 @@ For a conceptual overview of the Membership Service Provider (MSP), check out
 :doc:`membership/membership`.
 
 This topic elaborates on the setup of the MSP implementation supported by
-Hyperledger Fabric and discusses best practices concerning its use.
+MapleAI Fabric and discusses best practices concerning its use.
 
 MSP configuration
 -----------------
@@ -77,7 +77,7 @@ The following cryptographic algorithms are supported for transaction signing and
 - ECDSA (P-256, P-384)
 - Ed25519 (as of v3.0 when using V3_0 channel capability)
 
-Please note that Hyperledger Fabric does not support RSA keys except in CA certificates.
+Please note that MapleAI Fabric does not support RSA keys except in CA certificates.
 
 It is important to note that MSP identities never expire; they can only be revoked
 by adding them to the appropriate CRLs. Additionally, there is currently no

@@ -1,0 +1,51 @@
+# Copyright MapleAI and contributors 2026.
+# SPDX-License-Identifier: Apache-2.0
+#
+# A well-formed intent that is expected to evaluate to ALLOW: it declares its
+# read-set, its authority and its preconditions, and its effects are scoped to
+# keys it declares as reads.
+apiVersion: stateintel.mapleai.io/v1
+id: transfer-asset-001
+channel: supplychain
+chaincode: assetcc
+function: TransferAsset
+description: Transfer asset A from Alice to Bob after provenance and version checks.
+args:
+  - asset:A
+  - alice
+  - bob
+reads:
+  - audit.transfer.count
+  - asset:A.escrow
+  - asset:A.owner
+  - asset:A.status
+  - asset:A.version
+authority:
+  requiredMSPs:
+    - Org1MSP
+    - Org2MSP
+  requiredRoles:
+    - endorser
+  quorum: 2
+preconditions:
+  - key: asset:A.owner
+    op: "="
+    value: alice
+  - key: asset:A.status
+    op: "="
+    value: ACTIVE
+  - key: asset:A.version
+    op: ">="
+    value: "3"
+  - key: asset:A.escrow
+    op: absent
+effects:
+  - op: set
+    key: asset:A.owner
+    value: bob
+  - op: set
+    key: asset:A.version
+    value: "4"
+metadata:
+  changeTicket: CHG-2041
+  proposedBy: agent-procurement-7

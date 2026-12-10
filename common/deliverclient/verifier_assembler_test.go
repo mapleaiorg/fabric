@@ -14,11 +14,11 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/bccsp/sw"
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/common/crypto/tlsgen"
-	"github.com/hyperledger/fabric/common/deliverclient"
-	"github.com/hyperledger/fabric/core/config/configtest"
-	"github.com/hyperledger/fabric/internal/configtxgen/encoder"
-	"github.com/hyperledger/fabric/internal/configtxgen/genesisconfig"
+	"github.com/mapleaiorg/fabric/common/crypto/tlsgen"
+	"github.com/mapleaiorg/fabric/common/deliverclient"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/encoder"
+	"github.com/mapleaiorg/fabric/internal/configtxgen/genesisconfig"
 	"github.com/stretchr/testify/require"
 )
 

@@ -13,7 +13,7 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	"github.com/hyperledger/fabric-lib-go/bccsp/sw"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/common/crypto/tlsgen"
+	"github.com/mapleaiorg/fabric/common/crypto/tlsgen"
 	"github.com/onsi/gomega"
 )
 

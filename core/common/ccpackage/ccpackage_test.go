@@ -15,11 +15,11 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	mspprotos "github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/policydsl"
-	"github.com/hyperledger/fabric/msp"
-	mspmgmt "github.com/hyperledger/fabric/msp/mgmt"
-	msptesttools "github.com/hyperledger/fabric/msp/mgmt/testtools"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/policydsl"
+	"github.com/mapleaiorg/fabric/msp"
+	mspmgmt "github.com/mapleaiorg/fabric/msp/mgmt"
+	msptesttools "github.com/mapleaiorg/fabric/msp/mgmt/testtools"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"google.golang.org/protobuf/proto"
 )
 

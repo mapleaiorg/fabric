@@ -12,12 +12,12 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/rwset"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	protopeer "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	configtxtest "github.com/hyperledger/fabric/common/configtx/test"
-	"github.com/hyperledger/fabric/common/crypto"
-	"github.com/hyperledger/fabric/common/policydsl"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/tests/fakes"
-	"github.com/hyperledger/fabric/internal/pkg/txflags"
-	"github.com/hyperledger/fabric/protoutil"
+	configtxtest "github.com/mapleaiorg/fabric/common/configtx/test"
+	"github.com/mapleaiorg/fabric/common/crypto"
+	"github.com/mapleaiorg/fabric/common/policydsl"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/tests/fakes"
+	"github.com/mapleaiorg/fabric/internal/pkg/txflags"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"google.golang.org/protobuf/proto"
 )
 

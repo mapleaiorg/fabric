@@ -11,8 +11,8 @@ import (
 	"testing"
 
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/peer/common"
-	"github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/internal/peer/common"
+	"github.com/mapleaiorg/fabric/msp"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

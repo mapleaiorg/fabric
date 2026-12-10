@@ -1,7 +1,7 @@
 Creating a channel
 ==================
 
-In order to create and transfer assets on a Hyperledger Fabric network, an
+In order to create and transfer assets on a MapleAI Fabric network, an
 organization needs to join a channel. Channels are a private layer of communication
 between specific organizations and are invisible to other members of the network.
 Each channel consists of a separate ledger that can only be read and written to

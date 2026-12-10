@@ -5,7 +5,7 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/orderer/common/msgprocessor"
+	"github.com/mapleaiorg/fabric/orderer/common/msgprocessor"
 )
 
 type ChannelSupport struct {

@@ -16,11 +16,11 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/metadata"
-	"github.com/hyperledger/fabric/core/chaincode/platforms/golang"
-	"github.com/hyperledger/fabric/core/chaincode/platforms/java"
-	"github.com/hyperledger/fabric/core/chaincode/platforms/node"
-	"github.com/hyperledger/fabric/core/chaincode/platforms/util"
+	"github.com/mapleaiorg/fabric/common/metadata"
+	"github.com/mapleaiorg/fabric/core/chaincode/platforms/golang"
+	"github.com/mapleaiorg/fabric/core/chaincode/platforms/java"
+	"github.com/mapleaiorg/fabric/core/chaincode/platforms/node"
+	"github.com/mapleaiorg/fabric/core/chaincode/platforms/util"
 	dcli "github.com/moby/moby/client"
 	"github.com/pkg/errors"
 )

@@ -1,4 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
+#
+# MapleAI Fabric documentation build (Sphinx sources live in docs/).
 
 # Read the Docs configuration file for Sphinx projects
 # See https://docs.readthedocs.io/en/stable/config-file/v2.html for details

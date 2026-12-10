@@ -9,7 +9,7 @@ package cluster
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"
 )

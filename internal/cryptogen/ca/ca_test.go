@@ -13,8 +13,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/cryptogen/ca"
-	"github.com/hyperledger/fabric/internal/cryptogen/csp"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/ca"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/csp"
 	"github.com/stretchr/testify/require"
 )
 
@@ -29,7 +29,7 @@ const (
 	testCountry            = "US"
 	testProvince           = "California"
 	testLocality           = "San Francisco"
-	testOrganizationalUnit = "Hyperledger Fabric"
+	testOrganizationalUnit = "MapleAI Fabric"
 	testStreetAddress      = "testStreetAddress"
 	testPostalCode         = "123456"
 	ECDSA                  = "ecdsa"

@@ -12,7 +12,7 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo"
 	"github.com/pkg/errors"
 )
 

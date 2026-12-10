@@ -23,11 +23,11 @@ import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	protosorderer "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
 	"github.com/hyperledger/fabric-protos-go-apiv2/orderer/etcdraft"
-	"github.com/hyperledger/fabric/common/crypto/tlsgen"
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
-	"github.com/hyperledger/fabric/integration/ordererclient"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/common/crypto/tlsgen"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/ordererclient"
+	"github.com/mapleaiorg/fabric/protoutil"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -1266,7 +1266,7 @@ var _ = Describe("EndToEnd reconfiguration and onboarding", func() {
 				// never ending loop. We need to fix this behavior.
 				// Currnetly, with channel participation, the only way to stop this is by explicitly removing the
 				// orderer from the channel, which causes the ledger to be deleted.
-				// See: https://github.com/hyperledger/fabric/issues/3992
+				// See: https://github.com/mapleaiorg/fabric/issues/3992
 				for range 5 {
 					Eventually(o1Runner.Err(), network.EventuallyTimeout).Should(gbytes.Say("Received msg to 5, my ID is probably wrong due to out of date, cowardly halting channel=testchannel node=1"))
 					Eventually(o1Runner.Err(), network.EventuallyTimeout).Should(gbytes.Say("Created and started a follower.Chain for channel testchannel"))
@@ -1275,7 +1275,7 @@ var _ = Describe("EndToEnd reconfiguration and onboarding", func() {
 				By("Removing channel from the first orderer")
 				// TODO the nwo.Remove does not clean up the etcdraft folder. This may prevent the
 				// correct re-creation of the channel on this orderer.
-				// See: https://github.com/hyperledger/fabric/issues/3992
+				// See: https://github.com/mapleaiorg/fabric/issues/3992
 				ready := make(chan struct{})
 				go func() {
 					defer GinkgoRecover()
@@ -1293,7 +1293,7 @@ var _ = Describe("EndToEnd reconfiguration and onboarding", func() {
 				}, network.EventuallyTimeout).Should(BeZero())
 
 				// TODO It is recommended to remove the etcdraft folder for the WAL to be re-created correctly
-				// See: https://github.com/hyperledger/fabric/issues/3992
+				// See: https://github.com/mapleaiorg/fabric/issues/3992
 				err = os.RemoveAll(path.Join(network.OrdererDir(o1), "etcdraft", "wal", "testchannel"))
 				Expect(err).NotTo(HaveOccurred())
 				err = os.RemoveAll(path.Join(network.OrdererDir(o1), "etcdraft", "snapshot", "testchannel"))
@@ -1345,7 +1345,7 @@ var _ = Describe("EndToEnd reconfiguration and onboarding", func() {
 				By("Removing channel from all orderers")
 				// TODO the nwo.Remove does not clean up the etcdraft folder. This may prevent the
 				// correct re-creation of the channel on this orderer.
-				// See: https://github.com/hyperledger/fabric/issues/3992
+				// See: https://github.com/mapleaiorg/fabric/issues/3992
 				for _, o := range network.Orderers {
 					ready := make(chan struct{})
 					go func() {
@@ -1365,7 +1365,7 @@ var _ = Describe("EndToEnd reconfiguration and onboarding", func() {
 				}
 
 				// TODO It is recommended to remove the etcdraft folder for the WAL to be re-created correctly
-				// See: https://github.com/hyperledger/fabric/issues/3992
+				// See: https://github.com/mapleaiorg/fabric/issues/3992
 				for _, o := range network.Orderers {
 					err := os.RemoveAll(path.Join(network.OrdererDir(o), "etcdraft", "wal", "testchannel"))
 					Expect(err).NotTo(HaveOccurred())

@@ -4,8 +4,8 @@ package mock
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/core/container"
-	"github.com/hyperledger/fabric/core/container/ccintf"
+	"github.com/mapleaiorg/fabric/core/container"
+	"github.com/mapleaiorg/fabric/core/container/ccintf"
 )
 
 type Instance struct {

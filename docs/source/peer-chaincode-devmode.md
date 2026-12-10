@@ -19,11 +19,11 @@ Throughout this tutorial, all commands are performed from the `fabric/` folder. 
     When successful you should see results similar to:
     ```
     Building build/bin/orderer
-    GOBIN=/testDevMode/fabric/build/bin go install -tags "" -ldflags "-X github.com/hyperledger/fabric/common/metadata.Version=2.3.0 -X github.com/hyperledger/fabric/common/metadata.CommitSHA=298695ae2 -X github.com/hyperledger/fabric/common/metadata.BaseDockerLabel=org.hyperledger.fabric -X github.com/hyperledger/fabric/common/metadata.DockerNamespace=hyperledger" github.com/hyperledger/fabric/cmd/orderer
+    GOBIN=/testDevMode/fabric/build/bin go install -tags "" -ldflags "-X github.com/mapleaiorg/fabric/common/metadata.Version=2.3.0 -X github.com/mapleaiorg/fabric/common/metadata.CommitSHA=298695ae2 -X github.com/mapleaiorg/fabric/common/metadata.BaseDockerLabel=org.hyperledger.fabric -X github.com/mapleaiorg/fabric/common/metadata.DockerNamespace=hyperledger" github.com/mapleaiorg/fabric/cmd/orderer
     Building build/bin/peer
-    GOBIN=/testDevMode/fabric/build/bin go install -tags "" -ldflags "-X github.com/hyperledger/fabric/common/metadata.Version=2.3.0 -X github.com/hyperledger/fabric/common/metadata.CommitSHA=298695ae2 -X github.com/hyperledger/fabric/common/metadata.BaseDockerLabel=org.hyperledger.fabric -X github.com/hyperledger/fabric/common/metadata.DockerNamespace=hyperledger" github.com/hyperledger/fabric/cmd/peer
+    GOBIN=/testDevMode/fabric/build/bin go install -tags "" -ldflags "-X github.com/mapleaiorg/fabric/common/metadata.Version=2.3.0 -X github.com/mapleaiorg/fabric/common/metadata.CommitSHA=298695ae2 -X github.com/mapleaiorg/fabric/common/metadata.BaseDockerLabel=org.hyperledger.fabric -X github.com/mapleaiorg/fabric/common/metadata.DockerNamespace=hyperledger" github.com/mapleaiorg/fabric/cmd/peer
     Building build/bin/configtxgen
-    GOBIN=/testDevMode/fabric/build/bin go install -tags "" -ldflags "-X github.com/hyperledger/fabric/common/metadata.Version=2.3.0 -X github.com/hyperledger/fabric/common/metadata.CommitSHA=298695ae2 -X github.com/hyperledger/fabric/common/metadata.BaseDockerLabel=org.hyperledger.fabric -X github.com/hyperledger/fabric/common/metadata.DockerNamespace=hyperledger" github.com/hyperledger/fabric/cmd/configtxgen
+    GOBIN=/testDevMode/fabric/build/bin go install -tags "" -ldflags "-X github.com/mapleaiorg/fabric/common/metadata.Version=2.3.0 -X github.com/mapleaiorg/fabric/common/metadata.CommitSHA=298695ae2 -X github.com/mapleaiorg/fabric/common/metadata.BaseDockerLabel=org.hyperledger.fabric -X github.com/mapleaiorg/fabric/common/metadata.DockerNamespace=hyperledger" github.com/mapleaiorg/fabric/cmd/configtxgen
     ```
 3. Set the `PATH` environment variable to include orderer and peer binaries:
     ```
@@ -59,6 +59,7 @@ ORDERER_GENERAL_GENESISPROFILE=SampleDevModeSolo orderer
 When it is successful you should see results similar to:
 ```
 2020-09-14 17:37:20.258 EDT [orderer.common.server] Main -> INFO 00b Starting orderer:
+ Distribution: MapleAI Fabric
  Version: 2.3.0
  Commit SHA: 298695ae2
  Go version: go1.15

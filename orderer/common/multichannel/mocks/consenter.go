@@ -5,7 +5,7 @@ import (
 	"sync"
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/orderer/consensus"
+	"github.com/mapleaiorg/fabric/orderer/consensus"
 )
 
 type Consenter struct {

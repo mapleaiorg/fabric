@@ -28,6 +28,7 @@
 #   - integration-test - runs the integration tests
 #   - ledgerutil - builds a native ledgerutil binary
 #   - license - checks go source files for Apache license header
+#   - maple - builds the MapleAI state intelligence CLI (maple)
 #   - linter - runs all code checks
 #   - native - ensures all native binaries are available
 #   - orderer - builds a native fabric orderer binary
@@ -66,7 +67,7 @@ PROJECT_VERSION=$(FABRIC_VER)-snapshot-$(EXTRA_VERSION)
 # tag triggering a Fabric release.
 TWO_DIGIT_VERSION = $(shell echo $(FABRIC_VER) | sed -e  's/^v\(.*\)/\1/' | cut -d '.' -f 1,2)
 
-PKGNAME = github.com/hyperledger/fabric
+PKGNAME = github.com/mapleaiorg/fabric
 ARCH=$(shell go env GOARCH)
 MARCH=$(shell go env GOOS)-$(shell go env GOARCH)
 
@@ -85,7 +86,7 @@ GO_TAGS ?=
 RELEASE_EXES = orderer $(TOOLS_EXES)
 RELEASE_IMAGES = baseos ccenv orderer peer
 RELEASE_PLATFORMS = darwin-amd64 darwin-arm64 linux-amd64 linux-arm64 windows-amd64 windows-arm64
-TOOLS_EXES = configtxgen configtxlator cryptogen discover ledgerutil osnadmin peer
+TOOLS_EXES = configtxgen configtxlator cryptogen discover ledgerutil osnadmin peer maple
 
 pkgmap.configtxgen    := $(PKGNAME)/cmd/configtxgen
 pkgmap.configtxlator  := $(PKGNAME)/cmd/configtxlator
@@ -95,6 +96,7 @@ pkgmap.ledgerutil     := $(PKGNAME)/cmd/ledgerutil
 pkgmap.orderer        := $(PKGNAME)/cmd/orderer
 pkgmap.osnadmin       := $(PKGNAME)/cmd/osnadmin
 pkgmap.peer           := $(PKGNAME)/cmd/peer
+pkgmap.maple          := $(PKGNAME)/cmd/maple
 
 .DEFAULT_GOAL := all
 
@@ -168,9 +170,10 @@ unit-test: unit-test-clean docker-thirdparty-couchdb ## Runs the go-test based u
 .PHONY: unit-tests
 unit-tests: unit-test ## Alias for unit-test
 
-# Pull thirdparty docker images based on the latest baseimage release version
-# Also pull ccenv-2.5 for compatibility test to ensure pre-2.0 installed chaincodes
-# can be built by a peer configured to use the ccenv-2.5 as the builder image.
+# Pull thirdparty docker images based on the latest baseimage release version.
+# Also pull the upstream ccenv-2.5 image for the compatibility test that ensures
+# pre-2.0 installed chaincodes can be built by a peer configured to use ccenv-2.5
+# as the builder image (the upstream image is intentionally referenced directly).
 .PHONY: docker-thirdparty
 docker-thirdparty: docker-thirdparty-couchdb ## Pull thirdparty docker images
 	docker pull hyperledger/fabric-ccenv:2.5
@@ -290,7 +293,7 @@ dist-all: dist-clean $(RELEASE_PLATFORMS:%=dist/%) ## Builds release packages fo
 dist/%: release/% ccaasbuilder
 	mkdir -p release/$(@F)/config
 	cp -r sampleconfig/*.yaml release/$(@F)/config
-	cd release/$(@F) && tar -czvf hyperledger-fabric-$(@F).$(PROJECT_VERSION).tar.gz *
+	cd release/$(@F) && tar -czvf mapleai-fabric-$(@F).$(PROJECT_VERSION).tar.gz *
 
 .PHONY: docker-list
 docker-list: $(RELEASE_IMAGES:%=%-docker-list) ## Generates a list of docker images that 'make docker' produces
@@ -333,7 +336,7 @@ clean-all: clean gotools-clean dist-clean ## Cleans the build area and removes p
 .PHONY: dist-clean
 dist-clean: ## Clean release packages for all target platforms
 	-@for platform in $(RELEASE_PLATFORMS) ""; do \
-		[ -z "$$platform" ] || rm -rf release/$${platform}/hyperledger-fabric-$${platform}.$(PROJECT_VERSION).tar.gz; \
+		[ -z "$$platform" ] || rm -rf release/$${platform}/mapleai-fabric-$${platform}.$(PROJECT_VERSION).tar.gz; \
 	done
 
 .PHONY: release-clean

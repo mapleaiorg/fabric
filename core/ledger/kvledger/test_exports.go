@@ -9,7 +9,7 @@ package kvledger
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/common/ledger/util/dbfactory"
+	"github.com/mapleaiorg/fabric/common/ledger/util/dbfactory"
 	"github.com/stretchr/testify/require"
 )
 

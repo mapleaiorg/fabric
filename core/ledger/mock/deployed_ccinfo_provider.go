@@ -6,7 +6,7 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/ledger/rwset/kvrwset"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger"
 )
 
 type DeployedChaincodeInfoProvider struct {

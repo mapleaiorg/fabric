@@ -3,7 +3,7 @@
 package mocks
 
 import (
-	client "github.com/hyperledger/fabric/discovery/client"
+	client "github.com/mapleaiorg/fabric/discovery/client"
 
 	discovery "github.com/hyperledger/fabric-protos-go-apiv2/discovery"
 

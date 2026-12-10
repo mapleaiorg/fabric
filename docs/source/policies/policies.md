@@ -40,7 +40,7 @@ policy.
 
 ## Why are policies needed
 
-Policies are one of the things that make Hyperledger Fabric different from other
+Policies are one of the things that make MapleAI Fabric different from other
 blockchains like Ethereum or Bitcoin. In those systems, transactions can be
 generated and validated by any node in the network. The policies that govern the
 network are fixed at any point in time and can only be changed using the same
@@ -117,7 +117,7 @@ explicit sign off could be a single member of the homeowners insurance agents
 group. And an implicit sign off would be analogous to requiring approval from a
 majority of the managerial members of the homeowners insurance group. This is
 particularly useful because the members of that group can change over time
-without requiring that the policy be updated. In Hyperledger Fabric, explicit
+without requiring that the policy be updated. In MapleAI Fabric, explicit
 sign offs in policies are expressed using the `Signature` syntax and implicit
 sign offs use the `ImplicitMeta` syntax.
 
@@ -238,7 +238,7 @@ become the sub-policies that the `ImplicitMeta` policies point to.
 ```
 
 </details>
-  
+
 
 ### Application and Roles Section
 
@@ -398,7 +398,7 @@ For a deeper dive on how to write an endorsement policy refer to the topic on
 
 ## Overriding policy definitions
 
-Hyperledger Fabric includes default policies which are useful for getting started,
+MapleAI Fabric includes default policies which are useful for getting started,
 developing, and testing your blockchain, but they are meant to be customized
 in a production environment. You should be aware of the default policies
 in the `configtx.yaml` file. Channel configuration policies can be extended

@@ -15,8 +15,8 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/orderer/common/cluster"
-	"github.com/hyperledger/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/orderer/common/cluster"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"go.etcd.io/raft/v3/raftpb"
 )
 

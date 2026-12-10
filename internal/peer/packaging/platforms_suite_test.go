@@ -9,7 +9,7 @@ package packaging_test
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/peer/packaging"
+	"github.com/mapleaiorg/fabric/internal/peer/packaging"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

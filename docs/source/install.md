@@ -9,8 +9,8 @@ We also have precompiled `Fabric CLI tool binaries` and `Fabric Docker Images` w
 The `install-fabric.sh` script introduced in the next section automates the process to set up your environment. Specifically, it performs the following steps:
 
 * Clones the [hyperledger/fabric-samples](https://github.com/hyperledger/fabric-samples) repository.
-* Downloads the latest Hyperledger Fabric Docker images and tags them as `latest`
-* Downloads the following platform-specific Hyperledger Fabric CLI tool binaries and config files into the `fabric-samples` `/bin` and `/config` directories. These binaries will help you interact with the test network.
+* Downloads the latest Fabric Docker images and tags them as `latest`
+* Downloads the following platform-specific Fabric CLI tool binaries and config files into the `fabric-samples` `/bin` and `/config` directories. These binaries will help you interact with the test network.
   * `configtxgen`,
   * `configtxlator`,
   * `cryptogen`,
@@ -34,7 +34,7 @@ cd $HOME/go/src/github.com/<your_github_userid>
 To get the install script:
 
 ```bash
-curl -sSLO https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh
+curl -sSLO https://raw.githubusercontent.com/mapleaiorg/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh
 ```
 
 Run the script with the `-h` option to see the options:
@@ -80,7 +80,7 @@ You have completed installing Fabric samples, Docker images, and binaries to you
 
 * If you are looking to set up your environment to start contributing to Fabric, please refer to the instructions for [Setting up the contributor development environment](https://hyperledger-fabric.readthedocs.io/en/latest/dev-setup/devenv.html).
 
-> Note: this is an updated install script with the same end-result as the existing script, but with an improved syntax. This script adopts the positive opt-in approach to selecting the components to install.  The original script is still present at the same location `curl -sSL https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/bootstrap.sh| bash -s`
+> Note: this is an updated install script with the same end-result as the existing script, but with an improved syntax. This script adopts the positive opt-in approach to selecting the components to install.  The upstream legacy bootstrap script is still present at `curl -sSL https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/bootstrap.sh| bash -s`
 
 * If you need help, post your questions and share your logs on the **fabric-questions** channel on [Hyperledger Discord Chat](https://discord.com/invite/hyperledger) or on [StackOverflow](https://stackoverflow.com/questions/tagged/hyperledger-fabric).
 

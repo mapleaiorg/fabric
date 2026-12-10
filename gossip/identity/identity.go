@@ -12,8 +12,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/hyperledger/fabric/gossip/api"
-	"github.com/hyperledger/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/api"
+	"github.com/mapleaiorg/fabric/gossip/common"
 	"github.com/pkg/errors"
 )
 

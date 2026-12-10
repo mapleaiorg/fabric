@@ -1,19 +1,19 @@
 # Quick reference
 
--	**Hyperledger Fabric project page**: https://lfdecentralizedtrust.org/projects/fabric
+-	**Upstream Hyperledger Fabric project page**: https://lfdecentralizedtrust.org/projects/fabric
 
--	**Where to get Docker help**:  
+-	**Where to get Docker help**:
 	[the Docker Community Forums](https://forums.docker.com/),
 	[the Docker Community Slack](http://dockr.ly/slack),
 	or [Stack Overflow](https://stackoverflow.com/search?tab=newest&q=docker)
 
--	**Where to get Hyperledger Fabric help**:  
+-	**Where to get upstream Hyperledger Fabric help**:
 	[Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/),
 	[Stackoverflow](https://stackoverflow.com/questions/tagged/hyperledger-fabric),
 	or [Discord](https://discord.com/servers/hyperledger-foundation-905194001349627914)
 
 -	**Where to get support**:
-	The Fabric images are provided for development and test purposes. Various vendors provide
+	The MapleAI Fabric images are provided for development and test purposes. Various vendors provide
 	supported offerings for production use.
 
 -	**Architectures available**:
@@ -22,24 +22,24 @@
 -	**Tags available**:
 	Architecture specific (e.g. `amd64-2.0.0`), release specific (e.g. `2.0.0`), and latest patch of minor release (e.g. `2.0`).
 
--	**Image Dockerfile**:  
-	[Dockerfile location](https://github.com/hyperledger/fabric/blob/main/images/peer/Dockerfile)
+-	**Image Dockerfile**:
+	[Dockerfile location](https://github.com/mapleaiorg/fabric/blob/main/images/peer/Dockerfile)
 
--	**Source of this description**:  
-	[Fabric github repository](https://github.com/hyperledger/fabric/blob/main/images/peer/README.md)
+-	**Source of this description**:
+	[MapleAI Fabric GitHub repository](https://github.com/mapleaiorg/fabric/blob/main/images/peer/README.md)
 
-# What is a Hyperledger Fabric peer?
+# What is a MapleAI Fabric peer?
 
-Hyperledger Fabric is an enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use cases. It offers a unique approach to consensus that enables performance at scale while preserving privacy.
+MapleAI Fabric is an independent MapleAI distribution of the Hyperledger Fabric enterprise-grade permissioned distributed ledger framework for developing solutions and applications. Its modular and versatile design satisfies a broad range of industry use cases. It offers a unique approach to consensus that enables performance at scale while preserving privacy.
 
-The Fabric peer is the main runtime node that manages and provides access to the ledger.
+The MapleAI Fabric peer is the main runtime node that manages and provides access to the ledger.
 It receives blocks from an ordering service node and commits them to the ledger.
 
 # How to use this image
 
-## Start a fabric peer
+## Start a MapleAI Fabric peer
 
-You can run a Fabric peer container as follows:
+You can run a MapleAI Fabric peer container as follows:
 
 ```console
 $ docker run -d --publish 7051:7051 \
@@ -48,19 +48,19 @@ $ docker run -d --publish 7051:7051 \
 -v /tmp/fabric/crypto-config/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls:/etc/hyperledger/fabric/tls \
 -v /tmp/fabric/data/peer0.org1.example.com:/var/hyperledger/production \
 -v /var/run:/host/var/run \
---name peer0.org1.example.com hyperledger/fabric-peer:2.0 peer node start
+--name peer0.org1.example.com ghcr.io/mapleaiorg/fabric-peer:2.5 peer node start
 ```
 
-In this example, a container will be started running the most recent 2.0.x patch for the
-Hyperledger Fabric peer, using name peer0.org1.example.com, and exposing the peer's 7051 port
+In this example, a container will be started running the most recent 2.5.x patch for the
+MapleAI Fabric peer, using name peer0.org1.example.com, and exposing the peer's 7051 port
 on the host as port 7051.
 
 Read on for a quick primer on the configuration and data volumes. For full details, see
-the [Hyperledger Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/).
+the [upstream Hyperledger Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/).
 
-## Configuring Fabric peer containers
+## Configuring MapleAI Fabric peer containers
 
-Three sets of configuration information need to be provided to a Fabric peer:
+Three sets of configuration information need to be provided to a MapleAI Fabric peer:
 
 - `core.yaml` configuration file
 - Membership service provider (MSP) directory for peer's membership credentials
@@ -85,9 +85,9 @@ environment variables to the peer container, for example `CORE_PEER_LOCALMSPID`.
 
 ### Membership service provider (MSP) directory for peer's membership credentials
 
-Because Hyperledger Fabric is a permissioned blockchain, the peer needs credentials to join a channel
-on a Fabric network. The credentials are a set of certificates and private keys that are issued
-by a certificate authority that has permissions for a certain organization on a Fabric network.
+Because MapleAI Fabric is a permissioned blockchain, the peer needs credentials to join a channel
+on a MapleAI Fabric network. The credentials are a set of certificates and private keys that are issued
+by a certificate authority that has permissions for a certain organization on a MapleAI Fabric network.
 These credentials can be generated by Fabric CA or the cryptogen utility (or by any CA for that matter),
 and then provided to a peer in a msp configuration directory. The peer image comes with a set of SampleOrg
 credentials in the msp directory. The msp directory location is set by `core.yaml` `peer.mspConfigPath`
@@ -115,7 +115,7 @@ The `docker run` command above demonstrates how to mount such a tls directory fr
 ## Where to Store Data
 
 There are several ways to store data used by applications that run in Docker containers.
-We encourage users of the Fabric images to familiarize themselves with the available options,
+We encourage users of the MapleAI Fabric images to familiarize themselves with the available options,
 especially the use of [volumes](https://docs.docker.com/storage/volumes/).
 
 The peer container by default writes data, including the blockchain ledger, to its
@@ -152,12 +152,13 @@ Alternatively, use the peer operations service to update the log level of a runn
 [Log Level Management documentation](https://hyperledger-fabric.readthedocs.io/en/latest/operations_service.html#log-level-management)
 for additional information.
 
-# Creating your own Fabric image
+# Creating your own MapleAI Fabric image
 
-You can use the Fabric Dockerfiles as an example of how to create your own Fabric images.
-Alternatively, you could use the Fabric images as the basis for your own images, for example to provide
+You can use the MapleAI Fabric Dockerfiles as an example of how to create your own MapleAI Fabric images.
+Alternatively, you could use the MapleAI Fabric images as the basis for your own images, for example to provide
 to your own `core.yaml` file within the image.
 
 # License
 
-Hyperledger Fabric is licensed under the [Apache License, version 2.0](https://github.com/hyperledger/fabric/blob/main/LICENSE).
+MapleAI Fabric is licensed under the [Apache License, version 2.0](https://github.com/mapleaiorg/fabric/blob/main/LICENSE).
+MapleAI Fabric is an independent distribution derived from Hyperledger Fabric, which is also licensed under Apache-2.0.

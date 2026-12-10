@@ -6,9 +6,9 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/discovery"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/gossip/api"
-	"github.com/hyperledger/fabric/gossip/common"
-	discoverya "github.com/hyperledger/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/api"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	discoverya "github.com/mapleaiorg/fabric/gossip/discovery"
 )
 
 type Discovery struct {

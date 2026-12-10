@@ -10,8 +10,8 @@ import (
 	"encoding/json/jsontext"
 	"encoding/json/v2"
 
-	"github.com/hyperledger/fabric/common/grpclogging"
-	"github.com/hyperledger/fabric/common/grpclogging/testpb"
+	"github.com/mapleaiorg/fabric/common/grpclogging"
+	"github.com/mapleaiorg/fabric/common/grpclogging/testpb"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	"github.com/pkg/errors"

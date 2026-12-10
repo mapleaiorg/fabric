@@ -9,10 +9,10 @@ package validation
 import (
 	"testing"
 
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/core/ledger/internal/version"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/statedb"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/statedb/statekvdb"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger/internal/version"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/statedb"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/statedb/statekvdb"
 	"github.com/stretchr/testify/require"
 )
 

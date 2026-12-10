@@ -12,7 +12,7 @@ import (
 	"net/http"
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/internal/configtxlator/update"
+	"github.com/mapleaiorg/fabric/internal/configtxlator/update"
 	"google.golang.org/protobuf/proto"
 )
 

@@ -67,7 +67,7 @@ func TestArguments(t *testing.T) {
 
 	// Build ledger binary
 	gt := gomega.NewWithT(t)
-	ledgerutil, err := gexec.Build("github.com/hyperledger/fabric/cmd/ledgerutil")
+	ledgerutil, err := gexec.Build("github.com/mapleaiorg/fabric/cmd/ledgerutil")
 	gt.Expect(err).NotTo(gomega.HaveOccurred())
 	defer gexec.CleanupBuildArtifacts()
 
@@ -108,7 +108,7 @@ func TestStoreTypeIsNotAnArgument(t *testing.T) {
 	}
 
 	gt := gomega.NewWithT(t)
-	ledgerutil, err := gexec.Build("github.com/hyperledger/fabric/cmd/ledgerutil")
+	ledgerutil, err := gexec.Build("github.com/mapleaiorg/fabric/cmd/ledgerutil")
 	gt.Expect(err).NotTo(gomega.HaveOccurred())
 	defer gexec.CleanupBuildArtifacts()
 
@@ -152,7 +152,7 @@ func TestUsageTakesAPathOnly(t *testing.T) {
 	}
 
 	gt := gomega.NewWithT(t)
-	ledgerutil, err := gexec.Build("github.com/hyperledger/fabric/cmd/ledgerutil")
+	ledgerutil, err := gexec.Build("github.com/mapleaiorg/fabric/cmd/ledgerutil")
 	gt.Expect(err).NotTo(gomega.HaveOccurred())
 	defer gexec.CleanupBuildArtifacts()
 

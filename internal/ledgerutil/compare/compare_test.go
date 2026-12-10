@@ -17,11 +17,11 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/hyperledger/fabric/common/ledger/util"
-	"github.com/hyperledger/fabric/core/ledger/kvledger"
-	"github.com/hyperledger/fabric/core/ledger/kvledger/txmgmt/privacyenabledstate"
-	"github.com/hyperledger/fabric/internal/fileutil"
-	"github.com/hyperledger/fabric/internal/ledgerutil/jsonrw"
+	"github.com/mapleaiorg/fabric/common/ledger/util"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger/txmgmt/privacyenabledstate"
+	"github.com/mapleaiorg/fabric/internal/fileutil"
+	"github.com/mapleaiorg/fabric/internal/ledgerutil/jsonrw"
 	"github.com/stretchr/testify/require"
 )
 

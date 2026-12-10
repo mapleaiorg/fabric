@@ -12,13 +12,13 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/hyperledger/fabric/gossip/comm"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/discovery"
-	"github.com/hyperledger/fabric/gossip/election"
-	"github.com/hyperledger/fabric/gossip/gossip/algo"
-	"github.com/hyperledger/fabric/gossip/util"
-	peercomm "github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/gossip/comm"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/election"
+	"github.com/mapleaiorg/fabric/gossip/gossip/algo"
+	"github.com/mapleaiorg/fabric/gossip/util"
+	peercomm "github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/spf13/viper"
 )
 

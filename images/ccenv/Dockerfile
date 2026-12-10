@@ -1,5 +1,6 @@
 #
 # Copyright contributors to the Hyperledger Fabric project
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -22,6 +23,12 @@ FROM ubuntu:${UBUNTU_VER}
 ARG TARGETARCH
 ARG TARGETOS
 ARG GO_VER
+
+LABEL org.opencontainers.image.title="fabric-ccenv" \
+      org.opencontainers.image.description="MapleAI Fabric chaincode build environment" \
+      org.opencontainers.image.source="https://github.com/mapleaiorg/fabric" \
+      org.opencontainers.image.vendor="MapleAI" \
+      org.opencontainers.image.licenses="Apache-2.0"
 
 RUN apt update && apt install -y \
     binutils-gold \

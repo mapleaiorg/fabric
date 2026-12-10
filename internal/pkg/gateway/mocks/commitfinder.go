@@ -5,7 +5,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/hyperledger/fabric/internal/pkg/gateway/commit"
+	"github.com/mapleaiorg/fabric/internal/pkg/gateway/commit"
 )
 
 type CommitFinder struct {

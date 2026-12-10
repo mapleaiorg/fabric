@@ -1,0 +1,21 @@
+{
+  "channel": "supplychain",
+  "keys": {
+    "asset:A.owner": "alice",
+    "asset:A.status": "ACTIVE",
+    "asset:A.version": "3",
+    "asset:B.owner": "bob",
+    "asset:B.status": "ACTIVE",
+    "asset:B.version": "7",
+    "audit.transfer.count": "41",
+    "treasury.approver": "carol",
+    "treasury.balance": "1000000",
+    "treasury.bucket.alpha": "100",
+    "treasury.bucket.beta": "200",
+    "treasury.bucket.delta": "400",
+    "treasury.bucket.epsilon": "500",
+    "treasury.bucket.gamma": "300",
+    "treasury.bucket.zeta": "600",
+    "treasury.owner": "alice"
+  }
+}

@@ -1,7 +1,7 @@
 Fabric-CA Commands
 ==================
 
-The Hyperledger Fabric CA is a Certificate Authority (CA) for Hyperledger Fabric.
+The Hyperledger Fabric CA is a Certificate Authority (CA) for MapleAI Fabric.
 The commands available for the fabric-ca client and fabric-ca server are described
 in the links below.
 

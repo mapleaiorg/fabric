@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hyperledger/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/common"
 )
 
 var noopLock = func() {}

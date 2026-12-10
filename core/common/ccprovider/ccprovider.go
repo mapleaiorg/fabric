@@ -17,9 +17,9 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp/factory"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/chaincode"
-	"github.com/hyperledger/fabric/core/common/privdata"
-	"github.com/hyperledger/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/common/chaincode"
+	"github.com/mapleaiorg/fabric/core/common/privdata"
+	"github.com/mapleaiorg/fabric/core/ledger"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

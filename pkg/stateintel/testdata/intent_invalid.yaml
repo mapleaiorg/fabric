@@ -1,0 +1,29 @@
+# Copyright MapleAI and contributors 2026.
+# SPDX-License-Identifier: Apache-2.0
+#
+# A deliberately malformed intent, used by tests and by the lint walkthrough in
+# docs/source/state-intelligence.md. Every problem here is intentional.
+apiVersion: stateintel.mapleai.io/v1
+id: bad-intent
+chaincode: assetcc
+function: Mutate
+description: Deliberately malformed intent used to demonstrate lint findings.
+authority:
+  requiredMSPs:
+    - Org1MSP
+    - Org1MSP
+  quorum: -2
+preconditions:
+  - key: asset:A.version
+    op: "~="
+    value: "3"
+  - key: asset:A.owner
+    op: exists
+    value: alice
+  - key: asset:A.version
+    op: ">"
+    value: three
+effects:
+  - op: delete
+    key: asset:A.owner
+    value: remove-me

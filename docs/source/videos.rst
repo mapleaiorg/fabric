@@ -1,7 +1,9 @@
 Videos
 ======
 
-Refer to the Hyperledger Fabric channel on YouTube
+Refer to the upstream Hyperledger Fabric channel on YouTube for project
+content; this distribution publishes release and feature material in its own
+repository.
 
 .. raw:: html
 

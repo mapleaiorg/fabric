@@ -9,9 +9,9 @@ package privdata
 import (
 	mspp "github.com/hyperledger/fabric-protos-go-apiv2/msp"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/cauthdsl"
-	"github.com/hyperledger/fabric/common/policies"
-	"github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/common/cauthdsl"
+	"github.com/mapleaiorg/fabric/common/policies"
+	"github.com/mapleaiorg/fabric/msp"
 	"github.com/pkg/errors"
 	"google.golang.org/protobuf/proto"
 )

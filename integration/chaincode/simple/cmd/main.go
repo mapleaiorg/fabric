@@ -13,7 +13,7 @@ import (
 	"syscall"
 
 	"github.com/hyperledger/fabric-chaincode-go/v2/shim"
-	"github.com/hyperledger/fabric/integration/chaincode/simple"
+	"github.com/mapleaiorg/fabric/integration/chaincode/simple"
 )
 
 func handleSignals(handlers map[os.Signal]func()) {

@@ -9,9 +9,9 @@ package ledger
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	peerproto "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/ledger"
-	peerledger "github.com/hyperledger/fabric/core/ledger"
-	"github.com/hyperledger/fabric/core/peer"
+	"github.com/mapleaiorg/fabric/common/ledger"
+	peerledger "github.com/mapleaiorg/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/peer"
 	"github.com/pkg/errors"
 )
 

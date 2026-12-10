@@ -14,8 +14,8 @@ import (
 	"github.com/hyperledger/fabric-lib-go/bccsp/sw"
 	"github.com/hyperledger/fabric-lib-go/common/metrics/disabled"
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
-	"github.com/hyperledger/fabric/core/config/configtest"
-	config "github.com/hyperledger/fabric/orderer/common/localconfig"
+	"github.com/mapleaiorg/fabric/core/config/configtest"
+	config "github.com/mapleaiorg/fabric/orderer/common/localconfig"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

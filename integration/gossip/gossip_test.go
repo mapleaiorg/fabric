@@ -19,8 +19,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/hyperledger/fabric/integration/nwo"
-	"github.com/hyperledger/fabric/integration/nwo/commands"
+	"github.com/mapleaiorg/fabric/integration/nwo"
+	"github.com/mapleaiorg/fabric/integration/nwo/commands"
 	dcli "github.com/moby/moby/client"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -62,7 +62,7 @@ var _ = Describe("Gossip State Transfer and Membership", func() {
 			Version:         "1.0",
 			Lang:            "binary",
 			PackageFile:     filepath.Join(testDir, "simplecc.tar.gz"),
-			Path:            components.Build("github.com/hyperledger/fabric/integration/chaincode/simple/cmd"),
+			Path:            components.Build("github.com/mapleaiorg/fabric/integration/chaincode/simple/cmd"),
 			Ctor:            `{"Args":["init","a","100","b","200"]}`,
 			SignaturePolicy: "OR('Org1MSP.member','Org2MSP.member')",
 			Sequence:        "1",

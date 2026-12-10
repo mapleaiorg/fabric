@@ -68,7 +68,7 @@ The channel MSP defines the _relationship_ between the identities of channel mem
 
 **Local MSPs are only defined on the file system of the node or user** to which they apply. Therefore, physically and logically there is only one local MSP per node. However, as channel MSPs are available to all nodes in the channel, they are logically defined once in the channel configuration. However, **a channel MSP is also instantiated on the file system of every node in the channel and kept synchronized via consensus**. So while there is a copy of each channel MSP on the local file system of every node, logically a channel MSP resides on and is maintained by the channel or the network.
 
-The following diagram illustrates how local and channel MSPs coexist on the network:  
+The following diagram illustrates how local and channel MSPs coexist on the network:
 
 ![MSP3](./membership.diagram.2.png)
 
@@ -118,7 +118,7 @@ In the example above, there are 4 possible Node OU `ROLES` for the MSP:
 
 This convention allows you to distinguish MSP roles by the OU present in the CommonName attribute of the X509 certificate. The example above says that any certificate issued by cacerts/ca.sampleorg-cert.pem in which OU=client will identified as a client, OU=peer as a peer, etc. Starting with Fabric v1.4.3, there is also an OU for the orderer and for admins. The new admins role means that you no longer have to explicitly place certs in the admincerts folder of the MSP directory. Rather, the `admin` role present in the user's signcert qualifies the identity as an admin user.
 
-These Role and OU attributes are assigned to an identity when the Fabric CA or SDK is used to `register` a user with the CA. It is the subsequent `enroll` user command that generates the certificates in the users' `/msp` folder.   
+These Role and OU attributes are assigned to an identity when the Fabric CA or SDK is used to `register` a user with the CA. It is the subsequent `enroll` user command that generates the certificates in the users' `/msp` folder.
 
 ![MSP1c](./ca-msp-visualization.png)
 
@@ -193,7 +193,7 @@ A channel MSP includes the following additional folder:
   This list is conceptually the same as a CA's Certificate Revocation List (CRL), but it also relates to revocation of membership from the organization. As a result, the administrator of a channel MSP can quickly revoke an actor or node from an organization by advertising the updated CRL of the CA. This "list of lists" is optional. It will only become populated as certificates are revoked.
 
 If you've read this doc as well as our doc on [Identity](../identity/identity.html), you
-should now have a pretty good grasp of how identities and MSPs work in Hyperledger Fabric.
+should now have a pretty good grasp of how identities and MSPs work in MapleAI Fabric.
 You've seen how a PKI and MSPs are used to identify the actors collaborating in a blockchain
 network. You've learned how certificates, public/private keys, and roots of trust work,
 in addition to how MSPs are physically and logically structured.

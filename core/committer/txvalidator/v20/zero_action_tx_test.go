@@ -10,9 +10,9 @@ import (
 
 	"github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	txvalidatorv20 "github.com/hyperledger/fabric/core/committer/txvalidator/v20"
-	ccp "github.com/hyperledger/fabric/core/common/ccprovider"
-	"github.com/hyperledger/fabric/protoutil"
+	txvalidatorv20 "github.com/mapleaiorg/fabric/core/committer/txvalidator/v20"
+	ccp "github.com/mapleaiorg/fabric/core/common/ccprovider"
+	"github.com/mapleaiorg/fabric/protoutil"
 	"github.com/stretchr/testify/require"
 )
 

@@ -17,8 +17,8 @@ SPDX-License-Identifier: Apache-2.0
 package dbfactory
 
 import (
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/ledger/util/leveldbhelper"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/ledger/util/leveldbhelper"
 )
 
 // CreateDB creates a database of the specified type.

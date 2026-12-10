@@ -14,9 +14,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/hyperledger/fabric/internal/cryptogen/ca"
-	"github.com/hyperledger/fabric/internal/cryptogen/csp"
-	fabricmsp "github.com/hyperledger/fabric/msp"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/ca"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/csp"
+	fabricmsp "github.com/mapleaiorg/fabric/msp"
 	"github.com/pkg/errors"
 	"go.yaml.in/yaml/v4"
 )

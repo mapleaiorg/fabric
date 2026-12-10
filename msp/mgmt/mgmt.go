@@ -11,8 +11,8 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	"github.com/hyperledger/fabric/msp"
-	"github.com/hyperledger/fabric/msp/cache"
+	"github.com/mapleaiorg/fabric/msp"
+	"github.com/mapleaiorg/fabric/msp/cache"
 	"github.com/spf13/viper"
 )
 

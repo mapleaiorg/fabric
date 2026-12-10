@@ -17,7 +17,7 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging/floggingtest"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/common/crypto/tlsgen"
+	"github.com/mapleaiorg/fabric/common/crypto/tlsgen"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/zap/zapcore"
 	"google.golang.org/grpc"

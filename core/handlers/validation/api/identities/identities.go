@@ -8,7 +8,7 @@ package validation
 
 import (
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	validation "github.com/hyperledger/fabric/core/handlers/validation/api"
+	validation "github.com/mapleaiorg/fabric/core/handlers/validation/api"
 )
 
 // IdentityDeserializer converts serialized identities

@@ -10,7 +10,7 @@ While this style guide will also refer to best practices using ReStructured Text
 
 * [For Markdown formatting](http://hyperledger-fabric.readthedocs.io/en/{RTD_TAG}/peers/peers.html).
 
-If you just want to look at how things are formatted, you can navigate to the Fabric repo to look at the raw file by clicking on `Edit on Github` link in the upper right hand corner of the page. Then click the `Raw` tab. This will show you the formatting of the doc. **Do not attempt to edit the file on Github.** If you want to make a change, clone the repo and follow the instructions in [Contributing](./CONTRIBUTING.html) for creating pull requests.
+If you just want to look at how things are formatted, you can navigate to this repository to look at the raw file by clicking on `Edit on Github` link in the upper right hand corner of the page. Then click the `Raw` tab. This will show you the formatting of the doc. **Do not attempt to edit the file on Github.** If you want to make a change, clone the repo and follow the instructions in [Contributing](./CONTRIBUTING.html) for creating pull requests.
 
 ## Inclusive language
 
@@ -35,9 +35,9 @@ as starting points.
 
 A list of steps (with links to the corresponding sections) at the beginning of a tutorial helps users find particular steps they're interested in. For an example, check out [Using Private Data in Fabric](./private_data_tutorial.html).
 
-**"Fabric", "Hyperledger Fabric" or "HLF"?**
+**"Fabric", "MapleAI Fabric" or "HLF"?**
 
-The first usage should be “Hyperledger Fabric” and afterwards only “Fabric”. Don't use "HLF" or "Hyperledger" by itself.
+The first usage should be “MapleAI Fabric” and afterwards only “Fabric”. Don't use "HLF" or "Hyperledger" by itself. When you are describing the upstream project rather than this distribution, write “upstream Hyperledger Fabric”.
 
 **Chaincode vs. Chaincodes?**
 
@@ -57,7 +57,7 @@ The tool is called “cURL”. The commands themselves are “curl” commands.
 
 **Fabric CA.**
 
-Do not call it "fabric-CA", "fabricCA", or FabricCA. It is the Fabric CA. The Fabric CA client binary can, however, be referred to as the `fabric-ca-client`.
+The Fabric CA component keeps its upstream name. Do not call it "fabric-CA", "fabricCA", or FabricCA. It is the Fabric CA. The Fabric CA client binary can, however, be referred to as the `fabric-ca-client`.
 
 **Raft and RAFT.**
 
@@ -244,7 +244,7 @@ Both file formats don't like when these things are done out of order. For exampl
   For other files, such as text or YAML files, use a direct link to the file in
   github for example:
 
-  [https://github.com/hyperledger/fabric/blob/main/docs/README.md](https://github.com/hyperledger/fabric/blob/main/docs/README.md)
+  [https://github.com/mapleaiorg/fabric/blob/main/docs/README.md](https://github.com/mapleaiorg/fabric/blob/main/docs/README.md)
 
   Relative links are unfortunately not working on github when browsing through a
   RST file.

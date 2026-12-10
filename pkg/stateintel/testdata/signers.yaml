@@ -1,0 +1,16 @@
+# Copyright MapleAI and contributors 2026.
+# SPDX-License-Identifier: Apache-2.0
+#
+# Authority evidence for the sample intents: two signers from Org1MSP and
+# Org2MSP. Org3MSP deliberately has no signer so that intent_deny.yaml fails its
+# authority requirements.
+signers:
+  - subject: alice@org1.example.com
+    mspId: Org1MSP
+    roles:
+      - admin
+      - endorser
+  - subject: bob@org2.example.com
+    mspId: Org2MSP
+    roles:
+      - endorser

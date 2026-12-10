@@ -1,0 +1,45 @@
+# Copyright MapleAI and contributors 2026.
+# SPDX-License-Identifier: Apache-2.0
+#
+# A structurally valid intent that is expected to evaluate to DENY because its
+# authority requirements cannot be met by the supplied signer evidence: Org3MSP
+# never signs, the "approver" role is absent, and the quorum of three is not
+# reachable.
+apiVersion: stateintel.mapleai.io/v1
+id: treasury-withdrawal-009
+channel: supplychain
+chaincode: treasurycc
+function: Withdraw
+description: Withdraw 50000 from the treasury after owner and balance checks.
+args:
+  - "50000"
+reads:
+  - treasury.approver
+  - treasury.balance
+  - treasury.owner
+authority:
+  requiredMSPs:
+    - Org1MSP
+    - Org2MSP
+    - Org3MSP
+  requiredRoles:
+    - admin
+    - approver
+  quorum: 3
+preconditions:
+  - key: treasury.balance
+    op: ">="
+    value: "1000000"
+  - key: treasury.owner
+    op: "="
+    value: alice
+effects:
+  - op: set
+    key: treasury.balance
+    value: "950000"
+  - op: set
+    key: treasury.owner
+    value: treasury
+metadata:
+  changeTicket: CHG-2042
+  proposedBy: treasury-agent-2

@@ -12,7 +12,7 @@ import (
 	"os"
 	"testing"
 
-	dbpkg "github.com/hyperledger/fabric/common/ledger"
+	dbpkg "github.com/mapleaiorg/fabric/common/ledger"
 	"github.com/stretchr/testify/require"
 )
 

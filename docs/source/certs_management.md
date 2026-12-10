@@ -1,8 +1,8 @@
 # Certificates Management Guide
 
-**Audience**: Hyperledger Fabric network admins
+**Audience**: MapleAI Fabric network admins
 
-This guide provides overview information and details for a network administrator to manage certificates (certs) in Hyperledger Fabric.
+This guide provides overview information and details for a network administrator to manage certificates (certs) in MapleAI Fabric.
 
 ## Prerequisites and Resources
 
@@ -29,7 +29,7 @@ The following Fabric documentation resources on identities, Membership Service P
 
 ## Certificate Types
 
-Hyperledger Fabric implements two types of certificates: 1) **Enrollment** Certificates for identities and 2) **TLS** Certificates for node and client communications.
+MapleAI Fabric implements two types of certificates: 1) **Enrollment** Certificates for identities and 2) **TLS** Certificates for node and client communications.
 
 ### Enrollment Certificates
 

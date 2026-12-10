@@ -9,8 +9,8 @@ package blockcutter_test
 import (
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	ab "github.com/hyperledger/fabric-protos-go-apiv2/orderer"
-	"github.com/hyperledger/fabric/orderer/common/blockcutter"
-	"github.com/hyperledger/fabric/orderer/common/blockcutter/mock"
+	"github.com/mapleaiorg/fabric/orderer/common/blockcutter"
+	"github.com/mapleaiorg/fabric/orderer/common/blockcutter/mock"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 )

@@ -12,7 +12,7 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/bccsp"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/peer/common"
+	"github.com/mapleaiorg/fabric/internal/peer/common"
 	"github.com/pkg/errors"
 	"github.com/spf13/viper"
 )

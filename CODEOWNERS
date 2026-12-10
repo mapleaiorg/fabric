@@ -3,7 +3,11 @@
 # MapleAI Fabric code owners (this fork).
 # Upstream Hyperledger Fabric uses @hyperledger/fabric-core-maintainers;
 # those teams are not active on mapleaiorg/fabric.
-# Create github.com/orgs/mapleaiorg/teams/fabric-maintainers when ready.
+#
+# TODO: create https://github.com/orgs/mapleaiorg/teams/maintainers and add the
+# actual maintainers before relying on this file for review enforcement.
+# A placeholder team handle is used here deliberately: do not invent individual
+# GitHub users as code owners.
 
-*       @qwy16
-/docs/  @qwy16
+*       @mapleaiorg/maintainers
+/docs/  @mapleaiorg/maintainers

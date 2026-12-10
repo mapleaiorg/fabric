@@ -19,7 +19,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/hyperledger/fabric/internal/cryptogen/csp"
+	"github.com/mapleaiorg/fabric/internal/cryptogen/csp"
 	"github.com/stretchr/testify/require"
 )
 

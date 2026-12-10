@@ -17,7 +17,7 @@ import (
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	"github.com/hyperledger/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/common"
 	"google.golang.org/grpc"
 	"google.golang.org/protobuf/proto"
 )

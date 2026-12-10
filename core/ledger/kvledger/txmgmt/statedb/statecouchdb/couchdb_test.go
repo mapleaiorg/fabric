@@ -17,7 +17,7 @@ import (
 	"unicode/utf8"
 
 	"github.com/hyperledger/fabric-lib-go/common/metrics/disabled"
-	"github.com/hyperledger/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/ledger"
 	"github.com/stretchr/testify/require"
 )
 

@@ -14,9 +14,9 @@ import (
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
 	"github.com/hyperledger/fabric-protos-go-apiv2/msp"
-	configtxtest "github.com/hyperledger/fabric/common/configtx/test"
-	"github.com/hyperledger/fabric/protoutil"
-	"github.com/hyperledger/fabric/protoutil/mocks"
+	configtxtest "github.com/mapleaiorg/fabric/common/configtx/test"
+	"github.com/mapleaiorg/fabric/protoutil"
+	"github.com/mapleaiorg/fabric/protoutil/mocks"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 )

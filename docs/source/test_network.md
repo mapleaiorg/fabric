@@ -1,6 +1,6 @@
 # Using the Fabric test network
 
-After you have downloaded the Hyperledger Fabric Docker images and samples, you
+After you have downloaded the Fabric Docker images and samples, you
 can deploy a test network by using scripts that are provided in the
 `fabric-samples` repository. The test network is provided for learning about Fabric
 by running nodes on your local machine. Developers can use the
@@ -375,7 +375,7 @@ any problems.
 
 ## Next steps
 
-Now that you have used the test network to deploy Hyperledger Fabric on your
+Now that you have used the test network to deploy MapleAI Fabric on your
 local machine, you can use the tutorials to start developing your own solution:
 
 - Learn how to deploy your own smart contracts to the test network using the
@@ -389,7 +389,7 @@ page.
 
 ## Bring up the network with Certificate Authorities
 
-Hyperledger Fabric uses public key infrastructure (PKI) to verify the actions of
+MapleAI Fabric uses public key infrastructure (PKI) to verify the actions of
 all network participants. Every node, network administrator, and user submitting
 transactions needs to have a public certificate and private key to verify their
 identity. These identities need to have a valid root of trust, establishing

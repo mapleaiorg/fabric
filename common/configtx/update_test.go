@@ -12,8 +12,8 @@ import (
 	"testing"
 
 	cb "github.com/hyperledger/fabric-protos-go-apiv2/common"
-	mockpolicies "github.com/hyperledger/fabric/common/configtx/mock"
-	"github.com/hyperledger/fabric/common/policies"
+	mockpolicies "github.com/mapleaiorg/fabric/common/configtx/mock"
+	"github.com/mapleaiorg/fabric/common/policies"
 	"github.com/stretchr/testify/require"
 )
 

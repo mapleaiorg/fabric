@@ -7,8 +7,8 @@ SPDX-License-Identifier: Apache-2.0
 package node
 
 import (
-	"github.com/hyperledger/fabric/core/ledger/kvledger"
-	"github.com/hyperledger/fabric/internal/peer/common"
+	"github.com/mapleaiorg/fabric/core/ledger/kvledger"
+	"github.com/mapleaiorg/fabric/internal/peer/common"
 	"github.com/pkg/errors"
 	"github.com/spf13/cobra"
 )

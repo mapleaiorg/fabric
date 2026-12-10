@@ -10,11 +10,11 @@ import (
 	"testing"
 
 	gp "github.com/hyperledger/fabric-protos-go-apiv2/gossip"
-	"github.com/hyperledger/fabric/discovery/support/gossip"
-	"github.com/hyperledger/fabric/discovery/support/gossip/mocks"
-	"github.com/hyperledger/fabric/gossip/common"
-	"github.com/hyperledger/fabric/gossip/discovery"
-	"github.com/hyperledger/fabric/gossip/protoext"
+	"github.com/mapleaiorg/fabric/discovery/support/gossip"
+	"github.com/mapleaiorg/fabric/discovery/support/gossip/mocks"
+	"github.com/mapleaiorg/fabric/gossip/common"
+	"github.com/mapleaiorg/fabric/gossip/discovery"
+	"github.com/mapleaiorg/fabric/gossip/protoext"
 	"github.com/stretchr/testify/require"
 )
 

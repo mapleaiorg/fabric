@@ -12,10 +12,10 @@ import (
 
 	bccsp "github.com/hyperledger/fabric-lib-go/bccsp/factory"
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
-	db "github.com/hyperledger/fabric/common/ledger"
-	"github.com/hyperledger/fabric/common/viperutil"
-	coreconfig "github.com/hyperledger/fabric/core/config"
-	"github.com/hyperledger/fabric/internal/pkg/comm"
+	db "github.com/mapleaiorg/fabric/common/ledger"
+	"github.com/mapleaiorg/fabric/common/viperutil"
+	coreconfig "github.com/mapleaiorg/fabric/core/config"
+	"github.com/mapleaiorg/fabric/internal/pkg/comm"
 )
 
 var logger = flogging.MustGetLogger("localconfig")

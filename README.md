@@ -1,103 +1,215 @@
+<div align="center">
+
+<img src="brand/mapleai-fabric-banner.svg" alt="MapleAI Fabric — Programmable State Intelligence" width="860"/>
+
 # MapleAI Fabric
 
-**Universal programmable state intelligence** — a MapleAI distribution of
-[Hyperledger Fabric](https://github.com/hyperledger/fabric), engineered for
-multi-party systems that need verifiable shared state, modular consensus, and
-a path to AI-assisted decision loops on top of enterprise-grade DLT.
+### Programmable State Intelligence
+
+An independent, Apache-2.0 distribution of **Hyperledger Fabric**, re-aimed at
+multi-party systems where *verifiable shared state* and *intelligent automation*
+have to meet in the same auditable substrate.
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Go Report Card](https://goreportcard.com/badge/github.com/hyperledger/fabric)](https://goreportcard.com/report/github.com/hyperledger/fabric)
-[![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/mapleaiorg/fabric)](https://github.com/mapleaiorg/fabric/blob/main/go.mod)
+[![Go](https://img.shields.io/github/go-mod/go-version/mapleaiorg/fabric)](go.mod)
+[![Build](https://github.com/mapleaiorg/fabric/actions/workflows/verify-build.yml/badge.svg?branch=main)](https://github.com/mapleaiorg/fabric/actions/workflows/verify-build.yml)
 [![Upstream](https://img.shields.io/badge/upstream-hyperledger%2Ffabric-orange)](https://github.com/hyperledger/fabric)
+[![Docs](https://img.shields.io/badge/docs-Sphinx-1f425f)](docs/README.md)
 
-> **Derivative work.** MapleAI Fabric is based on Hyperledger Fabric
-> (Apache-2.0). We retain upstream copyright, `LICENSE`, and `NOTICE`.
-> Read [ATTRIBUTION.md](ATTRIBUTION.md) before redistributing. This is a
-> MapleAI-maintained fork — not an official Hyperledger Foundation release.
+</div>
 
-## Why MapleAI Fabric
+> **Derivative work, stated plainly.** MapleAI Fabric is a MapleAI-maintained
+> fork of Hyperledger Fabric. We keep the upstream `LICENSE`, copyright notices
+> and attribution, and we are **not** an official Hyperledger Foundation
+> release. Read [ATTRIBUTION.md](ATTRIBUTION.md) before redistributing.
 
-Hyperledger Fabric proved that permissioned ledgers can be modular, private,
-and production-ready. MapleAI Fabric keeps that foundation and aims higher:
+---
 
-| Pillar | What it means |
-|--------|----------------|
-| **Programmable state** | Channels, world state, private data, and chaincode as the shared memory of multi-party apps |
-| **Intelligence-ready** | A substrate where agents and automation can propose, endorse, and audit state changes |
-| **Compatibility** | Same Go module path, binaries, and protocol surface as Fabric — migrate without forking your stack |
-| **MapleAI velocity** | Identity, docs, DX, and roadmap owned by [mapleaiorg](https://github.com/mapleaiorg) |
+## The thesis
 
-Read the full thesis in [VISION.md](VISION.md).
+A ledger records **what happened**. Intelligence decides **what should happen next**.
+Today those two worlds are wired together with glue: an AI agent reasons outside
+the ledger, then an operator or script manually turns its conclusion into a
+transaction. Authority is implicit, intent is unrecorded, and the reasoning is
+lost the moment the transaction commits.
 
-## Quick orientation
+MapleAI Fabric collapses that gap. It keeps Fabric's battle-tested
+**execute–order–validate** core, and adds a first-class, deterministic
+**intent layer** so that a proposed state transition can be described, checked
+against authority and preconditions, risk-scored, explained, and *then* signed
+by the humans or services entitled to sign it.
 
-| You want… | Start here |
-|-----------|------------|
-| Product vision | [VISION.md](VISION.md) |
-| Licence / attribution | [ATTRIBUTION.md](ATTRIBUTION.md), [LICENSE](LICENSE), [NOTICE](NOTICE) |
-| Upstream docs (still authoritative for protocol) | [Fabric docs](https://hyperledger-fabric.readthedocs.io/) |
-| Build from source | [docs/source/dev-setup/build.rst](docs/source/dev-setup/build.rst) |
-| Security reports (this fork) | [SECURITY.md](SECURITY.md) |
-| Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
+```
+        ┌──────────────────────────────────────────────────────────────┐
+        │  Intelligence operators                                      │
+        │  agents · policy engines · automation · human reviewers      │
+        └───────────────┬──────────────────────────────────────────────┘
+                        │  proposes an Intent (who, what, why, on what state)
+        ┌───────────────▼──────────────────────────────────────────────┐
+        │  Intent layer  ·  pkg/stateintel  ·  maple CLI                │
+        │  authority · preconditions · effects · risk · explanation     │
+        │  ALLOW / REVIEW / DENY  +  canonical SHA-256 audit digest     │
+        └───────────────┬──────────────────────────────────────────────┘
+                        │  endorsed transaction (unchanged Fabric protocol)
+        ┌───────────────▼──────────────────────────────────────────────┐
+        │  State fabric  ·  Fabric peers, orderers, channels, private   │
+        │  data, MSPs, consensus — protocol-compatible, unmodified core │
+        └──────────────────────────────────────────────────────────────┘
+```
 
-### Current LTS (upstream)
+**Determinism is non-negotiable.** The intent layer is a pure, deterministic
+evaluator. It does not guess, sample, or call a model at decision time. Whatever
+intelligence produced an intent — a human, a rules engine, or an AI agent — the
+*verification* of that intent is reproducible by every party on the network.
 
-- **[v2.5.x](https://hyperledger-fabric.readthedocs.io/en/release-2.5/whatsnew.html)** — Long-Term Support line from Hyperledger Fabric
+## What is in the box
 
-MapleAI tracks upstream `main` and LTS lines; see GitHub releases on this
-repository for MapleAI-tagged builds when published.
+| Path | What it is |
+|------|-----------|
+| [`pkg/stateintel/`](pkg/stateintel/) | Reference **intent layer**: intents, predicates, authority/quorum, effects, deterministic risk scoring, explainable decisions, canonical audit digests |
+| [`cmd/maple/`](cmd/maple/) | `maple` operator CLI — evaluate, lint and digest state intents before they ever touch a ledger |
+| [`cmd/peer/`](cmd/peer/), [`cmd/orderer/`](cmd/orderer/), [`cmd/configtxgen/`](cmd/configtxgen/), … | The familiar Fabric node and admin binaries, unchanged in behaviour |
+| [`core/`](core/), [`orderer/`](orderer/), [`gossip/`](gossip/), [`msp/`](msp/), [`discovery/`](discovery/), [`common/`](common/) | Fabric platform internals (upstream, protocol-compatible) |
+| [`docs/`](docs/) | Sphinx documentation, rebranded as MapleAI Fabric docs |
+| [`brand/`](brand/) | Logo, banner, palette and brand rules for MapleAI Fabric |
+| [`VISION.md`](VISION.md) | The longer argument for programmable state intelligence |
 
-## Compatibility promises
+## Quick start
 
-To protect existing deployments and the Fabric ecosystem, we **do not**
-casually rename:
-
-- Go module: `github.com/hyperledger/fabric`
-- Binaries: `peer`, `orderer`, `configtxgen`, `configtxlator`, `cryptogen`, …
-- Protocol / MSP / capability identifiers
-- Default chaincode base Docker label: `org.hyperledger.fabric`
-
-What we **do** brand for MapleAI:
-
-- Product name, README, vision, docs chrome, GitHub metadata
-- Default Docker *namespace* for images built from this fork: `mapleai`
-  (override with `DOCKER_NS=…`)
-- Security and contribution entry points for `mapleaiorg/fabric`
-
-## Build images with MapleAI namespace
+Prerequisites: **Go 1.27.3+** (see `go.mod`), `make`, and Docker if you want
+container images. The build is vendored — no network access to external Go
+modules is needed once the toolchain is present.
 
 ```bash
-# Default DOCKER_NS is mapleai in this fork
-make docker
+git clone https://github.com/mapleaiorg/fabric.git
+cd fabric
 
-# Or pin explicitly
+# Build every native binary, including the MapleAI `maple` CLI
+make native
+
+# Node binaries behave exactly like Fabric
+build/bin/peer version
+build/bin/orderer version
+
+# The MapleAI operator surface
+build/bin/maple version
+```
+
+`peer version` and the other tool binaries carry the distribution identity:
+
+```text
+ peer:
+  Distribution: MapleAI Fabric
+  Version: 3.1.5
+  Commit SHA: 1a2b3c4
+  Go version: go1.27.5
+  OS/Arch: darwin/arm64
+  Chaincode:
+   Base Docker Label: org.hyperledger.fabric
+   Docker Namespace: mapleai
+```
+
+### Evaluate a state intent
+
+```bash
+# Human-readable verdict: ALLOW / REVIEW / DENY, with ordered reasons
+build/bin/maple intel eval \
+  -f pkg/stateintel/testdata/intent_transfer.yaml \
+  -s pkg/stateintel/testdata/state.json \
+  -a pkg/stateintel/testdata/signers.yaml
+
+# Machine-readable decision for CI and agent tooling
+build/bin/maple intel eval -f <intent.yaml> -s <state.json> -a <signers.yaml> -o json
+
+# Validate an intent's structure before it is submitted anywhere
+build/bin/maple intel lint -f <intent.yaml>
+
+# Canonical digest to anchor the intent on-chain or in an audit log
+build/bin/maple intel digest -f <intent.yaml>
+```
+
+Exit codes are stable and scriptable: `0` = ALLOW, `1` = DENY, `2` = REVIEW or
+usage/input error. See [`docs/source/state-intelligence.md`](docs/source/state-intelligence.md)
+for the intent model, decision semantics and security boundaries.
+
+## Compatibility and migration
+
+MapleAI Fabric preserves the **runtime and wire protocol** of Hyperledger Fabric:
+binary names, gRPC services, MSP/capability identifiers, channel configuration,
+the `org.hyperledger.fabric` chaincode Docker label — all unchanged. Existing
+networks, chaincode and SDKs keep working.
+
+What changed is **identity**:
+
+- **Go module path**: `github.com/mapleaiorg/fabric`. The fork is importable at
+  the path it actually lives at.
+- **Brand surfaces**: docs, CLI help/version output, GitHub workflows, release
+  artifacts (`mapleai-fabric-<platform>-<version>.tar.gz`), and the default
+  Docker image namespace (`mapleai`).
+- **New capability**: `pkg/stateintel` and the `maple` CLI (application layer —
+  consensus is untouched).
+
+Downstream Go code that imported the upstream path can migrate with one line in
+`go.mod`:
+
+```go
+replace github.com/hyperledger/fabric => github.com/mapleaiorg/fabric v3.1.5+incompatible
+```
+
+Full details, guarantees and non-goals: [`ATTRIBUTION.md`](ATTRIBUTION.md) and
+[`docs/source/mapleai_fabric_identity.md`](docs/source/mapleai_fabric_identity.md).
+
+### Build container images with the MapleAI namespace
+
+```bash
+make docker                 # mapleai/fabric-peer, mapleai/fabric-orderer, ...
 make docker DOCKER_NS=mapleai
 ```
 
-Images land as `mapleai/fabric-peer`, `mapleai/fabric-orderer`, etc., while
-remaining protocol-compatible with Hyperledger Fabric networks.
-
 ## Documentation
 
-Sphinx docs live under [`docs/`](docs/). Project title in this fork is
-**MapleAI Fabric Docs**; conceptual and API content remains aligned with
-upstream Fabric so operators and developers can move between ecosystems.
+Sphinx sources live in [`docs/`](docs/). The docs are published for MapleAI
+Fabric; upstream protocol documentation remains authoritative for protocol
+details and is linked throughout.
 
-- Getting started (upstream v2.5): https://hyperledger-fabric.readthedocs.io/en/release-2.5/
-- Local docs build: see [`docs/README.md`](docs/README.md)
+```bash
+make docs                   # builds HTML via a python:3.12-slim container
+```
 
-## Community & governance
+## Why a fork?
 
-- Issues & PRs: https://github.com/mapleaiorg/fabric
-- Upstream Hyperledger community (Discord, lists, meetups): see upstream
-  [README](https://github.com/hyperledger/fabric#community)
-- Fork governance notes: [GOVERNANCE.md](GOVERNANCE.md)
+Hyperledger Fabric is a mature, modular, enterprise-grade permissioned ledger.
+We are not rebuilding it — we are extending its frontier. The upstream project
+optimises for a stable, standards-driven platform; MapleAI Fabric optimises for
+**programmable state intelligence** while inheriting that stability. Keeping the
+protocol identical is a feature: it lets us ship intelligence tooling without
+asking anyone to re-certify their network.
 
-## Licence
+See [VISION.md](VISION.md) for the roadmap: explainable intents, policy
+synthesis, agent-safe state operations, and verifiable decision provenance.
 
-- **Code:** Apache License 2.0 — see [LICENSE](LICENSE)
-- **Docs:** Creative Commons Attribution 4.0 International (CC-BY-4.0)
-- **Attribution:** [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md)
+## Governance, security and contribution
 
-Copyright for upstream contributions remains with the Hyperledger Fabric
-contributors. MapleAI modifications are Copyright MapleAI and contributors.
+- **Issues / pull requests**: <https://github.com/mapleaiorg/fabric>
+- **Security reports**: [SECURITY.md](SECURITY.md) — please do not open public issues for vulnerabilities.
+- **Contributing**: [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Maintainers / governance**: [MAINTAINERS.md](MAINTAINERS.md), [GOVERNANCE.md](GOVERNANCE.md)
+- **Upstream community**: Hyperledger Discord, mailing lists and meetups — see the
+  [upstream project](https://github.com/hyperledger/fabric#community).
+
+## Licence and attribution
+
+- **Code**: Apache License 2.0 — [LICENSE](LICENSE)
+- **Documentation**: CC-BY-4.0
+- **Notices**: [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md)
+
+Copyright in upstream contributions remains with the Hyperledger Fabric
+contributors. MapleAI additions are Copyright MapleAI and contributors, under
+the same Apache-2.0 terms. "Hyperledger", "Hyperledger Fabric" and related marks
+belong to their respective owners; MapleAI Fabric is an independent distribution.
+
+<div align="center">
+
+**State is the substrate. Intent is the program. Intelligence is the operator.**
+
+</div>

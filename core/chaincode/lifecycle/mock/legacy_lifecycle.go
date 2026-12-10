@@ -4,8 +4,8 @@ package mock
 import (
 	"sync"
 
-	"github.com/hyperledger/fabric/core/chaincode/lifecycle"
-	"github.com/hyperledger/fabric/core/ledger"
+	"github.com/mapleaiorg/fabric/core/chaincode/lifecycle"
+	"github.com/mapleaiorg/fabric/core/ledger"
 )
 
 type LegacyLifecycle struct {

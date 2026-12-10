@@ -13,8 +13,8 @@ import (
 	"os"
 	"reflect"
 
-	"github.com/hyperledger/fabric/internal/fileutil"
-	"github.com/hyperledger/fabric/internal/ledgerutil/models"
+	"github.com/mapleaiorg/fabric/internal/fileutil"
+	"github.com/mapleaiorg/fabric/internal/ledgerutil/models"
 	"github.com/pkg/errors"
 )
 

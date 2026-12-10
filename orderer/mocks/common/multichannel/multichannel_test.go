@@ -19,7 +19,7 @@ package multichannel
 import (
 	"testing"
 
-	"github.com/hyperledger/fabric/orderer/consensus"
+	"github.com/mapleaiorg/fabric/orderer/consensus"
 )
 
 func TestConsenterSupportInterface(t *testing.T) {

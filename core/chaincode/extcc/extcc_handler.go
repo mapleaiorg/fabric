@@ -11,7 +11,7 @@ import (
 
 	"github.com/hyperledger/fabric-lib-go/common/flogging"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/core/container/ccintf"
+	"github.com/mapleaiorg/fabric/core/container/ccintf"
 	"github.com/pkg/errors"
 	"google.golang.org/grpc"
 )

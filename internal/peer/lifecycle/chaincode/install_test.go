@@ -9,8 +9,8 @@ package chaincode_test
 import (
 	"github.com/hyperledger/fabric-lib-go/bccsp/sw"
 	pb "github.com/hyperledger/fabric-protos-go-apiv2/peer"
-	"github.com/hyperledger/fabric/internal/peer/lifecycle/chaincode"
-	"github.com/hyperledger/fabric/internal/peer/lifecycle/chaincode/mock"
+	"github.com/mapleaiorg/fabric/internal/peer/lifecycle/chaincode"
+	"github.com/mapleaiorg/fabric/internal/peer/lifecycle/chaincode/mock"
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 	"github.com/pkg/errors"

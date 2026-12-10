@@ -1,10 +1,17 @@
+> **MapleAI Fabric fork note.** The text below is the upstream Technical Charter
+> of the Hyperledger Fabric project, retained unmodified for attribution and
+> reference. MapleAI Fabric is an independent MapleAI distribution of Hyperledger
+> Fabric, not an official Hyperledger or LF Decentralized Trust release, and it is
+> not governed by this Charter or by the Hyperledger Fabric Technical Steering
+> Committee. See `GOVERNANCE.md` for how this repository is governed.
+
 **Technical Charter (the “Charter”)**
 **for**
 **Hyperledger Fabric a Series of LF Projects, LLC**
 
 **Amended June 26, 2025**
 
-This Charter sets forth the responsibilities and procedures for technical contribution to, and oversight of, the Hyperledger Fabric open source project, which has been established as Hyperledger Fabric a Series of LF Projects, LLC (the “Project”).  LF Projects, LLC (“LF Projects”) is a Delaware series limited liability company. All contributors (including committers, maintainers, and other technical positions) and other participants in the Project (collectively, “Collaborators”) must comply with the terms of this Charter. 
+This Charter sets forth the responsibilities and procedures for technical contribution to, and oversight of, the Hyperledger Fabric open source project, which has been established as Hyperledger Fabric a Series of LF Projects, LLC (the “Project”).  LF Projects, LLC (“LF Projects”) is a Delaware series limited liability company. All contributors (including committers, maintainers, and other technical positions) and other participants in the Project (collectively, “Collaborators”) must comply with the terms of this Charter.
 
 1.  **Mission and Scope of the Project**
 
@@ -29,7 +36,7 @@ This Charter sets forth the responsibilities and procedures for technical contri
 
         6. Any project accepted for inclusion within the Project as a Sub-project must first complete, prior to becoming a Sub-project, any project contribution documentation that will assign the project name to LF Projects, LLC and other project assets to the Project.
 
-        7. The voting members of the EC consist of the Chair of the TSC of each Sub-project. 
+        7. The voting members of the EC consist of the Chair of the TSC of each Sub-project.
 
         8. EC meetings are intended to be open to the public. The EC will designate one voting member to serve as a communication contact with LF Decentralized Trust, a directed fund of The Linux Foundation.
 
@@ -39,17 +46,17 @@ This Charter sets forth the responsibilities and procedures for technical contri
 
     1. A Technical Steering Committee (each, a “TSC”) will be responsible for all technical oversight of each Sub-project. Each Sub-Project has its own TSC.
 
-    2. Each TSC may choose an alternative approach for determining the voting members of the applicable TSC, and any such alternative approach (together with a list of then-current TSC voting members) will be documented in the MAINTAINERS files.  TSC meetings are intended to be open to the public, and can be conducted electronically, via teleconference, or in person. 
+    2. Each TSC may choose an alternative approach for determining the voting members of the applicable TSC, and any such alternative approach (together with a list of then-current TSC voting members) will be documented in the MAINTAINERS files.  TSC meetings are intended to be open to the public, and can be conducted electronically, via teleconference, or in person.
 
-    3. Sub-project technical roles generally will involve Contributors and Maintainers. Each TSC may adopt or modify roles so long as the roles are documented in the MAINTAINERS files. Unless otherwise documented: 
+    3. Sub-project technical roles generally will involve Contributors and Maintainers. Each TSC may adopt or modify roles so long as the roles are documented in the MAINTAINERS files. Unless otherwise documented:
 
-        1. Contributors include anyone in the technical community that contributes code, documentation, or other technical artifacts to the applicable Sub-project; 
+        1. Contributors include anyone in the technical community that contributes code, documentation, or other technical artifacts to the applicable Sub-project;
 
         2. Maintainers are Contributors who have earned the ability to modify (“commit”) source code, documentation or other technical artifacts in a Sub-project’s repository; and
 
         3. A Contributor may become a Maintainer by a majority approval of that Sub-project’s TSC. A Maintainer may be removed by a majority approval of that Sub-project’s TSC.
 
-    4. Participation in any Sub-project through becoming a Contributor and Maintainer is open to anyone so long as they abide by the terms of this Charter. 
+    4. Participation in any Sub-project through becoming a Contributor and Maintainer is open to anyone so long as they abide by the terms of this Charter.
 
     5. Each TSC may (1) establish work flow procedures for the submission, approval, and closure/archiving of Sub-projects, (2) set requirements for the promotion of Contributors to Maintainer status, as applicable, and (3) amend, adjust, refine and/or eliminate the roles of Contributors, and Maintainers, and create new roles, and publicly document any TSC roles, as it sees fit.
 
@@ -83,7 +90,7 @@ This Charter sets forth the responsibilities and procedures for technical contri
 
 5. **Compliance with Policies**
 
-    1. This Charter is subject to the Series Agreement for the Project and the Operating Agreement of LF Projects. Contributors will comply with the policies of LF Projects as may be adopted and amended by LF Projects, including, without limitation the policies listed at https://lfprojects.org/policies/.  
+    1. This Charter is subject to the Series Agreement for the Project and the Operating Agreement of LF Projects. Contributors will comply with the policies of LF Projects as may be adopted and amended by LF Projects, including, without limitation the policies listed at https://lfprojects.org/policies/.
 
     2. All TSCs acting together may adopt a code of conduct (“CoC”) for the Project, which is subject to approval by the Series Manager.  In the event that a Project-specific CoC has not been approved, the LF Projects Code of Conduct listed at https://lfprojects.org/policies will apply for all Collaborators in the Project.
 
@@ -111,21 +118,21 @@ This Charter sets forth the responsibilities and procedures for technical contri
 
 8. **Intellectual Property Policy**
 
-    1. Collaborators acknowledge that the copyright in all new contributions will be retained by the copyright holder as independent works of authorship and that no contributor or copyright holder will be required to assign copyrights to the Project. 
+    1. Collaborators acknowledge that the copyright in all new contributions will be retained by the copyright holder as independent works of authorship and that no contributor or copyright holder will be required to assign copyrights to the Project.
 
-    2. Except as described in Section 8.iii, all contributions to the Project are subject to the following: 
+    2. Except as described in Section 8.iii, all contributions to the Project are subject to the following:
 
-        1. All new inbound code contributions to the Project must be made using Apache License, Version 2.0 available at http://www.apache.org/licenses/LICENSE-2.0  (the “Project License”). 
+        1. All new inbound code contributions to the Project must be made using Apache License, Version 2.0 available at http://www.apache.org/licenses/LICENSE-2.0  (the “Project License”).
 
         2. All new inbound code contributions must also be accompanied by a Developer Certificate of Origin (http://developercertificate.org) sign-off in the source code system that is submitted through a TSC-approved contribution process which will bind the authorized contributor and, if not self-employed, their employer to the applicable license;
 
         3. All outbound code will be made available under the Project License.
 
-        4. Documentation will be received and made available by the Project under the Creative Commons Attribution 4.0 International License (available at http://creativecommons.org/licenses/by/4.0/). 
+        4. Documentation will be received and made available by the Project under the Creative Commons Attribution 4.0 International License (available at http://creativecommons.org/licenses/by/4.0/).
 
         5. The Project may seek to integrate and contribute back to other open source projects (“Upstream Projects”). In such cases, the Project will conform to all license requirements of the Upstream Projects, including dependencies, leveraged by the Project.  Upstream Project code contributions not stored within the Project’s main code repository will comply with the contribution process and license terms for the applicable Upstream Project.
 
-    3. Each TSC may approve the use of an alternative license or licenses for inbound or outbound contributions on an exception basis. To request an exception, please describe the contribution, the alternative open source license(s), and the justification for using an alternative open source license for the Sub-project. License exceptions must be approved by a two-thirds vote of an entire TSC. 
+    3. Each TSC may approve the use of an alternative license or licenses for inbound or outbound contributions on an exception basis. To request an exception, please describe the contribution, the alternative open source license(s), and the justification for using an alternative open source license for the Sub-project. License exceptions must be approved by a two-thirds vote of an entire TSC.
 
     4. Contributed files should contain license information, such as SPDX short form identifiers, indicating the open source license or licenses pertaining to the file.
 

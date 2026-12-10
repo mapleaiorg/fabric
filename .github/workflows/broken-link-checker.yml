@@ -1,7 +1,12 @@
 # Copyright the Hyperledger Fabric contributors. All rights reserved.
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
-name: "Broken Link Checker"
+#
+# Checks the upstream Hyperledger Fabric documentation links referenced by
+# MapleAI Fabric docs. The scanned site is the upstream docs site; update the
+# URLs below once the MapleAI Fabric Read the Docs project is published.
+name: "MapleAI Fabric Broken Link Checker"
 on:
   workflow_dispatch:
   schedule:
@@ -13,9 +18,11 @@ permissions:
   contents: read
 jobs:
   broken-link-checker:
-    # Only run the scheduled job in hyperledger/fabric repository, not on personal forks
+    # Scheduled upstream-docs checks run only in the canonical hyperledger/fabric
+    # repository; other repositories (including mapleaiorg/fabric) run this
+    # workflow on demand or on pull-request changes only.
     if: github.event_name != 'schedule' || github.repository == 'hyperledger/fabric'
-    name: "main"
+    name: "upstream-docs-main"
     runs-on: ${{ github.repository == 'hyperledger/fabric' && 'fabric-ubuntu-24.04' || 'ubuntu-24.04' }}
     timeout-minutes: 45
     steps:
@@ -38,9 +45,11 @@ jobs:
           --exclude="https://github\.com/YOURGITHUBID/fabric-docs-i18n/pull/new/newtranslation" \
           https://hyperledger-fabric.readthedocs.io/en/latest/
   broken-link-checker-25:
-    # Only run the scheduled job in hyperledger/fabric repository, not on personal forks
+    # Scheduled upstream-docs checks run only in the canonical hyperledger/fabric
+    # repository; other repositories (including mapleaiorg/fabric) run this
+    # workflow on demand or on pull-request changes only.
     if: github.event_name != 'schedule' || github.repository == 'hyperledger/fabric'
-    name: "release-2.5"
+    name: "upstream-docs-release-2.5"
     runs-on: ${{ github.repository == 'hyperledger/fabric' && 'fabric-ubuntu-24.04' || 'ubuntu-24.04' }}
     timeout-minutes: 45
     steps:

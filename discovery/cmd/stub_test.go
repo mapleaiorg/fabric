@@ -11,11 +11,11 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/hyperledger/fabric/cmd/common"
-	"github.com/hyperledger/fabric/cmd/common/comm"
-	"github.com/hyperledger/fabric/cmd/common/signer"
-	discovery "github.com/hyperledger/fabric/discovery/client"
-	corecomm "github.com/hyperledger/fabric/internal/pkg/comm"
+	"github.com/mapleaiorg/fabric/cmd/common"
+	"github.com/mapleaiorg/fabric/cmd/common/comm"
+	"github.com/mapleaiorg/fabric/cmd/common/signer"
+	discovery "github.com/mapleaiorg/fabric/discovery/client"
+	corecomm "github.com/mapleaiorg/fabric/internal/pkg/comm"
 	"github.com/stretchr/testify/require"
 )
 

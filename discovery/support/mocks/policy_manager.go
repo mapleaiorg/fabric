@@ -3,7 +3,7 @@
 package mocks
 
 import (
-	policies "github.com/hyperledger/fabric/common/policies"
+	policies "github.com/mapleaiorg/fabric/common/policies"
 	mock "github.com/stretchr/testify/mock"
 )
 
