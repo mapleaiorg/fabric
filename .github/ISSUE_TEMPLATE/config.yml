@@ -1,9 +1,13 @@
 # Copyright the Hyperledger Fabric contributors. All rights reserved.
+# Copyright MapleAI and contributors. All rights reserved.
 #
 # SPDX-License-Identifier: Apache-2.0
 
 blank_issues_enabled: true
 contact_links:
-  - name: Support, Help, Questions, Chat
+  - name: MapleAI Fabric discussions & help
+    url: "https://github.com/mapleaiorg/fabric/issues"
+    about: "File issues and questions for this MapleAI Fabric distribution"
+  - name: Upstream Hyperledger Fabric docs & help
     url: "https://hyperledger-fabric.readthedocs.io/en/latest/CONTRIBUTING.html#communications-and-getting-help"
-    about: "Use the communication resources to get Help and Chat with other users"
+    about: "Protocol docs and upstream community help channels"

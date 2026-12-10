@@ -3,3 +3,21 @@ Copyright [2016-2026] Contributors to Hyperledger Fabric
 
 This product includes software developed at
 Hyperledger (http://www.hyperledger.org/).
+
+--------------------------------------------------------------------
+
+MapleAI Fabric
+Copyright [2026] MapleAI and contributors
+
+This product is a derivative distribution of Hyperledger Fabric,
+maintained by MapleAI as "MapleAI Fabric" — a programmable state
+intelligence platform. Modifications and additional materials in this
+repository are Copyright MapleAI and contributors, and are licensed
+under the Apache License, Version 2.0.
+
+Upstream project: https://github.com/hyperledger/fabric
+This fork:        https://github.com/mapleaiorg/fabric
+
+The original Hyperledger Fabric copyright notices, LICENSE, and
+third-party attributions are retained in accordance with the Apache
+License, Version 2.0.

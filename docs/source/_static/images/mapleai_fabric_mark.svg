@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-label="MapleAI Fabric">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="160" rx="20" fill="#0B1220"/>
+  <circle cx="78" cy="80" r="44" fill="url(#g)"/>
+  <path d="M78 48 L92 78 L78 72 L64 78 Z M78 112 L64 82 L78 88 L92 82 Z M48 80 L78 66 L72 80 L78 94 Z M108 80 L78 66 L84 80 L78 94 Z" fill="#fff" opacity="0.95"/>
+  <text x="140" y="72" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="700" fill="#F8FAFC">MapleAI Fabric</text>
+  <text x="140" y="108" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500" fill="#94A3B8">Programmable State Intelligence</text>
+</svg>

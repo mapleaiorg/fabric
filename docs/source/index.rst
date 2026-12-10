@@ -4,13 +4,23 @@
 	  You can change it using selector at the bottom of that
 	  navigation panel.
 
-A Blockchain Platform for the Enterprise
-========================================
+MapleAI Fabric — Programmable State Intelligence
+================================================
+
+.. note::
+   This documentation set is published for **MapleAI Fabric**, a MapleAI
+   distribution of Hyperledger Fabric. Protocol behaviour remains Fabric-
+   compatible. Licence and attribution: see ``ATTRIBUTION.md`` in the
+   repository root. Upstream project: https://github.com/hyperledger/fabric
+
+.. image:: images/mapleai_fabric_mark.svg
+   :alt: MapleAI Fabric
 
 .. image:: images/hyperledger_fabric_logo_color.png
+   :alt: Based on Hyperledger Fabric
 
-Enterprise grade permissioned distributed ledger platform that offers
-modularity and versatility for a broad set of industry use cases.
+Enterprise-grade permissioned state fabric — modular, private, and built
+for multi-party programmable intelligence on a verifiable ledger substrate.
 
 .. toctree::
    :maxdepth: 1

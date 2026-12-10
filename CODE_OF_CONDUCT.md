@@ -1,8 +1,12 @@
-Code of Conduct Guidelines
-==========================
+# Code of Conduct
 
-Please review the Hyperledger [Code of
-Conduct](https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19595281/Hyperledger+Code+of+Conduct)
-before participating. It is important that we keep things civil.
+**MapleAI Fabric** community spaces (issues, PRs, discussions on
+`mapleaiorg/fabric`) expect the same standards of respectful collaboration as
+the broader Hyperledger / LF Decentralized Trust community.
 
-<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.
+Please read and follow:
+
+https://lfdecentralizedtrust.org/code-of-conduct
+
+For conduct concerns specific to MapleAI-managed channels, contact the MapleAI
+maintainers listed in [MAINTAINERS.md](MAINTAINERS.md).

@@ -1,55 +1,103 @@
-# Hyperledger Fabric
+# MapleAI Fabric
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/hyperledger/fabric/badge)](https://scorecard.dev/viewer/?uri=github.com/hyperledger/fabric)
-[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/955/badge)](https://bestpractices.coreinfrastructure.org/projects/955)
+**Universal programmable state intelligence** — a MapleAI distribution of
+[Hyperledger Fabric](https://github.com/hyperledger/fabric), engineered for
+multi-party systems that need verifiable shared state, modular consensus, and
+a path to AI-assisted decision loops on top of enterprise-grade DLT.
+
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Go Report Card](https://goreportcard.com/badge/github.com/hyperledger/fabric)](https://goreportcard.com/report/github.com/hyperledger/fabric)
-[![GoDoc](https://godoc.org/github.com/hyperledger/fabric?status.svg)](https://godoc.org/github.com/hyperledger/fabric)
-[![Documentation Status](https://readthedocs.org/projects/hyperledger-fabric/badge/?version=latest)](http://hyperledger-fabric.readthedocs.io/en/latest)
-[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/hyperledger/fabric/verify-build.yml?branch=main&label=build%20-%20main)](https://github.com/hyperledger/fabric/actions/workflows/verify-build.yml)
-[![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/hyperledger/fabric/verify-build.yml?branch=release-2.5&label=build%20-%20release-2.5)](https://github.com/hyperledger/fabric/actions/workflows/verify-build.yml)
-[![Security vulnerability scan](https://github.com/hyperledger/fabric/actions/workflows/vulnerability-scan.yml/badge.svg?branch=main)](https://github.com/hyperledger/fabric/actions/workflows/vulnerability-scan.yml)
-[![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/hyperledger/fabric)](https://github.com/hyperledger/fabric/blob/main/go.mod)
-[![GitHub Release](https://img.shields.io/github/v/release/hyperledger/fabric)](https://github.com/hyperledger/fabric/releases)
+[![GitHub go.mod Go version](https://img.shields.io/github/go-mod/go-version/mapleaiorg/fabric)](https://github.com/mapleaiorg/fabric/blob/main/go.mod)
+[![Upstream](https://img.shields.io/badge/upstream-hyperledger%2Ffabric-orange)](https://github.com/hyperledger/fabric)
 
-## Overview
+> **Derivative work.** MapleAI Fabric is based on Hyperledger Fabric
+> (Apache-2.0). We retain upstream copyright, `LICENSE`, and `NOTICE`.
+> Read [ATTRIBUTION.md](ATTRIBUTION.md) before redistributing. This is a
+> MapleAI-maintained fork — not an official Hyperledger Foundation release.
 
-**Hyperledger Fabric** is a **Graduated** project under the Hyperledger umbrella, designed for distributed ledger solutions. Its modular architecture provides high levels of confidentiality, resiliency, flexibility, and scalability. Hyperledger Fabric allows for pluggable implementations of various components, accommodating the complexities of different economic ecosystems.
+## Why MapleAI Fabric
 
-This platform offers a uniquely elastic and extensible architecture, setting it apart from other blockchain solutions. Building on a fully-vetted, open-source framework, Hyperledger Fabric is an ideal starting point for enterprise blockchain initiatives.
+Hyperledger Fabric proved that permissioned ledgers can be modular, private,
+and production-ready. MapleAI Fabric keeps that foundation and aims higher:
 
-## Releases
+| Pillar | What it means |
+|--------|----------------|
+| **Programmable state** | Channels, world state, private data, and chaincode as the shared memory of multi-party apps |
+| **Intelligence-ready** | A substrate where agents and automation can propose, endorse, and audit state changes |
+| **Compatibility** | Same Go module path, binaries, and protocol surface as Fabric — migrate without forking your stack |
+| **MapleAI velocity** | Identity, docs, DX, and roadmap owned by [mapleaiorg](https://github.com/mapleaiorg) |
 
-Hyperledger Fabric provides periodic releases with new features and improvements. Certain releases are designated as **Long-Term Support (LTS)**, ensuring that important fixes are backported during overlap periods.
+Read the full thesis in [VISION.md](VISION.md).
 
-### Current LTS Release:
-- **[v2.5.x](https://hyperledger-fabric.readthedocs.io/en/release-2.5/whatsnew.html)**
+## Quick orientation
 
-### Historic LTS Releases:
-- **[v2.2.x](https://hyperledger-fabric.readthedocs.io/en/release-2.2/whatsnew.html)** (maintenance ended February 2024)
-- **[v1.4.x](https://hyperledger-fabric.readthedocs.io/en/release-1.4/whatsnew.html)** (maintenance ended April 2021)
+| You want… | Start here |
+|-----------|------------|
+| Product vision | [VISION.md](VISION.md) |
+| Licence / attribution | [ATTRIBUTION.md](ATTRIBUTION.md), [LICENSE](LICENSE), [NOTICE](NOTICE) |
+| Upstream docs (still authoritative for protocol) | [Fabric docs](https://hyperledger-fabric.readthedocs.io/) |
+| Build from source | [docs/source/dev-setup/build.rst](docs/source/dev-setup/build.rst) |
+| Security reports (this fork) | [SECURITY.md](SECURITY.md) |
+| Contributing | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
-For complete release notes, visit the **[GitHub releases page](https://github.com/hyperledger/fabric/releases)**.
+### Current LTS (upstream)
 
-## Documentation and Getting Started
+- **[v2.5.x](https://hyperledger-fabric.readthedocs.io/en/release-2.5/whatsnew.html)** — Long-Term Support line from Hyperledger Fabric
 
-To familiarize yourself with Hyperledger Fabric, visit our comprehensive online documentation:
-- **[Getting Started with v2.5](http://hyperledger-fabric.readthedocs.io/en/release-2.5/)**
-- **[Previous Versions](http://hyperledger-fabric.readthedocs.io/en/release-2.4/)**
+MapleAI tracks upstream `main` and LTS lines; see GitHub releases on this
+repository for MapleAI-tagged builds when published.
 
-We recommend that first-time users start with the **Getting Started** section to understand the components and basic transaction flow.
+## Compatibility promises
 
-## Contributing
+To protect existing deployments and the Fabric ecosystem, we **do not**
+casually rename:
 
-We welcome contributions to Hyperledger Fabric in various forms. There’s always plenty to do! Check our [contribution guidelines](http://hyperledger-fabric.readthedocs.io/en/latest/CONTRIBUTING.html) for more details on how to get involved.
+- Go module: `github.com/hyperledger/fabric`
+- Binaries: `peer`, `orderer`, `configtxgen`, `configtxlator`, `cryptogen`, …
+- Protocol / MSP / capability identifiers
+- Default chaincode base Docker label: `org.hyperledger.fabric`
 
-## Community
+What we **do** brand for MapleAI:
 
-Engage with the Hyperledger community:
-- **[Hyperledger Community Meetup](https://www.meetup.com/pro/hyperledger/)**
-- **[Mailing Lists and Archives](http://lists.hyperledger.org/)**
-- **[Discord Chat](https://discord.com/invite/hyperledger)**
-- **[Issue Tracking](https://github.com/hyperledger/fabric/issues)**
+- Product name, README, vision, docs chrome, GitHub metadata
+- Default Docker *namespace* for images built from this fork: `mapleai`
+  (override with `DOCKER_NS=…`)
+- Security and contribution entry points for `mapleaiorg/fabric`
 
-## License
+## Build images with MapleAI namespace
 
-Hyperledger Fabric source code is available under the **Apache License, Version 2.0 (Apache-2.0)**, and documentation files are under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**.
+```bash
+# Default DOCKER_NS is mapleai in this fork
+make docker
+
+# Or pin explicitly
+make docker DOCKER_NS=mapleai
+```
+
+Images land as `mapleai/fabric-peer`, `mapleai/fabric-orderer`, etc., while
+remaining protocol-compatible with Hyperledger Fabric networks.
+
+## Documentation
+
+Sphinx docs live under [`docs/`](docs/). Project title in this fork is
+**MapleAI Fabric Docs**; conceptual and API content remains aligned with
+upstream Fabric so operators and developers can move between ecosystems.
+
+- Getting started (upstream v2.5): https://hyperledger-fabric.readthedocs.io/en/release-2.5/
+- Local docs build: see [`docs/README.md`](docs/README.md)
+
+## Community & governance
+
+- Issues & PRs: https://github.com/mapleaiorg/fabric
+- Upstream Hyperledger community (Discord, lists, meetups): see upstream
+  [README](https://github.com/hyperledger/fabric#community)
+- Fork governance notes: [GOVERNANCE.md](GOVERNANCE.md)
+
+## Licence
+
+- **Code:** Apache License 2.0 — see [LICENSE](LICENSE)
+- **Docs:** Creative Commons Attribution 4.0 International (CC-BY-4.0)
+- **Attribution:** [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md)
+
+Copyright for upstream contributions remains with the Hyperledger Fabric
+contributors. MapleAI modifications are Copyright MapleAI and contributors.

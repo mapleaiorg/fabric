@@ -1,3 +1,16 @@
+# Releasing MapleAI Fabric
+
+This document retains the upstream Hyperledger Fabric release process for
+reference. MapleAI Fabric releases from `mapleaiorg/fabric` should:
+
+1. Keep Apache-2.0 / NOTICE / attribution intact ([ATTRIBUTION.md](ATTRIBUTION.md)).
+2. Tag MapleAI releases distinctly (for example `mapleai-vX.Y.Z`) when
+   publishing fork-specific builds.
+3. Default Docker namespace `mapleai` unless deliberately overridden.
+4. Call out any divergence from the corresponding upstream Fabric version.
+
+---
+
 # Releasing
 
 Hyperledger Fabric uses a Github Actions [Release workflow](https://github.com/hyperledger/fabric/actions/workflows/release.yml).

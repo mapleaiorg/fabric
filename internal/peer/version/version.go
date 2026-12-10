@@ -25,8 +25,8 @@ func Cmd() *cobra.Command {
 
 var cobraCommand = &cobra.Command{
 	Use:   "version",
-	Short: "Print fabric peer version.",
-	Long:  `Print current version of the fabric peer server.`,
+	Short: "Print MapleAI Fabric peer version.",
+	Long:  `Print current version of the MapleAI Fabric peer server.`,
 	RunE: func(cmd *cobra.Command, args []string) error {
 		if len(args) != 0 {
 			return errors.New("trailing args detected")
